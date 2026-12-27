@@ -13,6 +13,7 @@ function ok(cond, name) {
   else { fail++; fails.push(name); console.log('FAIL', name); }
 }
 const captureTexts = () => b.evaluate(`(() => {
+  if (window.__JSL && window.__JSL.invalidateHud) window.__JSL.invalidateHud();
   const P = CanvasRenderingContext2D.prototype;
   const out = [];
   const of = P.fillText;
@@ -90,6 +91,7 @@ try {
   // 4) 预告盒（解锁盒位）显示：固定 2 个激活盒位 + 2 个预告盒位；无后续盒时不再显示误导性「下一盒」
   await b.evaluate(`window.__JSL.openLevel(1);`);
   await b.sleep(250);
+  await b.evaluate('window.__JSL.invalidateHud();');
   let texts = [...new Set(await captureTexts())];
   ok(texts.filter(t => t === '下一盒').length === 1 && texts.filter(t => t === '再下一盒').length === 1, 'initial tray shows exactly one 下一盒 and one 再下一盒');
 
@@ -101,6 +103,7 @@ try {
     g.nextBox = g.boxes.length;
   })()`);
   await b.sleep(120);
+  await b.evaluate('window.__JSL.invalidateHud();');
   texts = [...new Set(await captureTexts())];
   ok(texts.filter(t => t === '下一盒' || t === '再下一盒').length === 0, 'no misleading next-box labels when queue is empty (shelf=1)');
 
@@ -112,6 +115,7 @@ try {
     g.nextBox = g.boxes.length;
   })()`);
   await b.sleep(120);
+  await b.evaluate('window.__JSL.invalidateHud();');
   texts = [...new Set(await captureTexts())];
   ok(texts.filter(t => t === '下一盒' || t === '再下一盒').length === 0, 'no preview labels when 2 active boxes and empty queue');
 
@@ -122,6 +126,7 @@ try {
     g.boxes[g.boxes.length - 1].cleared = false;
   })()`);
   await b.sleep(120);
+  await b.evaluate('window.__JSL.invalidateHud();');
   texts = [...new Set(await captureTexts())];
   ok(texts.filter(t => t === '下一盒').length === 1 && texts.filter(t => t === '再下一盒').length === 0, 'only one preview label when exactly one box remains');
 
@@ -138,6 +143,22 @@ try {
   await b.tap(target.x, target.y);
   await b.sleep(120);
   ok(await b.evaluate(`window.__JSL.state.removed[${target.s}] === true`), 'real pointer tap removes topmost screw');
+
+  // 5b) 触摸按下立即解锁（不等待抬手）
+  await b.evaluate(`window.__JSL.openLevel(1);`); await b.sleep(120);
+  const target2 = await b.evaluate(`(() => {
+    const g = window.__JSL.state;
+    for (let s = 0; s < g.meta.n; s++) if (window.__JSL.isTopmost(s) && !g.removed[s]) {
+      const sc = g.meta.screws[s]; return { s, x: sc.x, y: sc.y };
+    }
+    return null;
+  })()`);
+  await b.mouse('mousePressed', target2.x, target2.y);
+  await b.sleep(40);
+  const removedOnDown = await b.evaluate(`window.__JSL.state.removed[${target2.s}] === true`);
+  await b.mouse('mouseReleased', target2.x, target2.y);
+  await b.sleep(40);
+  ok(removedOnDown, 'screw unlocks immediately on pointerdown (no wait for release)');
 
   // 6) 暂存槽顺序：异色插槽时新螺丝飞入位置必须与槽内显示位置一致（旧 bug：按颜色分组导致位置跳变）
   const tempCase = await b.evaluate(`(() => {

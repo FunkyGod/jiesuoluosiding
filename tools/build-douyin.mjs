@@ -109,8 +109,12 @@ mustReplace("  var ASSETS = window.ASSETS || {};", "  var ASSETS = env.assets ||
   function setLayout(l) { layout = l; }
   function pointerDown(p) {
     audioUnlock();
-    pointerStart = { x: p.x, y: p.y, t: Date.now() };
+    pointerStart = { x: p.x, y: p.y, t: Date.now(), consumed: false };
     pointerDownPos = { x: p.x, y: p.y };
+    if (screen === 'play' || screen === 'title' || overlay) {
+      pointerStart.consumed = true;
+      handleTap(p.x, p.y);
+    }
   }
   function pointerUp(p) {
     var ps = pointerStart;
@@ -118,6 +122,7 @@ mustReplace("  var ASSETS = window.ASSETS || {};", "  var ASSETS = env.assets ||
     var dt = Date.now() - ps.t;
     var dist = Math.hypot(p.x - ps.x, p.y - ps.y);
     pointerStart = null; pointerDownPos = null;
+    if (ps.consumed) return;
     if (screen === 'map' && !overlay && Math.abs(p.x - ps.x) > 40 && Math.abs(p.y - ps.y) < 44 && Math.abs(p.x - ps.x) > Math.abs(p.y - ps.y)) {
       var dir = p.x < ps.x ? 1 : -1;
       var np = clamp(chapterPage + dir, 1, 5);
@@ -170,6 +175,7 @@ mustReplace("    ctx.setTransform(2, 0, 0, 2, 0, 0);\n    ctx.clearRect(0, 0, W,
   if (a < 0) throw new Error('loop block not found');
   src = src.slice(0, a) + `  function update(dt) {
     timeNow += dt;
+    lastDt = dt;
     if (overlay === 'win' && winT0 === 0) winT0 = timeNow;
     if (overlay !== 'win') winT0 = 0;
   }
