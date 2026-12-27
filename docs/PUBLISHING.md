@@ -4,6 +4,35 @@
 > 按用户明确要求（2026-12-27）：**B站 Toy 本次不发布、不适配、不登录、不授权、不提审，也不为白名单打扰用户**。
 > 记录时间：2026-12-27（北京时间）。
 
+## v5.0.1 热修全平台更新（2026-12-27 22:30 北京时间）
+
+> 基线提交：`2becdd8`（merge 6526c5f / b50ff9e / 3d19ef9），本轮新增发布提交 `a95672f`（版本标识改为 v5.0.1、新增 `docs/RELEASE_NOTES_v5.0.1.md`、刷新测试截图），已 push 到 GitHub `main`。
+> 用户全权授权发布助理自主操作更新；本次未触碰 B站 Toy。
+
+### 本轮平台结果
+
+| 平台 | 结果 | 版本 / 编号 | 产物 / 回执 | 状态与备注 |
+| --- | --- | --- | --- | --- |
+| GitHub 开源仓库 | ✅ 已同步 | `main` = `a95672f`（`2becdd8` → `a95672f`） | https://github.com/FunkyGod/jiesuoluosiding | `git push origin main` 成功；远端 `ls-remote` 一致；新增 `docs/RELEASE_NOTES_v5.0.1.md` 与更新后的 `tests/v5_shots` |
+| Cloudflare Pages | ✅ 已部署 | 部署 `e96b04f2`（commit `a95672f`） | https://jiesuoluosiding.funkygod.vip | GitHub push 自动触发；queued/initialize/clone/build/deploy 全部 success；Node 实测 HTTP 200、标题《结束螺丝钉 · 离线单文件解压拆螺丝》、文本含 `v5.0.1`、无头 Chrome 复测 exceptions 0 / console errors 0 |
+| TapTap Play（社区版） | ✅ 已上线（新版） | game `u-6t6t2jj7wt`，code `x6xehm`，live snapshot `90669a2dd659e0a228b4` | https://play.taptap.com/p/x6xehm-jiesuoluosiding | `check` 通过（19 文件，2,448,859 B，0 block；3 warn 同前）；`publish_game(public:true)` 成功，`status=live`；页面 HTTP 200 |
+| TapTap 开发者平台 | ⏳ 已提审·审核中 | app `1220569`，新版本平台命名为 `V-20261227-1`（version_id / audit_id `1610826`） | H5 包 `publish/taptap-platform/jiesuoluosiding-h5.zip`（1,370,770 B，sha256 `3b0fcbb02ee68f92280cdb677c4645d991ec4ece18fd3f9d5ec0bbbedc0724f5`；h5VersionId `1016232`、h5PackageId `397175`、artifactId `450808`） | 基于线上 `V-20261227` 创建草稿 → 上传新 H5 → `select-package` 绑定 main → 刷新 6 张实机截图（asset 1836118/1836122/1836121/1836126/1836128/1836131）与实机录屏（videoId `6370420`，28.6s）→ 开发者的话写入 v5.0.1 热修说明 → `precheck-review` blockers=[]、preaudit_status=passed → `submit-review --yes` 回执 `status=reviewing`、`audit_id=1610826`；线上仍为 `V-20261227`，等待审核 |
+| 小红书小工具 | ⏳ 新版本已送审·审核中 | appId `6b30f8d78eb4360015123ab3`，v1.0.0 已发布；新版本 `1.0.1` status `1`「审核中」 | 新 ZIP `publish/jiesuoluosiding-xhs-1.0.1.zip`（1,521,605 B，sha256 `07b4d320edcec5f6ddd3d2ac92075a20ca0b3f8e9dc0695c2bf14249ded3252b`，md5 `f94b4ff12e531a6a82382fd09005a552`，fileId `red_app/mZRscI0iOp6mkZPhiQ2mSwNJNpcPlZ5yyxQRgsBjVV9zkts.zip`） | `audit_artifact.py` 目录与 ZIP 均 PASS（170 文件，0 warning）；`upload` 新包 → `submit --dry-run` → 按用户授权直接 `submit --confirm`（无需再扫码）→ `status: submitted`、version `1.0.1`、status `1`「审核中」；`history` 回查 `1.0.1 auditStatus=1`，线上仍为 1.0.0；图标/封面沿用已上传 fileId |
+| 抖音小站 | ✅ 已投稿·审核中（新作品任务） | task_id `7723964626492246784`，app_id `tt5e7528c8c15d550c21`，版本 `0.0.1` | 最终 ZIP `publish/douyin-interact.zip`（4,272,506 B，sha256 `b20371eb11b5214b4b06389cd0398db671c564a27af5eaf5bc9b877ae63eb57f`）；作品页 https://creator.douyin.com/doubridge/?task_id=7723964626492246784 | 旧任务 `7723898747419659008`（app `tt8f4bf9f61063badd21`）已投稿不可更新，按平台规则 `upload --new` 新建作品任务；`check` 0 error / 6 warning；ZIP 双 DPR 7 步操作用例全部 passed + 独立详情冷启动 passed（non_black_ratio=1，errors=[]）；门户勾选《抖音小站服务协议》并点击「发布到抖音」显示「提交成功」，CLI `status` 回读 `publish_status=2`「已投稿」、`published_at=2026-12-27T14:30:00.630Z` |
+| B站 Toy | ⏭️ 按用户要求不发布 | - | - | 本次未适配、未登录、未授权、未提审 |
+
+### 本轮素材与基线
+
+- 刷新素材 `publish/materials/`：6 张实机截图（`shots/shot-01..06.png`，来自本轮 `tests/v5_shots` 重新实拍）、实机录屏 `gameplay-demo.mp4`（28.6s，780×1688，H.264，2,379,901 B，sha256 `462cde03aa7baa424dacbc9e56c0c6b37a40b19668193b801c9dd22e02975805`）；图标/横版/方图/封面同源重生成复用。
+- 主版本 `dist/index.html`：2,407,006 B，sha256 `808fa227a59c239aa0de84588e645529fb48e0d726aada56403cc3976ce47074`；游戏内版本标识已更新为 `v5.0.1`。
+- 测试复核：`node tests/smoke.mjs` 14/14、`node tests/e2e.mjs` 21/21、`node tests/responsive.mjs` 16/16、`node tests/interaction_audit.mjs` 29/29 全部通过；随机 fuzz 0 异常沿用来源任务（`2becdd8`）基线。
+- TapTap 开发者平台等待审核：`V-20261227-1`（`1610826`）审核中，通过后立即上线；线上当前仍为 `V-20261227`。
+- 小红书等待审核：`1.0.1` 审核中，线上当前仍为 `1.0.0`。
+- 抖音小站等待平台审核：新任务 `7723964626492246784` 已投稿，审核结果需在创作者中心「内容管理」查看；旧任务 `7723898747419659008` 保留。
+- 本次无扫码/登录/刷脸阻塞；所有平台均使用现有登录态直接完成。
+
+---
+
 ## 状态总览
 
 | 平台 | 状态 | 链接 / 编号 | 产物 | 备注 |
