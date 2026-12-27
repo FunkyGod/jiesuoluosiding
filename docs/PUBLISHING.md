@@ -17,7 +17,7 @@
 | Cloudflare Pages | ✅ 已部署 | 部署 `e96b04f2`（commit `a95672f`） | https://jiesuoluosiding.funkygod.vip | GitHub push 自动触发；queued/initialize/clone/build/deploy 全部 success；Node 实测 HTTP 200、标题《结束螺丝钉 · 离线单文件解压拆螺丝》、文本含 `v5.0.1`、无头 Chrome 复测 exceptions 0 / console errors 0 |
 | TapTap Play（社区版） | ✅ 已上线（新版） | game `u-6t6t2jj7wt`，code `x6xehm`，live snapshot `90669a2dd659e0a228b4` | https://play.taptap.com/p/x6xehm-jiesuoluosiding | `check` 通过（19 文件，2,448,859 B，0 block；3 warn 同前）；`publish_game(public:true)` 成功，`status=live`；页面 HTTP 200 |
 | TapTap 开发者平台 | ✅ 已上线 | app `1220569`，新版本平台命名为 `V-20261227-1`（version_id / audit_id `1610826`）；商店页 https://www.taptap.cn/app/1220569 （HTTP 200） | H5 包 `publish/taptap-platform/jiesuoluosiding-h5.zip`（1,370,770 B，sha256 `3b0fcbb02ee68f92280cdb677c4645d991ec4ece18fd3f9d5ec0bbbedc0724f5`；h5VersionId `1016232`、h5PackageId `397175`、artifactId `450808`） | 基于线上 `V-20261227` 创建草稿 → 上传新 H5 → `select-package` 绑定 main → 刷新 6 张实机截图（asset 1836118/1836122/1836121/1836126/1836128/1836131）与实机录屏（videoId `6370420`，28.6s）→ 开发者的话写入 v5.0.1 热修说明 → `precheck-review` blockers=[]、preaudit_status=passed → `submit-review --yes` 回执 `status=reviewing`、`audit_id=1610826`；2026-12-27 22:36:47 审核通过并自动发布上线（`review_approved` + `published`，日志 updated_time 1798382207，`status=online`） |
-| 小红书小工具 | ⏳ 新版本已送审·审核中 | appId `6b30f8d78eb4360015123ab3`，v1.0.0 已发布；新版本 `1.0.1` status `1`「审核中」 | 新 ZIP `publish/jiesuoluosiding-xhs-1.0.1.zip`（1,521,605 B，sha256 `07b4d320edcec5f6ddd3d2ac92075a20ca0b3f8e9dc0695c2bf14249ded3252b`，md5 `f94b4ff12e531a6a82382fd09005a552`，fileId `red_app/mZRscI0iOp6mkZPhiQ2mSwNJNpcPlZ5yyxQRgsBjVV9zkts.zip`） | `audit_artifact.py` 目录与 ZIP 均 PASS（170 文件，0 warning）；`upload` 新包 → `submit --dry-run` → 按用户授权直接 `submit --confirm`（无需再扫码）→ `status: submitted`、version `1.0.1`、status `1`「审核中」；`history` 回查 `1.0.1 auditStatus=1`，线上仍为 1.0.0；图标/封面沿用已上传 fileId |
+| 小红书小工具 | ✅ 已发布 `1.0.1` | appId `6b30f8d78eb4360015123ab3`，v1.0.1 status `2`「已发布」 | 新 ZIP `publish/jiesuoluosiding-xhs-1.0.1.zip`（1,521,605 B，sha256 `07b4d320edcec5f6ddd3d2ac92075a20ca0b3f8e9dc0695c2bf14249ded3252b`，md5 `f94b4ff12e531a6a82382fd09005a552`，fileId `red_app/mZRscI0iOp6mkZPhiQ2mSwNJNpcPlZ5yyxQRgsBjVV9zkts.zip`） | `audit_artifact.py` 目录与 ZIP 均 PASS（170 文件，0 warning）；`upload` 新包 → `submit --dry-run` → 按用户授权直接 `submit --confirm`（无需再扫码）→ 审核通过；2026-12-28 07:35 回查 `status=2`「已发布」、`version=1.0.1`、rejectReason 为空；图标/封面沿用已上传 fileId |
 | 抖音小站 | ✅ 已投稿·审核中（新作品任务） | task_id `7723964626492246784`，app_id `tt5e7528c8c15d550c21`，版本 `0.0.1` | 最终 ZIP `publish/douyin-interact.zip`（4,272,506 B，sha256 `b20371eb11b5214b4b06389cd0398db671c564a27af5eaf5bc9b877ae63eb57f`）；作品页 https://creator.douyin.com/doubridge/?task_id=7723964626492246784 | 旧任务 `7723898747419659008`（app `tt8f4bf9f61063badd21`）已投稿不可更新，按平台规则 `upload --new` 新建作品任务；`check` 0 error / 6 warning；ZIP 双 DPR 7 步操作用例全部 passed + 独立详情冷启动 passed（non_black_ratio=1，errors=[]）；门户勾选《抖音小站服务协议》并点击「发布到抖音」显示「提交成功」，CLI `status` 回读 `publish_status=2`「已投稿」、`published_at=2026-12-27T14:30:00.630Z` |
 | B站 Toy | ⏭️ 按用户要求不发布 | - | - | 本次未适配、未登录、未授权、未提审 |
 
@@ -135,7 +135,7 @@ node tools/build-douyin.mjs                      # 抖音小站 Canvas 2D 适配
 
 ## 阻塞与用户需操作
 
-1. **小红书小工具**：v1.0.0 已发布；新版本 `1.0.1` 审核中（appId `6b30f8d78eb4360015123ab3`，rejectReason 为空），等待平台审核结果。
+1. **小红书小工具（已发布）**：appId `6b30f8d78eb4360015123ab3` 新版本 `1.0.1` 已审核通过并发布（2026-12-28 07:35 回查 `status=2`「已发布」）。
 2. **TapTap 开发者平台（已上线）**：app `1220569` 版本 `V-20261227`（audit `1608001`）已审核通过并自动发布上线（2026-12-27 19:20:22 北京时间，日志 `review_approved` + `published`，`status=online`），商店页 https://www.taptap.cn/app/1220569 HTTP 200。
 3. **抖音小站（等待平台审核）**：已投稿（`publish_status=2`），审核结果需在创作者中心「内容管理」查看；模拟器结果不代表真机，真机安全区/音频/性能仍需真机验证。
 4. **B站 Toy**：按用户要求不发布，无需任何操作。
@@ -153,6 +153,12 @@ node tools/build-douyin.mjs                      # 抖音小站 Canvas 2D 适配
 ### 2026-12-28 00:00（北京时间）回查：TapTap 开发者平台 v5.0.1 新版本已上线
 
 - TapTap 开发者平台：`get-version` 回读 app `1220569` 新版本 `V-20261227-1`（version_id `1610826`）`status=online`「已上线」，日志 `review_approved` + `published` 时间 1798382207（北京时间 2026-12-27 22:36:47）；商店页 https://www.taptap.cn/app/1220569 HTTP 200。
-- 小红书小工具：v1.0.0 已发布；新版本 `1.0.1`（appId `6b30f8d78eb4360015123ab3`）仍 status=1「审核中」，rejectReason 为空。
+- 小红书小工具：v1.0.0 已发布；新版本 `1.0.1`（appId `6b30f8d78eb4360015123ab3`）仍 status=1「审核中」，rejectReason 为空（后续 07:35 回查已发布，见下）。
 - 抖音小站：task `7723964626492246784` 仍处理成功/已投稿（0.0.1），无新增驳回或异常。
 - TapTap Play、Cloudflare Pages（jiesuoluosiding.funkygod.vip）、GitHub 均 HTTP 200；B站 Toy 不发布。
+
+### 2026-12-28 07:35（北京时间）回查：小红书 1.0.1 已发布
+
+- 小红书小工具：`redapp status` 回查 appId `6b30f8d78eb4360015123ab3` 版本 `1.0.1`，`status=2`「已发布」，`rejectReason` 为空；v5.0.1 全量修复版已上线。
+- 抖音小站：task `7723964626492246784`（app `tt5e7528c8c15d550c21`）仍处理成功/已投稿（0.0.1），无新增驳回或异常，等待平台审核结果。
+- TapTap 开发平台 `V-20261227-1`、TapTap Play、Cloudflare Pages（`jiesuoluosiding.funkygod.vip`）、GitHub 均在线；B站 Toy 按约定不发布。
