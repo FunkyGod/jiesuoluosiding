@@ -2510,7 +2510,7 @@
     drawSmallBtn(W / 2 - 110, py + 288, 220, 40, '重置进度', function () { toolboxBack = null; overlay = 'reset'; }, 'btn_danger');
     drawSmallBtn(W / 2 - 60, py + 330, 120, 40, '关闭', function () { overlay = null; }, 'btn_pale');
     ctx.font = 'bold 11px ' + FONT; ctx.fillStyle = '#8AA8C8'; ctx.textAlign = 'center'; ctx.textBaseline = 'middle';
-    ctx.fillText('v5.0 · 离线单文件 · 无广告无内购', W / 2, py + 380);
+    ctx.fillText('v5.0.1 · 离线单文件 · 无广告无内购', W / 2, py + 380);
     var closeImg = pickImg(['nav_close']);
     if (closeImg) {
       ctx.drawImage(closeImg, W / 2 + 114, py - 12, 40, 40);
