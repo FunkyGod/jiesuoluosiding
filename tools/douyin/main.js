@@ -22,6 +22,8 @@ function defaultStore() {
     flags: { hints: {}, tutorialDone: false },
     stats: { clears: 0, fails: 0, revives: 0, slotUsed: 0, clearUsed: 0, meltUsed: 0, playMs: 0 },
     lastLevel: 1,
+    lastPlayed: 0,
+    lastChapter: 1,
     mapChapter: 1,
   };
 }
@@ -73,6 +75,10 @@ function mergeStore(data) {
     }
   }
   if (Number.isFinite(data.lastLevel)) store.lastLevel = Math.max(1, Math.min(60, Math.floor(data.lastLevel)));
+  if (Number.isFinite(data.lastPlayed)) store.lastPlayed = Math.max(0, Math.min(60, Math.floor(data.lastPlayed)));
+  else if (Number.isFinite(data.lastLevel)) store.lastPlayed = Math.max(store.lastPlayed || 0, Math.min(60, Math.floor(data.lastLevel)));
+  if (Number.isFinite(data.lastChapter)) store.lastChapter = Math.max(1, Math.min(5, Math.floor(data.lastChapter)));
+  else if (store.lastPlayed) store.lastChapter = Math.max(store.lastChapter || 1, Math.ceil(store.lastPlayed / 12));
   if (Number.isFinite(data.mapChapter)) store.mapChapter = Math.max(1, Math.min(5, Math.floor(data.mapChapter)));
 }
 

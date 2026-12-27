@@ -17,6 +17,7 @@ python tools/gen_all_parallel.py 10   # 并行重生成 60 关（含求解器验
 node tests/smoke.mjs         # 冒烟测试（需系统 Chrome）
 node tests/e2e.mjs           # 端到端验收（60 关回放、暂停/设置/重置、道具、失败续命、存档）
 node tests/responsive.mjs    # 6 种视口 + 横屏提示 + L60 FPS + 教学跳过 + 地图滑动切章
+node tests/interaction_audit.mjs # 交互动效回归：螺丝飞入/组件掉落/暂存槽顺序/预告盒/存档继续
 node tests/mobile_shots.mjs  # 手机视口截图（tests/mobile_shots/）
 ```
 

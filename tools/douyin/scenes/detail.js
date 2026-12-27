@@ -25,11 +25,13 @@ export function createDetail(ctx) {
   }
   function computeLayout() {
     const safe = ui.safe;
-    const availW = Math.max(120, safe.right - safe.left);
+    // 对称避开平台右侧互动列等 avoidAreas，保证棋盘/道具/盒位不被遮挡
+    const band = ui.symmetricBand(safe.top, safe.bottom, 8);
+    const availW = Math.max(120, band.width);
     const availH = Math.max(200, safe.bottom - safe.top);
     const scale = Math.min(availW / 360, availH / 640);
     const cssW = 360 * scale, cssH = 640 * scale;
-    const ox = safe.left + (availW - cssW) / 2;
+    const ox = band.left + (availW - cssW) / 2;
     const oy = safe.top + (availH - cssH) / 2;
     layout = { ox, oy, cssW, cssH, scale, dpr: ui.dpr };
     if (engine) engine.setLayout(layout);

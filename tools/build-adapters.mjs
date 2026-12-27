@@ -311,7 +311,7 @@ const LOCALE_META = {
   const css = `
   html, body {
     margin: 0; padding: 0; width: 100%; height: 100%; height: 100vh; height: 100dvh;
-    background: #2b5a96; overflow: hidden;
+    background: linear-gradient(180deg, #B7E2FA 0%, #8ACBF5 55%, #6BB6EC 100%); overflow: hidden;
     -webkit-tap-highlight-color: transparent;
     touch-action: none; user-select: none; -webkit-user-select: none;
     -webkit-touch-callout: none;
