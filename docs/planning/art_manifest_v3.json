@@ -1,0 +1,3372 @@
+{
+  "version": 3,
+  "scale": 2,
+  "design": [
+    360,
+    640
+  ],
+  "totalBytes": 1113188,
+  "count": 111,
+  "sliceOrder": [
+    "left",
+    "top",
+    "right",
+    "bottom"
+  ],
+  "units": "logical px",
+  "assets": [
+    {
+      "name": "comp_cloud_pink",
+      "logicalW": 171,
+      "logicalH": 86,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "category": "component",
+      "shape": "cloud",
+      "label": "云朵",
+      "tone": "pink",
+      "face": [
+        10,
+        10,
+        151,
+        66
+      ],
+      "sockets": [
+        [
+          30.6,
+          59.17
+        ],
+        [
+          86.1,
+          34.67
+        ],
+        [
+          141.1,
+          59.17
+        ]
+      ],
+      "path": "assets_v3/comp_cloud_pink.webp",
+      "bytes": 6860,
+      "note": "白色包边与侧面已含，螺丝分离。face 为顶面矩形，sockets 为原画示范孔心，均相对整张左上。"
+    },
+    {
+      "name": "comp_cloud_coral",
+      "logicalW": 171,
+      "logicalH": 86,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "category": "component",
+      "shape": "cloud",
+      "label": "云朵",
+      "tone": "coral",
+      "face": [
+        10,
+        10,
+        151,
+        66
+      ],
+      "sockets": [
+        [
+          30.6,
+          59.17
+        ],
+        [
+          86.1,
+          34.67
+        ],
+        [
+          141.1,
+          59.17
+        ]
+      ],
+      "path": "assets_v3/comp_cloud_coral.webp",
+      "bytes": 7212,
+      "note": "白色包边与侧面已含，螺丝分离。face 为顶面矩形，sockets 为原画示范孔心，均相对整张左上。"
+    },
+    {
+      "name": "comp_cloud_mint",
+      "logicalW": 171,
+      "logicalH": 86,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "category": "component",
+      "shape": "cloud",
+      "label": "云朵",
+      "tone": "mint",
+      "face": [
+        10,
+        10,
+        151,
+        66
+      ],
+      "sockets": [
+        [
+          30.6,
+          59.17
+        ],
+        [
+          86.1,
+          34.67
+        ],
+        [
+          141.1,
+          59.17
+        ]
+      ],
+      "path": "assets_v3/comp_cloud_mint.webp",
+      "bytes": 6950,
+      "note": "白色包边与侧面已含，螺丝分离。face 为顶面矩形，sockets 为原画示范孔心，均相对整张左上。"
+    },
+    {
+      "name": "comp_cloud_lilac",
+      "logicalW": 171,
+      "logicalH": 86,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "category": "component",
+      "shape": "cloud",
+      "label": "云朵",
+      "tone": "lilac",
+      "face": [
+        10,
+        10,
+        151,
+        66
+      ],
+      "sockets": [
+        [
+          30.6,
+          59.17
+        ],
+        [
+          86.1,
+          34.67
+        ],
+        [
+          141.1,
+          59.17
+        ]
+      ],
+      "path": "assets_v3/comp_cloud_lilac.webp",
+      "bytes": 6790,
+      "note": "白色包边与侧面已含，螺丝分离。face 为顶面矩形，sockets 为原画示范孔心，均相对整张左上。"
+    },
+    {
+      "name": "comp_cloud_cream",
+      "logicalW": 171,
+      "logicalH": 86,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "category": "component",
+      "shape": "cloud",
+      "label": "云朵",
+      "tone": "cream",
+      "face": [
+        10,
+        10,
+        151,
+        66
+      ],
+      "sockets": [
+        [
+          30.6,
+          59.17
+        ],
+        [
+          86.1,
+          34.67
+        ],
+        [
+          141.1,
+          59.17
+        ]
+      ],
+      "path": "assets_v3/comp_cloud_cream.webp",
+      "bytes": 6802,
+      "note": "白色包边与侧面已含，螺丝分离。face 为顶面矩形，sockets 为原画示范孔心，均相对整张左上。"
+    },
+    {
+      "name": "comp_cloud_sky",
+      "logicalW": 171,
+      "logicalH": 86,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "category": "component",
+      "shape": "cloud",
+      "label": "云朵",
+      "tone": "sky",
+      "face": [
+        10,
+        10,
+        151,
+        66
+      ],
+      "sockets": [
+        [
+          30.6,
+          59.17
+        ],
+        [
+          86.1,
+          34.67
+        ],
+        [
+          141.1,
+          59.17
+        ]
+      ],
+      "path": "assets_v3/comp_cloud_sky.webp",
+      "bytes": 7028,
+      "note": "白色包边与侧面已含，螺丝分离。face 为顶面矩形，sockets 为原画示范孔心，均相对整张左上。"
+    },
+    {
+      "name": "comp_heart_pink",
+      "logicalW": 150,
+      "logicalH": 127,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "category": "component",
+      "shape": "heart",
+      "label": "心形",
+      "tone": "pink",
+      "face": [
+        10,
+        10,
+        130,
+        107
+      ],
+      "sockets": [
+        [
+          40.14,
+          43.94
+        ],
+        [
+          110.14,
+          43.94
+        ],
+        [
+          75.14,
+          86.44
+        ]
+      ],
+      "path": "assets_v3/comp_heart_pink.webp",
+      "bytes": 11054,
+      "note": "白色包边与侧面已含，螺丝分离。face 为顶面矩形，sockets 为原画示范孔心，均相对整张左上。"
+    },
+    {
+      "name": "comp_heart_coral",
+      "logicalW": 150,
+      "logicalH": 127,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "category": "component",
+      "shape": "heart",
+      "label": "心形",
+      "tone": "coral",
+      "face": [
+        10,
+        10,
+        130,
+        107
+      ],
+      "sockets": [
+        [
+          40.14,
+          43.94
+        ],
+        [
+          110.14,
+          43.94
+        ],
+        [
+          75.14,
+          86.44
+        ]
+      ],
+      "path": "assets_v3/comp_heart_coral.webp",
+      "bytes": 11876,
+      "note": "白色包边与侧面已含，螺丝分离。face 为顶面矩形，sockets 为原画示范孔心，均相对整张左上。"
+    },
+    {
+      "name": "comp_heart_mint",
+      "logicalW": 150,
+      "logicalH": 127,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "category": "component",
+      "shape": "heart",
+      "label": "心形",
+      "tone": "mint",
+      "face": [
+        10,
+        10,
+        130,
+        107
+      ],
+      "sockets": [
+        [
+          40.14,
+          43.94
+        ],
+        [
+          110.14,
+          43.94
+        ],
+        [
+          75.14,
+          86.44
+        ]
+      ],
+      "path": "assets_v3/comp_heart_mint.webp",
+      "bytes": 11046,
+      "note": "白色包边与侧面已含，螺丝分离。face 为顶面矩形，sockets 为原画示范孔心，均相对整张左上。"
+    },
+    {
+      "name": "comp_heart_lilac",
+      "logicalW": 150,
+      "logicalH": 127,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "category": "component",
+      "shape": "heart",
+      "label": "心形",
+      "tone": "lilac",
+      "face": [
+        10,
+        10,
+        130,
+        107
+      ],
+      "sockets": [
+        [
+          40.14,
+          43.94
+        ],
+        [
+          110.14,
+          43.94
+        ],
+        [
+          75.14,
+          86.44
+        ]
+      ],
+      "path": "assets_v3/comp_heart_lilac.webp",
+      "bytes": 11230,
+      "note": "白色包边与侧面已含，螺丝分离。face 为顶面矩形，sockets 为原画示范孔心，均相对整张左上。"
+    },
+    {
+      "name": "comp_heart_cream",
+      "logicalW": 150,
+      "logicalH": 127,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "category": "component",
+      "shape": "heart",
+      "label": "心形",
+      "tone": "cream",
+      "face": [
+        10,
+        10,
+        130,
+        107
+      ],
+      "sockets": [
+        [
+          40.14,
+          43.94
+        ],
+        [
+          110.14,
+          43.94
+        ],
+        [
+          75.14,
+          86.44
+        ]
+      ],
+      "path": "assets_v3/comp_heart_cream.webp",
+      "bytes": 11292,
+      "note": "白色包边与侧面已含，螺丝分离。face 为顶面矩形，sockets 为原画示范孔心，均相对整张左上。"
+    },
+    {
+      "name": "comp_heart_sky",
+      "logicalW": 150,
+      "logicalH": 127,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "category": "component",
+      "shape": "heart",
+      "label": "心形",
+      "tone": "sky",
+      "face": [
+        10,
+        10,
+        130,
+        107
+      ],
+      "sockets": [
+        [
+          40.14,
+          43.94
+        ],
+        [
+          110.14,
+          43.94
+        ],
+        [
+          75.14,
+          86.44
+        ]
+      ],
+      "path": "assets_v3/comp_heart_sky.webp",
+      "bytes": 11438,
+      "note": "白色包边与侧面已含，螺丝分离。face 为顶面矩形，sockets 为原画示范孔心，均相对整张左上。"
+    },
+    {
+      "name": "comp_L_pink",
+      "logicalW": 155,
+      "logicalH": 155,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "category": "component",
+      "shape": "L",
+      "label": "L 形",
+      "tone": "pink",
+      "face": [
+        10,
+        10,
+        135,
+        135
+      ],
+      "sockets": [
+        [
+          42.25,
+          41.25
+        ],
+        [
+          42.25,
+          112.25
+        ],
+        [
+          113.25,
+          112.25
+        ]
+      ],
+      "path": "assets_v3/comp_L_pink.webp",
+      "bytes": 8862,
+      "note": "白色包边与侧面已含，螺丝分离。face 为顶面矩形，sockets 为原画示范孔心，均相对整张左上。"
+    },
+    {
+      "name": "comp_L_coral",
+      "logicalW": 155,
+      "logicalH": 155,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "category": "component",
+      "shape": "L",
+      "label": "L 形",
+      "tone": "coral",
+      "face": [
+        10,
+        10,
+        135,
+        135
+      ],
+      "sockets": [
+        [
+          42.25,
+          41.25
+        ],
+        [
+          42.25,
+          112.25
+        ],
+        [
+          113.25,
+          112.25
+        ]
+      ],
+      "path": "assets_v3/comp_L_coral.webp",
+      "bytes": 9426,
+      "note": "白色包边与侧面已含，螺丝分离。face 为顶面矩形，sockets 为原画示范孔心，均相对整张左上。"
+    },
+    {
+      "name": "comp_L_mint",
+      "logicalW": 155,
+      "logicalH": 155,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "category": "component",
+      "shape": "L",
+      "label": "L 形",
+      "tone": "mint",
+      "face": [
+        10,
+        10,
+        135,
+        135
+      ],
+      "sockets": [
+        [
+          42.25,
+          41.25
+        ],
+        [
+          42.25,
+          112.25
+        ],
+        [
+          113.25,
+          112.25
+        ]
+      ],
+      "path": "assets_v3/comp_L_mint.webp",
+      "bytes": 9094,
+      "note": "白色包边与侧面已含，螺丝分离。face 为顶面矩形，sockets 为原画示范孔心，均相对整张左上。"
+    },
+    {
+      "name": "comp_L_lilac",
+      "logicalW": 155,
+      "logicalH": 155,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "category": "component",
+      "shape": "L",
+      "label": "L 形",
+      "tone": "lilac",
+      "face": [
+        10,
+        10,
+        135,
+        135
+      ],
+      "sockets": [
+        [
+          42.25,
+          41.25
+        ],
+        [
+          42.25,
+          112.25
+        ],
+        [
+          113.25,
+          112.25
+        ]
+      ],
+      "path": "assets_v3/comp_L_lilac.webp",
+      "bytes": 9336,
+      "note": "白色包边与侧面已含，螺丝分离。face 为顶面矩形，sockets 为原画示范孔心，均相对整张左上。"
+    },
+    {
+      "name": "comp_L_cream",
+      "logicalW": 155,
+      "logicalH": 155,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "category": "component",
+      "shape": "L",
+      "label": "L 形",
+      "tone": "cream",
+      "face": [
+        10,
+        10,
+        135,
+        135
+      ],
+      "sockets": [
+        [
+          42.25,
+          41.25
+        ],
+        [
+          42.25,
+          112.25
+        ],
+        [
+          113.25,
+          112.25
+        ]
+      ],
+      "path": "assets_v3/comp_L_cream.webp",
+      "bytes": 9012,
+      "note": "白色包边与侧面已含，螺丝分离。face 为顶面矩形，sockets 为原画示范孔心，均相对整张左上。"
+    },
+    {
+      "name": "comp_L_sky",
+      "logicalW": 155,
+      "logicalH": 155,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "category": "component",
+      "shape": "L",
+      "label": "L 形",
+      "tone": "sky",
+      "face": [
+        10,
+        10,
+        135,
+        135
+      ],
+      "sockets": [
+        [
+          42.25,
+          41.25
+        ],
+        [
+          42.25,
+          112.25
+        ],
+        [
+          113.25,
+          112.25
+        ]
+      ],
+      "path": "assets_v3/comp_L_sky.webp",
+      "bytes": 9446,
+      "note": "白色包边与侧面已含，螺丝分离。face 为顶面矩形，sockets 为原画示范孔心，均相对整张左上。"
+    },
+    {
+      "name": "comp_teardrop_pink",
+      "logicalW": 123,
+      "logicalH": 144,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "category": "component",
+      "shape": "teardrop",
+      "label": "水滴",
+      "tone": "pink",
+      "face": [
+        10,
+        10,
+        103,
+        124
+      ],
+      "sockets": [
+        [
+          61.5,
+          43.13
+        ],
+        [
+          36,
+          92.13
+        ],
+        [
+          87,
+          92.13
+        ]
+      ],
+      "path": "assets_v3/comp_teardrop_pink.webp",
+      "bytes": 9418,
+      "note": "白色包边与侧面已含，螺丝分离。face 为顶面矩形，sockets 为原画示范孔心，均相对整张左上。"
+    },
+    {
+      "name": "comp_teardrop_coral",
+      "logicalW": 123,
+      "logicalH": 144,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "category": "component",
+      "shape": "teardrop",
+      "label": "水滴",
+      "tone": "coral",
+      "face": [
+        10,
+        10,
+        103,
+        124
+      ],
+      "sockets": [
+        [
+          61.5,
+          43.13
+        ],
+        [
+          36,
+          92.13
+        ],
+        [
+          87,
+          92.13
+        ]
+      ],
+      "path": "assets_v3/comp_teardrop_coral.webp",
+      "bytes": 10086,
+      "note": "白色包边与侧面已含，螺丝分离。face 为顶面矩形，sockets 为原画示范孔心，均相对整张左上。"
+    },
+    {
+      "name": "comp_teardrop_mint",
+      "logicalW": 123,
+      "logicalH": 144,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "category": "component",
+      "shape": "teardrop",
+      "label": "水滴",
+      "tone": "mint",
+      "face": [
+        10,
+        10,
+        103,
+        124
+      ],
+      "sockets": [
+        [
+          61.5,
+          43.13
+        ],
+        [
+          36,
+          92.13
+        ],
+        [
+          87,
+          92.13
+        ]
+      ],
+      "path": "assets_v3/comp_teardrop_mint.webp",
+      "bytes": 9606,
+      "note": "白色包边与侧面已含，螺丝分离。face 为顶面矩形，sockets 为原画示范孔心，均相对整张左上。"
+    },
+    {
+      "name": "comp_teardrop_lilac",
+      "logicalW": 123,
+      "logicalH": 144,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "category": "component",
+      "shape": "teardrop",
+      "label": "水滴",
+      "tone": "lilac",
+      "face": [
+        10,
+        10,
+        103,
+        124
+      ],
+      "sockets": [
+        [
+          61.5,
+          43.13
+        ],
+        [
+          36,
+          92.13
+        ],
+        [
+          87,
+          92.13
+        ]
+      ],
+      "path": "assets_v3/comp_teardrop_lilac.webp",
+      "bytes": 9612,
+      "note": "白色包边与侧面已含，螺丝分离。face 为顶面矩形，sockets 为原画示范孔心，均相对整张左上。"
+    },
+    {
+      "name": "comp_teardrop_cream",
+      "logicalW": 123,
+      "logicalH": 144,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "category": "component",
+      "shape": "teardrop",
+      "label": "水滴",
+      "tone": "cream",
+      "face": [
+        10,
+        10,
+        103,
+        124
+      ],
+      "sockets": [
+        [
+          61.5,
+          43.13
+        ],
+        [
+          36,
+          92.13
+        ],
+        [
+          87,
+          92.13
+        ]
+      ],
+      "path": "assets_v3/comp_teardrop_cream.webp",
+      "bytes": 9702,
+      "note": "白色包边与侧面已含，螺丝分离。face 为顶面矩形，sockets 为原画示范孔心，均相对整张左上。"
+    },
+    {
+      "name": "comp_teardrop_sky",
+      "logicalW": 123,
+      "logicalH": 144,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "category": "component",
+      "shape": "teardrop",
+      "label": "水滴",
+      "tone": "sky",
+      "face": [
+        10,
+        10,
+        103,
+        124
+      ],
+      "sockets": [
+        [
+          61.5,
+          43.13
+        ],
+        [
+          36,
+          92.13
+        ],
+        [
+          87,
+          92.13
+        ]
+      ],
+      "path": "assets_v3/comp_teardrop_sky.webp",
+      "bytes": 9640,
+      "note": "白色包边与侧面已含，螺丝分离。face 为顶面矩形，sockets 为原画示范孔心，均相对整张左上。"
+    },
+    {
+      "name": "comp_rounded_rect_pink",
+      "logicalW": 160,
+      "logicalH": 108,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "category": "component",
+      "shape": "rounded_rect",
+      "label": "圆角矩形",
+      "tone": "pink",
+      "face": [
+        10,
+        10,
+        140,
+        88
+      ],
+      "sockets": [
+        [
+          34.5,
+          34
+        ],
+        [
+          125.5,
+          34
+        ],
+        [
+          34.5,
+          74
+        ],
+        [
+          125.5,
+          74
+        ]
+      ],
+      "path": "assets_v3/comp_rounded_rect_pink.webp",
+      "bytes": 5986,
+      "note": "白色包边与侧面已含，螺丝分离。face 为顶面矩形，sockets 为原画示范孔心，均相对整张左上。"
+    },
+    {
+      "name": "comp_rounded_rect_coral",
+      "logicalW": 160,
+      "logicalH": 108,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "category": "component",
+      "shape": "rounded_rect",
+      "label": "圆角矩形",
+      "tone": "coral",
+      "face": [
+        10,
+        10,
+        140,
+        88
+      ],
+      "sockets": [
+        [
+          34.5,
+          34
+        ],
+        [
+          125.5,
+          34
+        ],
+        [
+          34.5,
+          74
+        ],
+        [
+          125.5,
+          74
+        ]
+      ],
+      "path": "assets_v3/comp_rounded_rect_coral.webp",
+      "bytes": 6166,
+      "note": "白色包边与侧面已含，螺丝分离。face 为顶面矩形，sockets 为原画示范孔心，均相对整张左上。"
+    },
+    {
+      "name": "comp_rounded_rect_mint",
+      "logicalW": 160,
+      "logicalH": 108,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "category": "component",
+      "shape": "rounded_rect",
+      "label": "圆角矩形",
+      "tone": "mint",
+      "face": [
+        10,
+        10,
+        140,
+        88
+      ],
+      "sockets": [
+        [
+          34.5,
+          34
+        ],
+        [
+          125.5,
+          34
+        ],
+        [
+          34.5,
+          74
+        ],
+        [
+          125.5,
+          74
+        ]
+      ],
+      "path": "assets_v3/comp_rounded_rect_mint.webp",
+      "bytes": 5984,
+      "note": "白色包边与侧面已含，螺丝分离。face 为顶面矩形，sockets 为原画示范孔心，均相对整张左上。"
+    },
+    {
+      "name": "comp_rounded_rect_lilac",
+      "logicalW": 160,
+      "logicalH": 108,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "category": "component",
+      "shape": "rounded_rect",
+      "label": "圆角矩形",
+      "tone": "lilac",
+      "face": [
+        10,
+        10,
+        140,
+        88
+      ],
+      "sockets": [
+        [
+          34.5,
+          34
+        ],
+        [
+          125.5,
+          34
+        ],
+        [
+          34.5,
+          74
+        ],
+        [
+          125.5,
+          74
+        ]
+      ],
+      "path": "assets_v3/comp_rounded_rect_lilac.webp",
+      "bytes": 5910,
+      "note": "白色包边与侧面已含，螺丝分离。face 为顶面矩形，sockets 为原画示范孔心，均相对整张左上。"
+    },
+    {
+      "name": "comp_rounded_rect_cream",
+      "logicalW": 160,
+      "logicalH": 108,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "category": "component",
+      "shape": "rounded_rect",
+      "label": "圆角矩形",
+      "tone": "cream",
+      "face": [
+        10,
+        10,
+        140,
+        88
+      ],
+      "sockets": [
+        [
+          34.5,
+          34
+        ],
+        [
+          125.5,
+          34
+        ],
+        [
+          34.5,
+          74
+        ],
+        [
+          125.5,
+          74
+        ]
+      ],
+      "path": "assets_v3/comp_rounded_rect_cream.webp",
+      "bytes": 6074,
+      "note": "白色包边与侧面已含，螺丝分离。face 为顶面矩形，sockets 为原画示范孔心，均相对整张左上。"
+    },
+    {
+      "name": "comp_rounded_rect_sky",
+      "logicalW": 160,
+      "logicalH": 108,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "category": "component",
+      "shape": "rounded_rect",
+      "label": "圆角矩形",
+      "tone": "sky",
+      "face": [
+        10,
+        10,
+        140,
+        88
+      ],
+      "sockets": [
+        [
+          34.5,
+          34
+        ],
+        [
+          125.5,
+          34
+        ],
+        [
+          34.5,
+          74
+        ],
+        [
+          125.5,
+          74
+        ]
+      ],
+      "path": "assets_v3/comp_rounded_rect_sky.webp",
+      "bytes": 6284,
+      "note": "白色包边与侧面已含，螺丝分离。face 为顶面矩形，sockets 为原画示范孔心，均相对整张左上。"
+    },
+    {
+      "name": "comp_pill_pink",
+      "logicalW": 171,
+      "logicalH": 76,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "category": "component",
+      "shape": "pill",
+      "label": "药丸",
+      "tone": "pink",
+      "face": [
+        10,
+        10,
+        151,
+        56
+      ],
+      "sockets": [
+        [
+          37,
+          38
+        ],
+        [
+          85.5,
+          38
+        ],
+        [
+          134,
+          38
+        ]
+      ],
+      "path": "assets_v3/comp_pill_pink.webp",
+      "bytes": 6378,
+      "note": "白色包边与侧面已含，螺丝分离。face 为顶面矩形，sockets 为原画示范孔心，均相对整张左上。"
+    },
+    {
+      "name": "comp_pill_coral",
+      "logicalW": 171,
+      "logicalH": 76,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "category": "component",
+      "shape": "pill",
+      "label": "药丸",
+      "tone": "coral",
+      "face": [
+        10,
+        10,
+        151,
+        56
+      ],
+      "sockets": [
+        [
+          37,
+          38
+        ],
+        [
+          85.5,
+          38
+        ],
+        [
+          134,
+          38
+        ]
+      ],
+      "path": "assets_v3/comp_pill_coral.webp",
+      "bytes": 6808,
+      "note": "白色包边与侧面已含，螺丝分离。face 为顶面矩形，sockets 为原画示范孔心，均相对整张左上。"
+    },
+    {
+      "name": "comp_pill_mint",
+      "logicalW": 171,
+      "logicalH": 76,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "category": "component",
+      "shape": "pill",
+      "label": "药丸",
+      "tone": "mint",
+      "face": [
+        10,
+        10,
+        151,
+        56
+      ],
+      "sockets": [
+        [
+          37,
+          38
+        ],
+        [
+          85.5,
+          38
+        ],
+        [
+          134,
+          38
+        ]
+      ],
+      "path": "assets_v3/comp_pill_mint.webp",
+      "bytes": 6368,
+      "note": "白色包边与侧面已含，螺丝分离。face 为顶面矩形，sockets 为原画示范孔心，均相对整张左上。"
+    },
+    {
+      "name": "comp_pill_lilac",
+      "logicalW": 171,
+      "logicalH": 76,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "category": "component",
+      "shape": "pill",
+      "label": "药丸",
+      "tone": "lilac",
+      "face": [
+        10,
+        10,
+        151,
+        56
+      ],
+      "sockets": [
+        [
+          37,
+          38
+        ],
+        [
+          85.5,
+          38
+        ],
+        [
+          134,
+          38
+        ]
+      ],
+      "path": "assets_v3/comp_pill_lilac.webp",
+      "bytes": 6536,
+      "note": "白色包边与侧面已含，螺丝分离。face 为顶面矩形，sockets 为原画示范孔心，均相对整张左上。"
+    },
+    {
+      "name": "comp_pill_cream",
+      "logicalW": 171,
+      "logicalH": 76,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "category": "component",
+      "shape": "pill",
+      "label": "药丸",
+      "tone": "cream",
+      "face": [
+        10,
+        10,
+        151,
+        56
+      ],
+      "sockets": [
+        [
+          37,
+          38
+        ],
+        [
+          85.5,
+          38
+        ],
+        [
+          134,
+          38
+        ]
+      ],
+      "path": "assets_v3/comp_pill_cream.webp",
+      "bytes": 6464,
+      "note": "白色包边与侧面已含，螺丝分离。face 为顶面矩形，sockets 为原画示范孔心，均相对整张左上。"
+    },
+    {
+      "name": "comp_pill_sky",
+      "logicalW": 171,
+      "logicalH": 76,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "category": "component",
+      "shape": "pill",
+      "label": "药丸",
+      "tone": "sky",
+      "face": [
+        10,
+        10,
+        151,
+        56
+      ],
+      "sockets": [
+        [
+          37,
+          38
+        ],
+        [
+          85.5,
+          38
+        ],
+        [
+          134,
+          38
+        ]
+      ],
+      "path": "assets_v3/comp_pill_sky.webp",
+      "bytes": 6562,
+      "note": "白色包边与侧面已含，螺丝分离。face 为顶面矩形，sockets 为原画示范孔心，均相对整张左上。"
+    },
+    {
+      "name": "comp_arch_pink",
+      "logicalW": 155,
+      "logicalH": 136,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "category": "component",
+      "shape": "arch",
+      "label": "拱形",
+      "tone": "pink",
+      "face": [
+        10,
+        10,
+        135,
+        116
+      ],
+      "sockets": [
+        [
+          31.5,
+          102.75
+        ],
+        [
+          77.5,
+          31.75
+        ],
+        [
+          123.5,
+          102.75
+        ]
+      ],
+      "path": "assets_v3/comp_arch_pink.webp",
+      "bytes": 12808,
+      "note": "白色包边与侧面已含，螺丝分离。face 为顶面矩形，sockets 为原画示范孔心，均相对整张左上。"
+    },
+    {
+      "name": "comp_arch_coral",
+      "logicalW": 155,
+      "logicalH": 136,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "category": "component",
+      "shape": "arch",
+      "label": "拱形",
+      "tone": "coral",
+      "face": [
+        10,
+        10,
+        135,
+        116
+      ],
+      "sockets": [
+        [
+          31.5,
+          102.75
+        ],
+        [
+          77.5,
+          31.75
+        ],
+        [
+          123.5,
+          102.75
+        ]
+      ],
+      "path": "assets_v3/comp_arch_coral.webp",
+      "bytes": 13328,
+      "note": "白色包边与侧面已含，螺丝分离。face 为顶面矩形，sockets 为原画示范孔心，均相对整张左上。"
+    },
+    {
+      "name": "comp_arch_mint",
+      "logicalW": 155,
+      "logicalH": 136,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "category": "component",
+      "shape": "arch",
+      "label": "拱形",
+      "tone": "mint",
+      "face": [
+        10,
+        10,
+        135,
+        116
+      ],
+      "sockets": [
+        [
+          31.5,
+          102.75
+        ],
+        [
+          77.5,
+          31.75
+        ],
+        [
+          123.5,
+          102.75
+        ]
+      ],
+      "path": "assets_v3/comp_arch_mint.webp",
+      "bytes": 12842,
+      "note": "白色包边与侧面已含，螺丝分离。face 为顶面矩形，sockets 为原画示范孔心，均相对整张左上。"
+    },
+    {
+      "name": "comp_arch_lilac",
+      "logicalW": 155,
+      "logicalH": 136,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "category": "component",
+      "shape": "arch",
+      "label": "拱形",
+      "tone": "lilac",
+      "face": [
+        10,
+        10,
+        135,
+        116
+      ],
+      "sockets": [
+        [
+          31.5,
+          102.75
+        ],
+        [
+          77.5,
+          31.75
+        ],
+        [
+          123.5,
+          102.75
+        ]
+      ],
+      "path": "assets_v3/comp_arch_lilac.webp",
+      "bytes": 13138,
+      "note": "白色包边与侧面已含，螺丝分离。face 为顶面矩形，sockets 为原画示范孔心，均相对整张左上。"
+    },
+    {
+      "name": "comp_arch_cream",
+      "logicalW": 155,
+      "logicalH": 136,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "category": "component",
+      "shape": "arch",
+      "label": "拱形",
+      "tone": "cream",
+      "face": [
+        10,
+        10,
+        135,
+        116
+      ],
+      "sockets": [
+        [
+          31.5,
+          102.75
+        ],
+        [
+          77.5,
+          31.75
+        ],
+        [
+          123.5,
+          102.75
+        ]
+      ],
+      "path": "assets_v3/comp_arch_cream.webp",
+      "bytes": 12940,
+      "note": "白色包边与侧面已含，螺丝分离。face 为顶面矩形，sockets 为原画示范孔心，均相对整张左上。"
+    },
+    {
+      "name": "comp_arch_sky",
+      "logicalW": 155,
+      "logicalH": 136,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "category": "component",
+      "shape": "arch",
+      "label": "拱形",
+      "tone": "sky",
+      "face": [
+        10,
+        10,
+        135,
+        116
+      ],
+      "sockets": [
+        [
+          31.5,
+          102.75
+        ],
+        [
+          77.5,
+          31.75
+        ],
+        [
+          123.5,
+          102.75
+        ]
+      ],
+      "path": "assets_v3/comp_arch_sky.webp",
+      "bytes": 12818,
+      "note": "白色包边与侧面已含，螺丝分离。face 为顶面矩形，sockets 为原画示范孔心，均相对整张左上。"
+    },
+    {
+      "name": "comp_petal_pink",
+      "logicalW": 138,
+      "logicalH": 138,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "category": "component",
+      "shape": "petal",
+      "label": "花瓣",
+      "tone": "pink",
+      "face": [
+        10,
+        10,
+        118,
+        118
+      ],
+      "sockets": [
+        [
+          40.5,
+          40.5
+        ],
+        [
+          97.5,
+          40.5
+        ],
+        [
+          40.5,
+          97.5
+        ],
+        [
+          97.5,
+          97.5
+        ]
+      ],
+      "path": "assets_v3/comp_petal_pink.webp",
+      "bytes": 13718,
+      "note": "白色包边与侧面已含，螺丝分离。face 为顶面矩形，sockets 为原画示范孔心，均相对整张左上。"
+    },
+    {
+      "name": "comp_petal_coral",
+      "logicalW": 138,
+      "logicalH": 138,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "category": "component",
+      "shape": "petal",
+      "label": "花瓣",
+      "tone": "coral",
+      "face": [
+        10,
+        10,
+        118,
+        118
+      ],
+      "sockets": [
+        [
+          40.5,
+          40.5
+        ],
+        [
+          97.5,
+          40.5
+        ],
+        [
+          40.5,
+          97.5
+        ],
+        [
+          97.5,
+          97.5
+        ]
+      ],
+      "path": "assets_v3/comp_petal_coral.webp",
+      "bytes": 14456,
+      "note": "白色包边与侧面已含，螺丝分离。face 为顶面矩形，sockets 为原画示范孔心，均相对整张左上。"
+    },
+    {
+      "name": "comp_petal_mint",
+      "logicalW": 138,
+      "logicalH": 138,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "category": "component",
+      "shape": "petal",
+      "label": "花瓣",
+      "tone": "mint",
+      "face": [
+        10,
+        10,
+        118,
+        118
+      ],
+      "sockets": [
+        [
+          40.5,
+          40.5
+        ],
+        [
+          97.5,
+          40.5
+        ],
+        [
+          40.5,
+          97.5
+        ],
+        [
+          97.5,
+          97.5
+        ]
+      ],
+      "path": "assets_v3/comp_petal_mint.webp",
+      "bytes": 13550,
+      "note": "白色包边与侧面已含，螺丝分离。face 为顶面矩形，sockets 为原画示范孔心，均相对整张左上。"
+    },
+    {
+      "name": "comp_petal_lilac",
+      "logicalW": 138,
+      "logicalH": 138,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "category": "component",
+      "shape": "petal",
+      "label": "花瓣",
+      "tone": "lilac",
+      "face": [
+        10,
+        10,
+        118,
+        118
+      ],
+      "sockets": [
+        [
+          40.5,
+          40.5
+        ],
+        [
+          97.5,
+          40.5
+        ],
+        [
+          40.5,
+          97.5
+        ],
+        [
+          97.5,
+          97.5
+        ]
+      ],
+      "path": "assets_v3/comp_petal_lilac.webp",
+      "bytes": 13974,
+      "note": "白色包边与侧面已含，螺丝分离。face 为顶面矩形，sockets 为原画示范孔心，均相对整张左上。"
+    },
+    {
+      "name": "comp_petal_cream",
+      "logicalW": 138,
+      "logicalH": 138,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "category": "component",
+      "shape": "petal",
+      "label": "花瓣",
+      "tone": "cream",
+      "face": [
+        10,
+        10,
+        118,
+        118
+      ],
+      "sockets": [
+        [
+          40.5,
+          40.5
+        ],
+        [
+          97.5,
+          40.5
+        ],
+        [
+          40.5,
+          97.5
+        ],
+        [
+          97.5,
+          97.5
+        ]
+      ],
+      "path": "assets_v3/comp_petal_cream.webp",
+      "bytes": 13944,
+      "note": "白色包边与侧面已含，螺丝分离。face 为顶面矩形，sockets 为原画示范孔心，均相对整张左上。"
+    },
+    {
+      "name": "comp_petal_sky",
+      "logicalW": 138,
+      "logicalH": 138,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "category": "component",
+      "shape": "petal",
+      "label": "花瓣",
+      "tone": "sky",
+      "face": [
+        10,
+        10,
+        118,
+        118
+      ],
+      "sockets": [
+        [
+          40.5,
+          40.5
+        ],
+        [
+          97.5,
+          40.5
+        ],
+        [
+          40.5,
+          97.5
+        ],
+        [
+          97.5,
+          97.5
+        ]
+      ],
+      "path": "assets_v3/comp_petal_sky.webp",
+      "bytes": 14044,
+      "note": "白色包边与侧面已含，螺丝分离。face 为顶面矩形，sockets 为原画示范孔心，均相对整张左上。"
+    },
+    {
+      "name": "comp_tri_pink",
+      "logicalW": 160,
+      "logicalH": 133,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "category": "component",
+      "shape": "tri",
+      "label": "圆角三角",
+      "tone": "pink",
+      "face": [
+        10,
+        10,
+        140,
+        113
+      ],
+      "sockets": [
+        [
+          80,
+          42.13
+        ],
+        [
+          40,
+          98.63
+        ],
+        [
+          120,
+          98.63
+        ]
+      ],
+      "path": "assets_v3/comp_tri_pink.webp",
+      "bytes": 7846,
+      "note": "白色包边与侧面已含，螺丝分离。face 为顶面矩形，sockets 为原画示范孔心，均相对整张左上。"
+    },
+    {
+      "name": "comp_tri_coral",
+      "logicalW": 160,
+      "logicalH": 133,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "category": "component",
+      "shape": "tri",
+      "label": "圆角三角",
+      "tone": "coral",
+      "face": [
+        10,
+        10,
+        140,
+        113
+      ],
+      "sockets": [
+        [
+          80,
+          42.13
+        ],
+        [
+          40,
+          98.63
+        ],
+        [
+          120,
+          98.63
+        ]
+      ],
+      "path": "assets_v3/comp_tri_coral.webp",
+      "bytes": 8262,
+      "note": "白色包边与侧面已含，螺丝分离。face 为顶面矩形，sockets 为原画示范孔心，均相对整张左上。"
+    },
+    {
+      "name": "comp_tri_mint",
+      "logicalW": 160,
+      "logicalH": 133,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "category": "component",
+      "shape": "tri",
+      "label": "圆角三角",
+      "tone": "mint",
+      "face": [
+        10,
+        10,
+        140,
+        113
+      ],
+      "sockets": [
+        [
+          80,
+          42.13
+        ],
+        [
+          40,
+          98.63
+        ],
+        [
+          120,
+          98.63
+        ]
+      ],
+      "path": "assets_v3/comp_tri_mint.webp",
+      "bytes": 7750,
+      "note": "白色包边与侧面已含，螺丝分离。face 为顶面矩形，sockets 为原画示范孔心，均相对整张左上。"
+    },
+    {
+      "name": "comp_tri_lilac",
+      "logicalW": 160,
+      "logicalH": 133,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "category": "component",
+      "shape": "tri",
+      "label": "圆角三角",
+      "tone": "lilac",
+      "face": [
+        10,
+        10,
+        140,
+        113
+      ],
+      "sockets": [
+        [
+          80,
+          42.13
+        ],
+        [
+          40,
+          98.63
+        ],
+        [
+          120,
+          98.63
+        ]
+      ],
+      "path": "assets_v3/comp_tri_lilac.webp",
+      "bytes": 8008,
+      "note": "白色包边与侧面已含，螺丝分离。face 为顶面矩形，sockets 为原画示范孔心，均相对整张左上。"
+    },
+    {
+      "name": "comp_tri_cream",
+      "logicalW": 160,
+      "logicalH": 133,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "category": "component",
+      "shape": "tri",
+      "label": "圆角三角",
+      "tone": "cream",
+      "face": [
+        10,
+        10,
+        140,
+        113
+      ],
+      "sockets": [
+        [
+          80,
+          42.13
+        ],
+        [
+          40,
+          98.63
+        ],
+        [
+          120,
+          98.63
+        ]
+      ],
+      "path": "assets_v3/comp_tri_cream.webp",
+      "bytes": 7756,
+      "note": "白色包边与侧面已含，螺丝分离。face 为顶面矩形，sockets 为原画示范孔心，均相对整张左上。"
+    },
+    {
+      "name": "comp_tri_sky",
+      "logicalW": 160,
+      "logicalH": 133,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "category": "component",
+      "shape": "tri",
+      "label": "圆角三角",
+      "tone": "sky",
+      "face": [
+        10,
+        10,
+        140,
+        113
+      ],
+      "sockets": [
+        [
+          80,
+          42.13
+        ],
+        [
+          40,
+          98.63
+        ],
+        [
+          120,
+          98.63
+        ]
+      ],
+      "path": "assets_v3/comp_tri_sky.webp",
+      "bytes": 7988,
+      "note": "白色包边与侧面已含，螺丝分离。face 为顶面矩形，sockets 为原画示范孔心，均相对整张左上。"
+    },
+    {
+      "name": "comp_hex_pink",
+      "logicalW": 150,
+      "logicalH": 130,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "category": "component",
+      "shape": "hex",
+      "label": "六边形",
+      "tone": "pink",
+      "face": [
+        10,
+        10,
+        130,
+        110
+      ],
+      "sockets": [
+        [
+          75,
+          32.5
+        ],
+        [
+          112,
+          65
+        ],
+        [
+          38,
+          65
+        ],
+        [
+          75,
+          97.5
+        ]
+      ],
+      "path": "assets_v3/comp_hex_pink.webp",
+      "bytes": 9596,
+      "note": "白色包边与侧面已含，螺丝分离。face 为顶面矩形，sockets 为原画示范孔心，均相对整张左上。"
+    },
+    {
+      "name": "comp_hex_coral",
+      "logicalW": 150,
+      "logicalH": 130,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "category": "component",
+      "shape": "hex",
+      "label": "六边形",
+      "tone": "coral",
+      "face": [
+        10,
+        10,
+        130,
+        110
+      ],
+      "sockets": [
+        [
+          75,
+          32.5
+        ],
+        [
+          112,
+          65
+        ],
+        [
+          38,
+          65
+        ],
+        [
+          75,
+          97.5
+        ]
+      ],
+      "path": "assets_v3/comp_hex_coral.webp",
+      "bytes": 10054,
+      "note": "白色包边与侧面已含，螺丝分离。face 为顶面矩形，sockets 为原画示范孔心，均相对整张左上。"
+    },
+    {
+      "name": "comp_hex_mint",
+      "logicalW": 150,
+      "logicalH": 130,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "category": "component",
+      "shape": "hex",
+      "label": "六边形",
+      "tone": "mint",
+      "face": [
+        10,
+        10,
+        130,
+        110
+      ],
+      "sockets": [
+        [
+          75,
+          32.5
+        ],
+        [
+          112,
+          65
+        ],
+        [
+          38,
+          65
+        ],
+        [
+          75,
+          97.5
+        ]
+      ],
+      "path": "assets_v3/comp_hex_mint.webp",
+      "bytes": 9382,
+      "note": "白色包边与侧面已含，螺丝分离。face 为顶面矩形，sockets 为原画示范孔心，均相对整张左上。"
+    },
+    {
+      "name": "comp_hex_lilac",
+      "logicalW": 150,
+      "logicalH": 130,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "category": "component",
+      "shape": "hex",
+      "label": "六边形",
+      "tone": "lilac",
+      "face": [
+        10,
+        10,
+        130,
+        110
+      ],
+      "sockets": [
+        [
+          75,
+          32.5
+        ],
+        [
+          112,
+          65
+        ],
+        [
+          38,
+          65
+        ],
+        [
+          75,
+          97.5
+        ]
+      ],
+      "path": "assets_v3/comp_hex_lilac.webp",
+      "bytes": 9716,
+      "note": "白色包边与侧面已含，螺丝分离。face 为顶面矩形，sockets 为原画示范孔心，均相对整张左上。"
+    },
+    {
+      "name": "comp_hex_cream",
+      "logicalW": 150,
+      "logicalH": 130,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "category": "component",
+      "shape": "hex",
+      "label": "六边形",
+      "tone": "cream",
+      "face": [
+        10,
+        10,
+        130,
+        110
+      ],
+      "sockets": [
+        [
+          75,
+          32.5
+        ],
+        [
+          112,
+          65
+        ],
+        [
+          38,
+          65
+        ],
+        [
+          75,
+          97.5
+        ]
+      ],
+      "path": "assets_v3/comp_hex_cream.webp",
+      "bytes": 9540,
+      "note": "白色包边与侧面已含，螺丝分离。face 为顶面矩形，sockets 为原画示范孔心，均相对整张左上。"
+    },
+    {
+      "name": "comp_hex_sky",
+      "logicalW": 150,
+      "logicalH": 130,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "category": "component",
+      "shape": "hex",
+      "label": "六边形",
+      "tone": "sky",
+      "face": [
+        10,
+        10,
+        130,
+        110
+      ],
+      "sockets": [
+        [
+          75,
+          32.5
+        ],
+        [
+          112,
+          65
+        ],
+        [
+          38,
+          65
+        ],
+        [
+          75,
+          97.5
+        ]
+      ],
+      "path": "assets_v3/comp_hex_sky.webp",
+      "bytes": 9792,
+      "note": "白色包边与侧面已含，螺丝分离。face 为顶面矩形，sockets 为原画示范孔心，均相对整张左上。"
+    },
+    {
+      "name": "comp_star_pink",
+      "logicalW": 162,
+      "logicalH": 155,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "category": "component",
+      "shape": "star",
+      "label": "星形",
+      "tone": "pink",
+      "face": [
+        10,
+        10,
+        142,
+        135
+      ],
+      "sockets": [
+        [
+          81,
+          46.02
+        ],
+        [
+          53,
+          107.02
+        ],
+        [
+          109,
+          107.02
+        ]
+      ],
+      "path": "assets_v3/comp_star_pink.webp",
+      "bytes": 13538,
+      "note": "白色包边与侧面已含，螺丝分离。face 为顶面矩形，sockets 为原画示范孔心，均相对整张左上。"
+    },
+    {
+      "name": "comp_star_coral",
+      "logicalW": 162,
+      "logicalH": 155,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "category": "component",
+      "shape": "star",
+      "label": "星形",
+      "tone": "coral",
+      "face": [
+        10,
+        10,
+        142,
+        135
+      ],
+      "sockets": [
+        [
+          81,
+          46.02
+        ],
+        [
+          53,
+          107.02
+        ],
+        [
+          109,
+          107.02
+        ]
+      ],
+      "path": "assets_v3/comp_star_coral.webp",
+      "bytes": 14272,
+      "note": "白色包边与侧面已含，螺丝分离。face 为顶面矩形，sockets 为原画示范孔心，均相对整张左上。"
+    },
+    {
+      "name": "comp_star_mint",
+      "logicalW": 162,
+      "logicalH": 155,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "category": "component",
+      "shape": "star",
+      "label": "星形",
+      "tone": "mint",
+      "face": [
+        10,
+        10,
+        142,
+        135
+      ],
+      "sockets": [
+        [
+          81,
+          46.02
+        ],
+        [
+          53,
+          107.02
+        ],
+        [
+          109,
+          107.02
+        ]
+      ],
+      "path": "assets_v3/comp_star_mint.webp",
+      "bytes": 13406,
+      "note": "白色包边与侧面已含，螺丝分离。face 为顶面矩形，sockets 为原画示范孔心，均相对整张左上。"
+    },
+    {
+      "name": "comp_star_lilac",
+      "logicalW": 162,
+      "logicalH": 155,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "category": "component",
+      "shape": "star",
+      "label": "星形",
+      "tone": "lilac",
+      "face": [
+        10,
+        10,
+        142,
+        135
+      ],
+      "sockets": [
+        [
+          81,
+          46.02
+        ],
+        [
+          53,
+          107.02
+        ],
+        [
+          109,
+          107.02
+        ]
+      ],
+      "path": "assets_v3/comp_star_lilac.webp",
+      "bytes": 13536,
+      "note": "白色包边与侧面已含，螺丝分离。face 为顶面矩形，sockets 为原画示范孔心，均相对整张左上。"
+    },
+    {
+      "name": "comp_star_cream",
+      "logicalW": 162,
+      "logicalH": 155,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "category": "component",
+      "shape": "star",
+      "label": "星形",
+      "tone": "cream",
+      "face": [
+        10,
+        10,
+        142,
+        135
+      ],
+      "sockets": [
+        [
+          81,
+          46.02
+        ],
+        [
+          53,
+          107.02
+        ],
+        [
+          109,
+          107.02
+        ]
+      ],
+      "path": "assets_v3/comp_star_cream.webp",
+      "bytes": 13632,
+      "note": "白色包边与侧面已含，螺丝分离。face 为顶面矩形，sockets 为原画示范孔心，均相对整张左上。"
+    },
+    {
+      "name": "comp_star_sky",
+      "logicalW": 162,
+      "logicalH": 155,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "category": "component",
+      "shape": "star",
+      "label": "星形",
+      "tone": "sky",
+      "face": [
+        10,
+        10,
+        142,
+        135
+      ],
+      "sockets": [
+        [
+          81,
+          46.02
+        ],
+        [
+          53,
+          107.02
+        ],
+        [
+          109,
+          107.02
+        ]
+      ],
+      "path": "assets_v3/comp_star_sky.webp",
+      "bytes": 13708,
+      "note": "白色包边与侧面已含，螺丝分离。face 为顶面矩形，sockets 为原画示范孔心，均相对整张左上。"
+    },
+    {
+      "name": "comp_flower_pink",
+      "logicalW": 143,
+      "logicalH": 152,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "category": "component",
+      "shape": "flower",
+      "label": "花朵",
+      "tone": "pink",
+      "face": [
+        10,
+        10,
+        123,
+        132
+      ],
+      "sockets": [
+        [
+          71.5,
+          41.5
+        ],
+        [
+          37,
+          76
+        ],
+        [
+          106,
+          76
+        ],
+        [
+          71.5,
+          110.5
+        ]
+      ],
+      "path": "assets_v3/comp_flower_pink.webp",
+      "bytes": 13080,
+      "note": "白色包边与侧面已含，螺丝分离。face 为顶面矩形，sockets 为原画示范孔心，均相对整张左上。"
+    },
+    {
+      "name": "comp_flower_coral",
+      "logicalW": 143,
+      "logicalH": 152,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "category": "component",
+      "shape": "flower",
+      "label": "花朵",
+      "tone": "coral",
+      "face": [
+        10,
+        10,
+        123,
+        132
+      ],
+      "sockets": [
+        [
+          71.5,
+          41.5
+        ],
+        [
+          37,
+          76
+        ],
+        [
+          106,
+          76
+        ],
+        [
+          71.5,
+          110.5
+        ]
+      ],
+      "path": "assets_v3/comp_flower_coral.webp",
+      "bytes": 13902,
+      "note": "白色包边与侧面已含，螺丝分离。face 为顶面矩形，sockets 为原画示范孔心，均相对整张左上。"
+    },
+    {
+      "name": "comp_flower_mint",
+      "logicalW": 143,
+      "logicalH": 152,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "category": "component",
+      "shape": "flower",
+      "label": "花朵",
+      "tone": "mint",
+      "face": [
+        10,
+        10,
+        123,
+        132
+      ],
+      "sockets": [
+        [
+          71.5,
+          41.5
+        ],
+        [
+          37,
+          76
+        ],
+        [
+          106,
+          76
+        ],
+        [
+          71.5,
+          110.5
+        ]
+      ],
+      "path": "assets_v3/comp_flower_mint.webp",
+      "bytes": 12866,
+      "note": "白色包边与侧面已含，螺丝分离。face 为顶面矩形，sockets 为原画示范孔心，均相对整张左上。"
+    },
+    {
+      "name": "comp_flower_lilac",
+      "logicalW": 143,
+      "logicalH": 152,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "category": "component",
+      "shape": "flower",
+      "label": "花朵",
+      "tone": "lilac",
+      "face": [
+        10,
+        10,
+        123,
+        132
+      ],
+      "sockets": [
+        [
+          71.5,
+          41.5
+        ],
+        [
+          37,
+          76
+        ],
+        [
+          106,
+          76
+        ],
+        [
+          71.5,
+          110.5
+        ]
+      ],
+      "path": "assets_v3/comp_flower_lilac.webp",
+      "bytes": 13294,
+      "note": "白色包边与侧面已含，螺丝分离。face 为顶面矩形，sockets 为原画示范孔心，均相对整张左上。"
+    },
+    {
+      "name": "comp_flower_cream",
+      "logicalW": 143,
+      "logicalH": 152,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "category": "component",
+      "shape": "flower",
+      "label": "花朵",
+      "tone": "cream",
+      "face": [
+        10,
+        10,
+        123,
+        132
+      ],
+      "sockets": [
+        [
+          71.5,
+          41.5
+        ],
+        [
+          37,
+          76
+        ],
+        [
+          106,
+          76
+        ],
+        [
+          71.5,
+          110.5
+        ]
+      ],
+      "path": "assets_v3/comp_flower_cream.webp",
+      "bytes": 13290,
+      "note": "白色包边与侧面已含，螺丝分离。face 为顶面矩形，sockets 为原画示范孔心，均相对整张左上。"
+    },
+    {
+      "name": "comp_flower_sky",
+      "logicalW": 143,
+      "logicalH": 152,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "category": "component",
+      "shape": "flower",
+      "label": "花朵",
+      "tone": "sky",
+      "face": [
+        10,
+        10,
+        123,
+        132
+      ],
+      "sockets": [
+        [
+          71.5,
+          41.5
+        ],
+        [
+          37,
+          76
+        ],
+        [
+          106,
+          76
+        ],
+        [
+          71.5,
+          110.5
+        ]
+      ],
+      "path": "assets_v3/comp_flower_sky.webp",
+      "bytes": 13260,
+      "note": "白色包边与侧面已含，螺丝分离。face 为顶面矩形，sockets 为原画示范孔心，均相对整张左上。"
+    },
+    {
+      "name": "screw_green",
+      "logicalW": 40,
+      "logicalH": 40,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "category": "screw",
+      "tone": "green",
+      "visibleRatio": 0.8,
+      "path": "assets_v3/screw_green.png",
+      "bytes": 6998,
+      "note": "带金属边的圆头十字螺丝。按半径 × 2.5 绘制，gray 为遮挡态。"
+    },
+    {
+      "name": "screw_cyan",
+      "logicalW": 40,
+      "logicalH": 40,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "category": "screw",
+      "tone": "cyan",
+      "visibleRatio": 0.8,
+      "path": "assets_v3/screw_cyan.png",
+      "bytes": 6771,
+      "note": "带金属边的圆头十字螺丝。按半径 × 2.5 绘制，gray 为遮挡态。"
+    },
+    {
+      "name": "screw_yellow",
+      "logicalW": 40,
+      "logicalH": 40,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "category": "screw",
+      "tone": "yellow",
+      "visibleRatio": 0.8,
+      "path": "assets_v3/screw_yellow.png",
+      "bytes": 6869,
+      "note": "带金属边的圆头十字螺丝。按半径 × 2.5 绘制，gray 为遮挡态。"
+    },
+    {
+      "name": "screw_orange",
+      "logicalW": 40,
+      "logicalH": 40,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "category": "screw",
+      "tone": "orange",
+      "visibleRatio": 0.8,
+      "path": "assets_v3/screw_orange.png",
+      "bytes": 6912,
+      "note": "带金属边的圆头十字螺丝。按半径 × 2.5 绘制，gray 为遮挡态。"
+    },
+    {
+      "name": "screw_purple",
+      "logicalW": 40,
+      "logicalH": 40,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "category": "screw",
+      "tone": "purple",
+      "visibleRatio": 0.8,
+      "path": "assets_v3/screw_purple.png",
+      "bytes": 6785,
+      "note": "带金属边的圆头十字螺丝。按半径 × 2.5 绘制，gray 为遮挡态。"
+    },
+    {
+      "name": "screw_blue",
+      "logicalW": 40,
+      "logicalH": 40,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "category": "screw",
+      "tone": "blue",
+      "visibleRatio": 0.8,
+      "path": "assets_v3/screw_blue.png",
+      "bytes": 6794,
+      "note": "带金属边的圆头十字螺丝。按半径 × 2.5 绘制，gray 为遮挡态。"
+    },
+    {
+      "name": "screw_gray",
+      "logicalW": 40,
+      "logicalH": 40,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "category": "screw",
+      "tone": "gray",
+      "visibleRatio": 0.8,
+      "path": "assets_v3/screw_gray.png",
+      "bytes": 6607,
+      "note": "带金属边的圆头十字螺丝。按半径 × 2.5 绘制，gray 为遮挡态。"
+    },
+    {
+      "name": "screw_pink",
+      "logicalW": 40,
+      "logicalH": 40,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "category": "screw",
+      "tone": "pink",
+      "visibleRatio": 0.8,
+      "path": "assets_v3/screw_pink.png",
+      "bytes": 6808,
+      "note": "带金属边的圆头十字螺丝。按半径 × 2.5 绘制，gray 为遮挡态。"
+    },
+    {
+      "name": "box_green",
+      "logicalW": 80,
+      "logicalH": 90,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "category": "box",
+      "tone": "green",
+      "holesUV": [
+        [
+          0.5,
+          0.32
+        ],
+        [
+          0.28,
+          0.692
+        ],
+        [
+          0.72,
+          0.692
+        ]
+      ],
+      "capDrawSize": 30,
+      "path": "assets_v3/box_green.png",
+      "bytes": 6989,
+      "note": "盒孔按 holesUV 相对整张定位，上、左下、右下顺序。box_locked 已印字。"
+    },
+    {
+      "name": "box_cyan",
+      "logicalW": 80,
+      "logicalH": 90,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "category": "box",
+      "tone": "cyan",
+      "holesUV": [
+        [
+          0.5,
+          0.32
+        ],
+        [
+          0.28,
+          0.692
+        ],
+        [
+          0.72,
+          0.692
+        ]
+      ],
+      "capDrawSize": 30,
+      "path": "assets_v3/box_cyan.png",
+      "bytes": 6973,
+      "note": "盒孔按 holesUV 相对整张定位，上、左下、右下顺序。box_locked 已印字。"
+    },
+    {
+      "name": "box_yellow",
+      "logicalW": 80,
+      "logicalH": 90,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "category": "box",
+      "tone": "yellow",
+      "holesUV": [
+        [
+          0.5,
+          0.32
+        ],
+        [
+          0.28,
+          0.692
+        ],
+        [
+          0.72,
+          0.692
+        ]
+      ],
+      "capDrawSize": 30,
+      "path": "assets_v3/box_yellow.png",
+      "bytes": 6895,
+      "note": "盒孔按 holesUV 相对整张定位，上、左下、右下顺序。box_locked 已印字。"
+    },
+    {
+      "name": "box_pink",
+      "logicalW": 80,
+      "logicalH": 90,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "category": "box",
+      "tone": "pink",
+      "holesUV": [
+        [
+          0.5,
+          0.32
+        ],
+        [
+          0.28,
+          0.692
+        ],
+        [
+          0.72,
+          0.692
+        ]
+      ],
+      "capDrawSize": 30,
+      "path": "assets_v3/box_pink.png",
+      "bytes": 6864,
+      "note": "盒孔按 holesUV 相对整张定位，上、左下、右下顺序。box_locked 已印字。"
+    },
+    {
+      "name": "box_purple",
+      "logicalW": 80,
+      "logicalH": 90,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "category": "box",
+      "tone": "purple",
+      "holesUV": [
+        [
+          0.5,
+          0.32
+        ],
+        [
+          0.28,
+          0.692
+        ],
+        [
+          0.72,
+          0.692
+        ]
+      ],
+      "capDrawSize": 30,
+      "path": "assets_v3/box_purple.png",
+      "bytes": 6871,
+      "note": "盒孔按 holesUV 相对整张定位，上、左下、右下顺序。box_locked 已印字。"
+    },
+    {
+      "name": "box_orange",
+      "logicalW": 80,
+      "logicalH": 90,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "category": "box",
+      "tone": "orange",
+      "holesUV": [
+        [
+          0.5,
+          0.32
+        ],
+        [
+          0.28,
+          0.692
+        ],
+        [
+          0.72,
+          0.692
+        ]
+      ],
+      "capDrawSize": 30,
+      "path": "assets_v3/box_orange.png",
+      "bytes": 6886,
+      "note": "盒孔按 holesUV 相对整张定位，上、左下、右下顺序。box_locked 已印字。"
+    },
+    {
+      "name": "box_blue",
+      "logicalW": 80,
+      "logicalH": 90,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "category": "box",
+      "tone": "blue",
+      "holesUV": [
+        [
+          0.5,
+          0.32
+        ],
+        [
+          0.28,
+          0.692
+        ],
+        [
+          0.72,
+          0.692
+        ]
+      ],
+      "capDrawSize": 30,
+      "path": "assets_v3/box_blue.png",
+      "bytes": 6903,
+      "note": "盒孔按 holesUV 相对整张定位，上、左下、右下顺序。box_locked 已印字。"
+    },
+    {
+      "name": "box_locked",
+      "logicalW": 80,
+      "logicalH": 90,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "category": "box",
+      "tone": "locked",
+      "labelBaked": true,
+      "path": "assets_v3/box_locked.png",
+      "bytes": 15500,
+      "note": "盒孔按 holesUV 相对整张定位，上、左下、右下顺序。box_locked 已印字。"
+    },
+    {
+      "name": "bg_light_v3",
+      "logicalW": 360,
+      "logicalH": 640,
+      "anchor": [
+        0,
+        0
+      ],
+      "category": "bg_light_v3",
+      "path": "assets_v3/bg_light_v3.webp",
+      "bytes": 6540,
+      "note": "背景按屏幕等比填满。"
+    },
+    {
+      "name": "progress_box",
+      "logicalW": 52,
+      "logicalH": 40,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "category": "progress_box",
+      "path": "assets_v3/progress_box.png",
+      "bytes": 5233,
+      "note": "浅灰金属箱，不含进度文字。"
+    },
+    {
+      "name": "slot_empty",
+      "logicalW": 42,
+      "logicalH": 42,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "category": "slot_empty",
+      "path": "assets_v3/slot_empty.png",
+      "bytes": 6314,
+      "note": "空槽居中叠放螺丝帽。"
+    },
+    {
+      "name": "btn_tool",
+      "logicalW": 108,
+      "logicalH": 54,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "slice": [
+        16,
+        16,
+        16,
+        16
+      ],
+      "category": "btn_tool",
+      "path": "assets_v3/btn_tool.png",
+      "bytes": 4127,
+      "note": "道具蓝色底板。可组合 icon_* 与动态文字。"
+    },
+    {
+      "name": "tool_slot",
+      "logicalW": 90,
+      "logicalH": 68,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "labelBaked": true,
+      "category": "tool",
+      "path": "assets_v3/tool_slot.png",
+      "bytes": 15330,
+      "note": "含图标、标签、右上加号的完整道具键，按整张显示。"
+    },
+    {
+      "name": "icon_slot",
+      "logicalW": 44,
+      "logicalH": 44,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "category": "icon",
+      "path": "assets_v3/icon_slot.png",
+      "bytes": 5719,
+      "note": "透明独立图标。暂停与设置含蓝色圆底。"
+    },
+    {
+      "name": "tool_clear",
+      "logicalW": 90,
+      "logicalH": 68,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "labelBaked": true,
+      "category": "tool",
+      "path": "assets_v3/tool_clear.png",
+      "bytes": 17869,
+      "note": "含图标、标签、右上加号的完整道具键，按整张显示。"
+    },
+    {
+      "name": "icon_clear",
+      "logicalW": 44,
+      "logicalH": 44,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "category": "icon",
+      "path": "assets_v3/icon_clear.png",
+      "bytes": 6649,
+      "note": "透明独立图标。暂停与设置含蓝色圆底。"
+    },
+    {
+      "name": "tool_melt",
+      "logicalW": 90,
+      "logicalH": 68,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "labelBaked": true,
+      "category": "tool",
+      "path": "assets_v3/tool_melt.png",
+      "bytes": 15518,
+      "note": "含图标、标签、右上加号的完整道具键，按整张显示。"
+    },
+    {
+      "name": "icon_melt",
+      "logicalW": 44,
+      "logicalH": 44,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "category": "icon",
+      "path": "assets_v3/icon_melt.png",
+      "bytes": 4766,
+      "note": "透明独立图标。暂停与设置含蓝色圆底。"
+    },
+    {
+      "name": "logo",
+      "logicalW": 310,
+      "logicalH": 86,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "labelBaked": true,
+      "category": "logo",
+      "path": "assets_v3/logo.png",
+      "bytes": 53888,
+      "note": "标题已印字。"
+    },
+    {
+      "name": "btn_primary",
+      "logicalW": 196,
+      "logicalH": 60,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "slice": [
+        30,
+        21,
+        30,
+        21
+      ],
+      "category": "btn",
+      "path": "assets_v3/btn_primary.png",
+      "bytes": 6991,
+      "note": "空白圆角按钮，文字随页面状态绘制。"
+    },
+    {
+      "name": "btn_secondary",
+      "logicalW": 196,
+      "logicalH": 60,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "slice": [
+        30,
+        21,
+        30,
+        21
+      ],
+      "category": "btn",
+      "path": "assets_v3/btn_secondary.png",
+      "bytes": 7375,
+      "note": "空白圆角按钮，文字随页面状态绘制。"
+    },
+    {
+      "name": "node_open",
+      "logicalW": 60,
+      "logicalH": 60,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "category": "node",
+      "path": "assets_v3/node_open.png",
+      "bytes": 7615,
+      "note": "无锁关卡节点，序号与星级独立叠加。"
+    },
+    {
+      "name": "node_current",
+      "logicalW": 60,
+      "logicalH": 60,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "category": "node",
+      "path": "assets_v3/node_current.png",
+      "bytes": 6839,
+      "note": "无锁关卡节点，序号与星级独立叠加。"
+    },
+    {
+      "name": "node_clear",
+      "logicalW": 60,
+      "logicalH": 60,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "category": "node",
+      "path": "assets_v3/node_clear.png",
+      "bytes": 7654,
+      "note": "无锁关卡节点，序号与星级独立叠加。"
+    },
+    {
+      "name": "icon_pause",
+      "logicalW": 44,
+      "logicalH": 44,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "category": "icon",
+      "path": "assets_v3/icon_pause.png",
+      "bytes": 6766,
+      "note": "透明独立图标。暂停与设置含蓝色圆底。"
+    },
+    {
+      "name": "icon_settings",
+      "logicalW": 44,
+      "logicalH": 44,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "category": "icon",
+      "path": "assets_v3/icon_settings.png",
+      "bytes": 7365,
+      "note": "透明独立图标。暂停与设置含蓝色圆底。"
+    },
+    {
+      "name": "panel",
+      "logicalW": 84,
+      "logicalH": 84,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "slice": [
+        17,
+        17,
+        17,
+        17
+      ],
+      "category": "panel",
+      "path": "assets_v3/panel.png",
+      "bytes": 3870,
+      "note": "白底蓝边九宫格。"
+    },
+    {
+      "name": "star_full",
+      "logicalW": 80,
+      "logicalH": 80,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "category": "star",
+      "path": "assets_v3/star_full.png",
+      "bytes": 10277,
+      "note": "亮星、空星和发光版。发光版自带星体并按原尺寸绘制。"
+    },
+    {
+      "name": "star_empty",
+      "logicalW": 80,
+      "logicalH": 80,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "category": "star",
+      "path": "assets_v3/star_empty.png",
+      "bytes": 10494,
+      "note": "亮星、空星和发光版。发光版自带星体并按原尺寸绘制。"
+    },
+    {
+      "name": "star_glow",
+      "logicalW": 104,
+      "logicalH": 104,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "category": "star",
+      "path": "assets_v3/star_glow.png",
+      "bytes": 40778,
+      "note": "亮星、空星和发光版。发光版自带星体并按原尺寸绘制。"
+    },
+    {
+      "name": "coin",
+      "logicalW": 48,
+      "logicalH": 48,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "category": "coin",
+      "path": "assets_v3/coin.png",
+      "bytes": 9414,
+      "note": "单枚星币，不含数量。"
+    }
+  ]
+}

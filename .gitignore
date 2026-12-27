@@ -1,0 +1,11 @@
+node_modules/
+.tmp/
+dist/
+publish/
+__pycache__/
+*.log
+*.pid
+.douyin-interact-bridge-cli/
+.tools/
+release/*.zip
+sculta-output/

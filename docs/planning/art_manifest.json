@@ -1,0 +1,767 @@
+{
+  "version": 2,
+  "design": [
+    360,
+    640
+  ],
+  "scale": 2,
+  "palette": {
+    "green": "#5FD23A",
+    "cyan": "#2EC4D6",
+    "yellow": "#F5C227",
+    "pink": "#F06CA8",
+    "purple": "#A66BE0",
+    "orange": "#F58A2E"
+  },
+  "sliceOrder": [
+    "left",
+    "top",
+    "right",
+    "bottom"
+  ],
+  "assets": [
+    {
+      "name": "bg_light",
+      "path": "assets_v2/bg_light.webp",
+      "logicalW": 360,
+      "logicalH": 640,
+      "anchor": [
+        0,
+        0
+      ],
+      "bytes": 7536
+    },
+    {
+      "name": "box_locked",
+      "path": "assets_v2/box_locked.png",
+      "logicalW": 80,
+      "logicalH": 90,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "bytes": 38116,
+      "labelBaked": true
+    },
+    {
+      "name": "box_green",
+      "path": "assets_v2/box_green.png",
+      "logicalW": 80,
+      "logicalH": 90,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "bytes": 25410,
+      "holesUV": [
+        [
+          0.5,
+          0.32
+        ],
+        [
+          0.28,
+          0.692
+        ],
+        [
+          0.72,
+          0.692
+        ]
+      ],
+      "holes": [
+        [
+          40.0,
+          28.8
+        ],
+        [
+          22.4,
+          62.28
+        ],
+        [
+          57.6,
+          62.28
+        ]
+      ]
+    },
+    {
+      "name": "screw_green",
+      "path": "assets_v2/screw_green.png",
+      "logicalW": 30,
+      "logicalH": 30,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "bytes": 4983,
+      "visibleRatio": 0.8
+    },
+    {
+      "name": "box_cyan",
+      "path": "assets_v2/box_cyan.png",
+      "logicalW": 80,
+      "logicalH": 90,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "bytes": 25130,
+      "holesUV": [
+        [
+          0.5,
+          0.32
+        ],
+        [
+          0.28,
+          0.692
+        ],
+        [
+          0.72,
+          0.692
+        ]
+      ],
+      "holes": [
+        [
+          40.0,
+          28.8
+        ],
+        [
+          22.4,
+          62.28
+        ],
+        [
+          57.6,
+          62.28
+        ]
+      ]
+    },
+    {
+      "name": "screw_cyan",
+      "path": "assets_v2/screw_cyan.png",
+      "logicalW": 30,
+      "logicalH": 30,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "bytes": 4988,
+      "visibleRatio": 0.8
+    },
+    {
+      "name": "box_yellow",
+      "path": "assets_v2/box_yellow.png",
+      "logicalW": 80,
+      "logicalH": 90,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "bytes": 25329,
+      "holesUV": [
+        [
+          0.5,
+          0.32
+        ],
+        [
+          0.28,
+          0.692
+        ],
+        [
+          0.72,
+          0.692
+        ]
+      ],
+      "holes": [
+        [
+          40.0,
+          28.8
+        ],
+        [
+          22.4,
+          62.28
+        ],
+        [
+          57.6,
+          62.28
+        ]
+      ]
+    },
+    {
+      "name": "screw_yellow",
+      "path": "assets_v2/screw_yellow.png",
+      "logicalW": 30,
+      "logicalH": 30,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "bytes": 5051,
+      "visibleRatio": 0.8
+    },
+    {
+      "name": "box_pink",
+      "path": "assets_v2/box_pink.png",
+      "logicalW": 80,
+      "logicalH": 90,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "bytes": 25384,
+      "holesUV": [
+        [
+          0.5,
+          0.32
+        ],
+        [
+          0.28,
+          0.692
+        ],
+        [
+          0.72,
+          0.692
+        ]
+      ],
+      "holes": [
+        [
+          40.0,
+          28.8
+        ],
+        [
+          22.4,
+          62.28
+        ],
+        [
+          57.6,
+          62.28
+        ]
+      ]
+    },
+    {
+      "name": "screw_pink",
+      "path": "assets_v2/screw_pink.png",
+      "logicalW": 30,
+      "logicalH": 30,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "bytes": 5020,
+      "visibleRatio": 0.8
+    },
+    {
+      "name": "box_purple",
+      "path": "assets_v2/box_purple.png",
+      "logicalW": 80,
+      "logicalH": 90,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "bytes": 25406,
+      "holesUV": [
+        [
+          0.5,
+          0.32
+        ],
+        [
+          0.28,
+          0.692
+        ],
+        [
+          0.72,
+          0.692
+        ]
+      ],
+      "holes": [
+        [
+          40.0,
+          28.8
+        ],
+        [
+          22.4,
+          62.28
+        ],
+        [
+          57.6,
+          62.28
+        ]
+      ]
+    },
+    {
+      "name": "screw_purple",
+      "path": "assets_v2/screw_purple.png",
+      "logicalW": 30,
+      "logicalH": 30,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "bytes": 5027,
+      "visibleRatio": 0.8
+    },
+    {
+      "name": "box_orange",
+      "path": "assets_v2/box_orange.png",
+      "logicalW": 80,
+      "logicalH": 90,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "bytes": 25290,
+      "holesUV": [
+        [
+          0.5,
+          0.32
+        ],
+        [
+          0.28,
+          0.692
+        ],
+        [
+          0.72,
+          0.692
+        ]
+      ],
+      "holes": [
+        [
+          40.0,
+          28.8
+        ],
+        [
+          22.4,
+          62.28
+        ],
+        [
+          57.6,
+          62.28
+        ]
+      ]
+    },
+    {
+      "name": "screw_orange",
+      "path": "assets_v2/screw_orange.png",
+      "logicalW": 30,
+      "logicalH": 30,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "bytes": 5010,
+      "visibleRatio": 0.8
+    },
+    {
+      "name": "slot_empty",
+      "path": "assets_v2/slot_empty.png",
+      "logicalW": 42,
+      "logicalH": 42,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "bytes": 10130
+    },
+    {
+      "name": "icon_pause",
+      "path": "assets_v2/icon_pause.png",
+      "logicalW": 44,
+      "logicalH": 44,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "bytes": 10895
+    },
+    {
+      "name": "progress_box",
+      "path": "assets_v2/progress_box.png",
+      "logicalW": 34,
+      "logicalH": 34,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "bytes": 5393
+    },
+    {
+      "name": "icon_slot",
+      "path": "assets_v2/icon_slot.png",
+      "logicalW": 44,
+      "logicalH": 44,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "bytes": 12889
+    },
+    {
+      "name": "icon_clear",
+      "path": "assets_v2/icon_clear.png",
+      "logicalW": 44,
+      "logicalH": 44,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "bytes": 10137
+    },
+    {
+      "name": "icon_melt",
+      "path": "assets_v2/icon_melt.png",
+      "logicalW": 44,
+      "logicalH": 44,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "bytes": 11702
+    },
+    {
+      "name": "btn_tool",
+      "path": "assets_v2/btn_tool.png",
+      "logicalW": 108,
+      "logicalH": 54,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "bytes": 8893,
+      "slice": [
+        18,
+        18,
+        18,
+        18
+      ]
+    },
+    {
+      "name": "btn_secondary",
+      "path": "assets_v2/btn_secondary.png",
+      "logicalW": 172,
+      "logicalH": 60,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "bytes": 13454,
+      "slice": [
+        28,
+        18,
+        28,
+        18
+      ]
+    },
+    {
+      "name": "icon_settings",
+      "path": "assets_v2/icon_settings.png",
+      "logicalW": 44,
+      "logicalH": 44,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "bytes": 10053
+    },
+    {
+      "name": "logo",
+      "path": "assets_v2/logo.png",
+      "logicalW": 310,
+      "logicalH": 74,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "bytes": 117222
+    },
+    {
+      "name": "star_full",
+      "path": "assets_v2/star_full.png",
+      "logicalW": 80,
+      "logicalH": 80,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "bytes": 25735
+    },
+    {
+      "name": "star_empty",
+      "path": "assets_v2/star_empty.png",
+      "logicalW": 80,
+      "logicalH": 80,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "bytes": 19183
+    },
+    {
+      "name": "star_glow",
+      "path": "assets_v2/star_glow.png",
+      "logicalW": 80,
+      "logicalH": 80,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "bytes": 28465
+    },
+    {
+      "name": "coin",
+      "path": "assets_v2/coin.png",
+      "logicalW": 48,
+      "logicalH": 48,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "bytes": 16208
+    },
+    {
+      "name": "btn_primary",
+      "path": "assets_v2/btn_primary.png",
+      "logicalW": 172,
+      "logicalH": 60,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "bytes": 21274,
+      "slice": [
+        33,
+        18,
+        33,
+        18
+      ]
+    },
+    {
+      "name": "node_open",
+      "path": "assets_v2/node_open.png",
+      "logicalW": 60,
+      "logicalH": 60,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "bytes": 9463
+    },
+    {
+      "name": "node_clear",
+      "path": "assets_v2/node_clear.png",
+      "logicalW": 60,
+      "logicalH": 60,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "bytes": 9903
+    },
+    {
+      "name": "node_current",
+      "path": "assets_v2/node_current.png",
+      "logicalW": 60,
+      "logicalH": 60,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "bytes": 9394
+    },
+    {
+      "name": "node_locked",
+      "path": "assets_v2/node_locked.png",
+      "logicalW": 60,
+      "logicalH": 60,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "bytes": 9585
+    },
+    {
+      "name": "panel",
+      "path": "assets_v2/panel.png",
+      "logicalW": 80,
+      "logicalH": 80,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "bytes": 4734,
+      "slice": [
+        21,
+        21,
+        21,
+        21
+      ]
+    },
+    {
+      "name": "mask_cloud",
+      "path": "assets_v2/mask_cloud.png",
+      "logicalW": 96,
+      "logicalH": 96,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "bytes": 4526,
+      "shape": "cloud",
+      "aspect": 0.72,
+      "role": "mask"
+    },
+    {
+      "name": "mask_heart",
+      "path": "assets_v2/mask_heart.png",
+      "logicalW": 96,
+      "logicalH": 96,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "bytes": 4159,
+      "shape": "heart",
+      "aspect": 0.92,
+      "role": "mask"
+    },
+    {
+      "name": "mask_L",
+      "path": "assets_v2/mask_L.png",
+      "logicalW": 96,
+      "logicalH": 96,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "bytes": 509,
+      "shape": "L",
+      "aspect": 1.0,
+      "role": "mask"
+    },
+    {
+      "name": "mask_teardrop",
+      "path": "assets_v2/mask_teardrop.png",
+      "logicalW": 96,
+      "logicalH": 96,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "bytes": 3834,
+      "shape": "teardrop",
+      "aspect": 1.05,
+      "role": "mask"
+    },
+    {
+      "name": "mask_rounded_rect",
+      "path": "assets_v2/mask_rounded_rect.png",
+      "logicalW": 96,
+      "logicalH": 96,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "bytes": 2075,
+      "shape": "rounded_rect",
+      "aspect": 0.72,
+      "role": "mask"
+    },
+    {
+      "name": "mask_pill",
+      "path": "assets_v2/mask_pill.png",
+      "logicalW": 96,
+      "logicalH": 96,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "bytes": 3248,
+      "shape": "pill",
+      "aspect": 0.52,
+      "role": "mask"
+    },
+    {
+      "name": "mask_arch",
+      "path": "assets_v2/mask_arch.png",
+      "logicalW": 96,
+      "logicalH": 96,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "bytes": 3357,
+      "shape": "arch",
+      "aspect": 0.95,
+      "role": "mask"
+    },
+    {
+      "name": "mask_petal",
+      "path": "assets_v2/mask_petal.png",
+      "logicalW": 96,
+      "logicalH": 96,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "bytes": 4102,
+      "shape": "petal",
+      "aspect": 0.86,
+      "role": "mask"
+    },
+    {
+      "name": "mask_tri",
+      "path": "assets_v2/mask_tri.png",
+      "logicalW": 96,
+      "logicalH": 96,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "bytes": 1651,
+      "shape": "tri",
+      "aspect": 0.86,
+      "role": "mask"
+    },
+    {
+      "name": "mask_hex",
+      "path": "assets_v2/mask_hex.png",
+      "logicalW": 96,
+      "logicalH": 96,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "bytes": 1091,
+      "shape": "hex",
+      "aspect": 0.9,
+      "role": "mask"
+    },
+    {
+      "name": "mask_star",
+      "path": "assets_v2/mask_star.png",
+      "logicalW": 96,
+      "logicalH": 96,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "bytes": 4072,
+      "shape": "star",
+      "aspect": 0.95,
+      "role": "mask"
+    },
+    {
+      "name": "mask_flower",
+      "path": "assets_v2/mask_flower.png",
+      "logicalW": 96,
+      "logicalH": 96,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "bytes": 5144,
+      "shape": "flower",
+      "aspect": 0.95,
+      "role": "mask"
+    }
+  ],
+  "shapeHash": "cc8e8f2a66fd2c8b3711adb5c662561bc6e58dd57d3cea6e337d53be7693f625",
+  "totalBytes": 630160
+}

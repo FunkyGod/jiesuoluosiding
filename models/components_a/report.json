@@ -1,0 +1,2248 @@
+{
+  "engine": "0.4.7",
+  "unit": "mm",
+  "scene": true,
+  "assets": [],
+  "observation": {
+    "ok": true,
+    "boolean_approximate": false,
+    "elapsed_ms": 260.25,
+    "parts": {
+      "comp_L_base": {
+        "verts": 24,
+        "edges": 42,
+        "faces": 20,
+        "tris": 44,
+        "euler": 2,
+        "genus": 0,
+        "watertight": true,
+        "consistent_winding": true,
+        "non_manifold_edges": 0,
+        "non_manifold_verts": 0,
+        "boundary_edges": 0,
+        "degenerate_faces": 0,
+        "nan_verts": 0,
+        "components": 1,
+        "signed_volume": 39656.982313944856,
+        "volume": 39656.982313944856,
+        "surface_area": 21598.25673053252,
+        "bbox_min": [
+          -0.030000000000001137,
+          -4.0000000000000036,
+          199.97
+        ],
+        "bbox_max": [
+          120.37,
+          3.696596363226286e-15,
+          320.37
+        ],
+        "size": [
+          120.4,
+          4.000000000000007,
+          120.4
+        ],
+        "tags": {
+          "bevel": 12,
+          "bottom": 1,
+          "side": 6,
+          "top": 1
+        }
+      },
+      "comp_L_face": {
+        "verts": 24,
+        "edges": 42,
+        "faces": 20,
+        "tris": 44,
+        "euler": 2,
+        "genus": 0,
+        "watertight": true,
+        "consistent_winding": true,
+        "non_manifold_edges": 0,
+        "non_manifold_verts": 0,
+        "boundary_edges": 0,
+        "degenerate_faces": 0,
+        "nan_verts": 0,
+        "components": 1,
+        "signed_volume": 59978.26493285933,
+        "volume": 59978.26493285933,
+        "surface_area": 20039.132890652276,
+        "bbox_min": [
+          4,
+          -8.000000000000004,
+          204
+        ],
+        "bbox_max": [
+          116,
+          -0.9999999999999966,
+          316
+        ],
+        "size": [
+          112,
+          7.000000000000007,
+          112
+        ],
+        "tags": {
+          "bevel": 12,
+          "bottom": 1,
+          "side": 6,
+          "top": 1
+        }
+      },
+      "comp_L_gloss0": {
+        "verts": 16,
+        "edges": 42,
+        "faces": 28,
+        "tris": 28,
+        "euler": 2,
+        "genus": 0,
+        "watertight": true,
+        "consistent_winding": true,
+        "non_manifold_edges": 0,
+        "non_manifold_verts": 0,
+        "boundary_edges": 0,
+        "degenerate_faces": 0,
+        "nan_verts": 0,
+        "components": 1,
+        "signed_volume": 2678.954330109427,
+        "volume": 2678.954330109427,
+        "surface_area": 4009.278431517917,
+        "bbox_min": [
+          4,
+          -8.000000000000004,
+          206.58
+        ],
+        "bbox_max": [
+          116,
+          -6.499999999999982,
+          289.2504086332829
+        ],
+        "size": [
+          112,
+          1.5000000000000213,
+          82.6704086332829
+        ],
+        "tags": {
+          "bottom": 6,
+          "side": 16,
+          "top": 6
+        }
+      },
+      "comp_L_gloss1": {
+        "verts": 16,
+        "edges": 36,
+        "faces": 24,
+        "tris": 24,
+        "euler": 4,
+        "genus": 0,
+        "watertight": true,
+        "consistent_winding": true,
+        "non_manifold_edges": 0,
+        "non_manifold_verts": 0,
+        "boundary_edges": 0,
+        "degenerate_faces": 0,
+        "nan_verts": 0,
+        "components": 2,
+        "signed_volume": 2008.1107449868775,
+        "volume": 2008.1107449868775,
+        "surface_area": 3078.252295990062,
+        "bbox_min": [
+          4,
+          -8.000000000000002,
+          225.1508442455748
+        ],
+        "bbox_max": [
+          116,
+          -6.4999999999999805,
+          311.6453971178522
+        ],
+        "size": [
+          112,
+          1.5000000000000213,
+          86.49455287227741
+        ],
+        "tags": {
+          "bottom": 4,
+          "side": 16,
+          "top": 4
+        }
+      },
+      "comp_L_screw1": {
+        "verts": 252,
+        "edges": 585,
+        "faces": 335,
+        "tris": 500,
+        "euler": 2,
+        "genus": 0,
+        "watertight": true,
+        "consistent_winding": true,
+        "non_manifold_edges": 0,
+        "non_manifold_verts": 0,
+        "boundary_edges": 0,
+        "degenerate_faces": 0,
+        "nan_verts": 0,
+        "components": 1,
+        "signed_volume": 2391.0577838360464,
+        "volume": 2391.0577838360464,
+        "surface_area": 1467.5164886259313,
+        "bbox_min": [
+          64,
+          -14,
+          216
+        ],
+        "bbox_max": [
+          88,
+          -7.999999999999999,
+          240
+        ],
+        "size": [
+          24,
+          6.000000000000001,
+          24
+        ],
+        "tags": {
+          "back": 6,
+          "bevel": 168,
+          "bottom": 19,
+          "front": 6,
+          "left": 6,
+          "right": 6,
+          "side": 56,
+          "top": 68
+        }
+      },
+      "comp_L_screw2": {
+        "verts": 252,
+        "edges": 585,
+        "faces": 335,
+        "tris": 500,
+        "euler": 2,
+        "genus": 0,
+        "watertight": true,
+        "consistent_winding": true,
+        "non_manifold_edges": 0,
+        "non_manifold_verts": 0,
+        "boundary_edges": 0,
+        "degenerate_faces": 0,
+        "nan_verts": 0,
+        "components": 1,
+        "signed_volume": 2391.0577838360464,
+        "volume": 2391.0577838360464,
+        "surface_area": 1467.516488625932,
+        "bbox_min": [
+          4,
+          -14,
+          294
+        ],
+        "bbox_max": [
+          28,
+          -7.999999999999999,
+          318
+        ],
+        "size": [
+          24,
+          6.000000000000001,
+          24
+        ],
+        "tags": {
+          "back": 6,
+          "bevel": 168,
+          "bottom": 19,
+          "front": 6,
+          "left": 6,
+          "right": 6,
+          "side": 56,
+          "top": 68
+        }
+      },
+      "comp_L_screw3": {
+        "verts": 252,
+        "edges": 585,
+        "faces": 335,
+        "tris": 500,
+        "euler": 2,
+        "genus": 0,
+        "watertight": true,
+        "consistent_winding": true,
+        "non_manifold_edges": 0,
+        "non_manifold_verts": 0,
+        "boundary_edges": 0,
+        "degenerate_faces": 0,
+        "nan_verts": 0,
+        "components": 1,
+        "signed_volume": 2391.0577838360455,
+        "volume": 2391.0577838360455,
+        "surface_area": 1467.5164886259315,
+        "bbox_min": [
+          4,
+          -14,
+          231
+        ],
+        "bbox_max": [
+          28,
+          -7.999999999999999,
+          255
+        ],
+        "size": [
+          24,
+          6.000000000000001,
+          24
+        ],
+        "tags": {
+          "back": 6,
+          "bevel": 168,
+          "bottom": 19,
+          "front": 6,
+          "left": 6,
+          "right": 6,
+          "side": 56,
+          "top": 68
+        }
+      },
+      "comp_cloud_base": {
+        "verts": 104,
+        "edges": 182,
+        "faces": 80,
+        "tris": 204,
+        "euler": 2,
+        "genus": 0,
+        "watertight": true,
+        "consistent_winding": true,
+        "non_manifold_edges": 0,
+        "non_manifold_verts": 0,
+        "boundary_edges": 0,
+        "degenerate_faces": 0,
+        "nan_verts": 0,
+        "components": 1,
+        "signed_volume": 25730.36946070073,
+        "volume": 25730.36946070073,
+        "surface_area": 14119.99243302674,
+        "bbox_min": [
+          -239.89,
+          -4.000000000000003,
+          218.12
+        ],
+        "bbox_max": [
+          -119.49000000000001,
+          2.6593205243484773e-15,
+          303.43
+        ],
+        "size": [
+          120.39999999999998,
+          4.000000000000005,
+          85.31
+        ],
+        "tags": {
+          "bevel": 52,
+          "bottom": 1,
+          "side": 26,
+          "top": 1
+        }
+      },
+      "comp_cloud_face": {
+        "verts": 104,
+        "edges": 182,
+        "faces": 80,
+        "tris": 204,
+        "euler": 2,
+        "genus": 0,
+        "watertight": true,
+        "consistent_winding": true,
+        "non_manifold_edges": 0,
+        "non_manifold_verts": 0,
+        "boundary_edges": 0,
+        "degenerate_faces": 0,
+        "nan_verts": 0,
+        "components": 1,
+        "signed_volume": 38906.41646943535,
+        "volume": 38906.41646943535,
+        "surface_area": 13173.908149366842,
+        "bbox_min": [
+          -236,
+          -8.000000000000004,
+          220.97
+        ],
+        "bbox_max": [
+          -124,
+          -0.9999999999999976,
+          300.32
+        ],
+        "size": [
+          112,
+          7.000000000000006,
+          79.35
+        ],
+        "tags": {
+          "bevel": 52,
+          "bottom": 1,
+          "side": 26,
+          "top": 1
+        }
+      },
+      "comp_cloud_gloss0": {
+        "verts": 12,
+        "edges": 30,
+        "faces": 20,
+        "tris": 20,
+        "euler": 2,
+        "genus": 0,
+        "watertight": true,
+        "consistent_winding": true,
+        "non_manifold_edges": 0,
+        "non_manifold_verts": 0,
+        "boundary_edges": 0,
+        "degenerate_faces": 0,
+        "nan_verts": 0,
+        "components": 1,
+        "signed_volume": 1785.9332667851938,
+        "volume": 1785.9332667851938,
+        "surface_area": 2676.8322256737365,
+        "bbox_min": [
+          -232.39,
+          -8.000000000000004,
+          226.38088338311297
+        ],
+        "bbox_max": [
+          -155.76355259426904,
+          -6.499999999999982,
+          284.54538185615064
+        ],
+        "size": [
+          76.62644740573094,
+          1.5000000000000213,
+          58.16449847303767
+        ],
+        "tags": {
+          "bottom": 4,
+          "side": 12,
+          "top": 4
+        }
+      },
+      "comp_cloud_gloss1": {
+        "verts": 14,
+        "edges": 36,
+        "faces": 24,
+        "tris": 24,
+        "euler": 2,
+        "genus": 0,
+        "watertight": true,
+        "consistent_winding": true,
+        "non_manifold_edges": 0,
+        "non_manifold_verts": 0,
+        "boundary_edges": 0,
+        "degenerate_faces": 0,
+        "nan_verts": 0,
+        "components": 1,
+        "signed_volume": 1604.7840512193877,
+        "volume": 1604.7840512193877,
+        "surface_area": 2435.232784768911,
+        "bbox_min": [
+          -221.62989691631697,
+          -8,
+          242.43780761666102
+        ],
+        "bbox_max": [
+          -135.7060404585382,
+          -6.499999999999982,
+          287.3
+        ],
+        "size": [
+          85.92385645777875,
+          1.5000000000000178,
+          44.86219238333899
+        ],
+        "tags": {
+          "bottom": 5,
+          "side": 14,
+          "top": 5
+        }
+      },
+      "comp_cloud_screw1": {
+        "verts": 252,
+        "edges": 585,
+        "faces": 335,
+        "tris": 500,
+        "euler": 2,
+        "genus": 0,
+        "watertight": true,
+        "consistent_winding": true,
+        "non_manifold_edges": 0,
+        "non_manifold_verts": 0,
+        "boundary_edges": 0,
+        "degenerate_faces": 0,
+        "nan_verts": 0,
+        "components": 1,
+        "signed_volume": 2391.057783836042,
+        "volume": 2391.057783836042,
+        "surface_area": 1467.5164886259322,
+        "bbox_min": [
+          -197,
+          -14,
+          238.97
+        ],
+        "bbox_max": [
+          -173,
+          -7.999999999999999,
+          262.97
+        ],
+        "size": [
+          24,
+          6.000000000000001,
+          24.00000000000003
+        ],
+        "tags": {
+          "back": 6,
+          "bevel": 168,
+          "bottom": 19,
+          "front": 6,
+          "left": 6,
+          "right": 6,
+          "side": 56,
+          "top": 68
+        }
+      },
+      "comp_cloud_screw2": {
+        "verts": 252,
+        "edges": 585,
+        "faces": 335,
+        "tris": 500,
+        "euler": 2,
+        "genus": 0,
+        "watertight": true,
+        "consistent_winding": true,
+        "non_manifold_edges": 0,
+        "non_manifold_verts": 0,
+        "boundary_edges": 0,
+        "degenerate_faces": 0,
+        "nan_verts": 0,
+        "components": 1,
+        "signed_volume": 2391.057783836043,
+        "volume": 2391.057783836043,
+        "surface_area": 1467.5164886259329,
+        "bbox_min": [
+          -149,
+          -14,
+          247.97000000000003
+        ],
+        "bbox_max": [
+          -125,
+          -7.999999999999999,
+          271.97
+        ],
+        "size": [
+          24,
+          6.000000000000001,
+          24
+        ],
+        "tags": {
+          "back": 6,
+          "bevel": 168,
+          "bottom": 19,
+          "front": 6,
+          "left": 6,
+          "right": 6,
+          "side": 56,
+          "top": 68
+        }
+      },
+      "comp_cloud_screw3": {
+        "verts": 252,
+        "edges": 585,
+        "faces": 335,
+        "tris": 500,
+        "euler": 2,
+        "genus": 0,
+        "watertight": true,
+        "consistent_winding": true,
+        "non_manifold_edges": 0,
+        "non_manifold_verts": 0,
+        "boundary_edges": 0,
+        "degenerate_faces": 0,
+        "nan_verts": 0,
+        "components": 1,
+        "signed_volume": 2391.057783836041,
+        "volume": 2391.057783836041,
+        "surface_area": 1467.516488625933,
+        "bbox_min": [
+          -233,
+          -14,
+          262.97
+        ],
+        "bbox_max": [
+          -209,
+          -7.999999999999999,
+          286.97
+        ],
+        "size": [
+          24,
+          6.000000000000001,
+          24
+        ],
+        "tags": {
+          "back": 6,
+          "bevel": 168,
+          "bottom": 19,
+          "front": 6,
+          "left": 6,
+          "right": 6,
+          "side": 56,
+          "top": 68
+        }
+      },
+      "comp_heart_base": {
+        "verts": 104,
+        "edges": 182,
+        "faces": 80,
+        "tris": 204,
+        "euler": 2,
+        "genus": 0,
+        "watertight": true,
+        "consistent_winding": true,
+        "non_manifold_edges": 0,
+        "non_manifold_verts": 0,
+        "boundary_edges": 0,
+        "degenerate_faces": 0,
+        "nan_verts": 0,
+        "components": 1,
+        "signed_volume": 31842.160881970092,
+        "volume": 31842.160881970092,
+        "surface_area": 17375.35089138376,
+        "bbox_min": [
+          -119.21000000000001,
+          -4.0000000000000036,
+          204.59
+        ],
+        "bbox_max": [
+          -0.7899999999999991,
+          3.3500213190675847e-15,
+          314.71
+        ],
+        "size": [
+          118.42000000000002,
+          4.000000000000007,
+          110.11999999999998
+        ],
+        "tags": {
+          "bevel": 52,
+          "bottom": 1,
+          "side": 26,
+          "top": 1
+        }
+      },
+      "comp_heart_face": {
+        "verts": 104,
+        "edges": 182,
+        "faces": 80,
+        "tris": 204,
+        "euler": 2,
+        "genus": 0,
+        "watertight": true,
+        "consistent_winding": true,
+        "non_manifold_edges": 0,
+        "non_manifold_verts": 0,
+        "boundary_edges": 0,
+        "degenerate_faces": 0,
+        "nan_verts": 0,
+        "components": 1,
+        "signed_volume": 48245.46183624179,
+        "volume": 48245.46183624179,
+        "surface_area": 16207.191691720127,
+        "bbox_min": [
+          -115.08,
+          -8.000000000000004,
+          209.07999999999998
+        ],
+        "bbox_max": [
+          -4.920000000000002,
+          -0.9999999999999969,
+          311.52
+        ],
+        "size": [
+          110.16,
+          7.000000000000007,
+          102.44
+        ],
+        "tags": {
+          "bevel": 52,
+          "bottom": 1,
+          "side": 26,
+          "top": 1
+        }
+      },
+      "comp_heart_gloss0": {
+        "verts": 10,
+        "edges": 24,
+        "faces": 16,
+        "tris": 16,
+        "euler": 2,
+        "genus": 0,
+        "watertight": true,
+        "consistent_winding": true,
+        "non_manifold_edges": 0,
+        "non_manifold_verts": 0,
+        "boundary_edges": 0,
+        "degenerate_faces": 0,
+        "nan_verts": 0,
+        "components": 1,
+        "signed_volume": 1803.1432008718439,
+        "volume": 1803.1432008718439,
+        "surface_area": 2711.012869843308,
+        "bbox_min": [
+          -114.85370601823641,
+          -8.000000000000002,
+          229.0636763567013
+        ],
+        "bbox_max": [
+          -35.49623461489461,
+          -6.499999999999982,
+          288.53413518123136
+        ],
+        "size": [
+          79.3574714033418,
+          1.5000000000000195,
+          59.470458824530056
+        ],
+        "tags": {
+          "bottom": 3,
+          "side": 10,
+          "top": 3
+        }
+      },
+      "comp_heart_gloss1": {
+        "verts": 12,
+        "edges": 30,
+        "faces": 20,
+        "tris": 20,
+        "euler": 2,
+        "genus": 0,
+        "watertight": true,
+        "consistent_winding": true,
+        "non_manifold_edges": 0,
+        "non_manifold_verts": 0,
+        "boundary_edges": 0,
+        "degenerate_faces": 0,
+        "nan_verts": 0,
+        "components": 1,
+        "signed_volume": 2066.754859720199,
+        "volume": 2066.754859720199,
+        "surface_area": 3091.722449957894,
+        "bbox_min": [
+          -113.30504609600898,
+          -8,
+          242.4005910206517
+        ],
+        "bbox_max": [
+          -21.034804651979748,
+          -6.499999999999981,
+          304.6629847815078
+        ],
+        "size": [
+          92.27024144402924,
+          1.5000000000000187,
+          62.26239376085613
+        ],
+        "tags": {
+          "bottom": 4,
+          "side": 12,
+          "top": 4
+        }
+      },
+      "comp_heart_screw1": {
+        "verts": 252,
+        "edges": 585,
+        "faces": 335,
+        "tris": 500,
+        "euler": 2,
+        "genus": 0,
+        "watertight": true,
+        "consistent_winding": true,
+        "non_manifold_edges": 0,
+        "non_manifold_verts": 0,
+        "boundary_edges": 0,
+        "degenerate_faces": 0,
+        "nan_verts": 0,
+        "components": 1,
+        "signed_volume": 2391.057783836049,
+        "volume": 2391.057783836049,
+        "surface_area": 1467.5164886259317,
+        "bbox_min": [
+          -100.08,
+          -14,
+          257.08
+        ],
+        "bbox_max": [
+          -76.08,
+          -7.999999999999999,
+          281.08
+        ],
+        "size": [
+          24,
+          6.000000000000001,
+          24
+        ],
+        "tags": {
+          "back": 6,
+          "bevel": 168,
+          "bottom": 19,
+          "front": 6,
+          "left": 6,
+          "right": 6,
+          "side": 56,
+          "top": 68
+        }
+      },
+      "comp_heart_screw2": {
+        "verts": 252,
+        "edges": 585,
+        "faces": 335,
+        "tris": 500,
+        "euler": 2,
+        "genus": 0,
+        "watertight": true,
+        "consistent_winding": true,
+        "non_manifold_edges": 0,
+        "non_manifold_verts": 0,
+        "boundary_edges": 0,
+        "degenerate_faces": 0,
+        "nan_verts": 0,
+        "components": 1,
+        "signed_volume": 2391.057783836046,
+        "volume": 2391.057783836046,
+        "surface_area": 1467.5164886259324,
+        "bbox_min": [
+          -28.08,
+          -14,
+          272.08
+        ],
+        "bbox_max": [
+          -4.079999999999998,
+          -7.999999999999999,
+          296.08
+        ],
+        "size": [
+          24,
+          6.000000000000001,
+          24
+        ],
+        "tags": {
+          "back": 6,
+          "bevel": 168,
+          "bottom": 19,
+          "front": 6,
+          "left": 6,
+          "right": 6,
+          "side": 56,
+          "top": 68
+        }
+      },
+      "comp_heart_screw3": {
+        "verts": 252,
+        "edges": 585,
+        "faces": 335,
+        "tris": 500,
+        "euler": 2,
+        "genus": 0,
+        "watertight": true,
+        "consistent_winding": true,
+        "non_manifold_edges": 0,
+        "non_manifold_verts": 0,
+        "boundary_edges": 0,
+        "degenerate_faces": 0,
+        "nan_verts": 0,
+        "components": 1,
+        "signed_volume": 2391.057783836047,
+        "volume": 2391.057783836047,
+        "surface_area": 1467.5164886259315,
+        "bbox_min": [
+          -58.08,
+          -14,
+          233.08
+        ],
+        "bbox_max": [
+          -34.08,
+          -7.999999999999999,
+          257.08000000000004
+        ],
+        "size": [
+          24,
+          6.000000000000001,
+          24.00000000000003
+        ],
+        "tags": {
+          "back": 6,
+          "bevel": 168,
+          "bottom": 19,
+          "front": 6,
+          "left": 6,
+          "right": 6,
+          "side": 56,
+          "top": 68
+        }
+      },
+      "comp_pill_base": {
+        "verts": 96,
+        "edges": 168,
+        "faces": 74,
+        "tris": 188,
+        "euler": 2,
+        "genus": 0,
+        "watertight": true,
+        "consistent_winding": true,
+        "non_manifold_edges": 0,
+        "non_manifold_verts": 0,
+        "boundary_edges": 0,
+        "degenerate_faces": 0,
+        "nan_verts": 0,
+        "components": 1,
+        "signed_volume": 26802.6652640555,
+        "volume": 26802.6652640555,
+        "surface_area": 14554.260257080632,
+        "bbox_min": [
+          -120.2,
+          -4.000000000000002,
+          68.7
+        ],
+        "bbox_max": [
+          0.20000000000000284,
+          1.916572240665608e-15,
+          131.3
+        ],
+        "size": [
+          120.4,
+          4.0000000000000036,
+          62.60000000000001
+        ],
+        "tags": {
+          "bevel": 48,
+          "bottom": 1,
+          "side": 24,
+          "top": 1
+        }
+      },
+      "comp_pill_face": {
+        "verts": 96,
+        "edges": 168,
+        "faces": 74,
+        "tris": 188,
+        "euler": 2,
+        "genus": 0,
+        "watertight": true,
+        "consistent_winding": true,
+        "non_manifold_edges": 0,
+        "non_manifold_verts": 0,
+        "boundary_edges": 0,
+        "degenerate_faces": 0,
+        "nan_verts": 0,
+        "components": 1,
+        "signed_volume": 40537.30925092891,
+        "volume": 40537.30925092891,
+        "surface_area": 13472.80060678436,
+        "bbox_min": [
+          -116,
+          -8.000000000000002,
+          70.88
+        ],
+        "bbox_max": [
+          -4,
+          -0.9999999999999982,
+          129.12
+        ],
+        "size": [
+          112,
+          7.0000000000000036,
+          58.24000000000001
+        ],
+        "tags": {
+          "bevel": 48,
+          "bottom": 1,
+          "side": 24,
+          "top": 1
+        }
+      },
+      "comp_pill_gloss0": {
+        "verts": 14,
+        "edges": 36,
+        "faces": 24,
+        "tris": 24,
+        "euler": 2,
+        "genus": 0,
+        "watertight": true,
+        "consistent_winding": true,
+        "non_manifold_edges": 0,
+        "non_manifold_verts": 0,
+        "boundary_edges": 0,
+        "degenerate_faces": 0,
+        "nan_verts": 0,
+        "components": 1,
+        "signed_volume": 1833.7984393201175,
+        "volume": 1833.7984393201175,
+        "surface_area": 2761.7184902022627,
+        "bbox_min": [
+          -113.93415223007952,
+          -8.000000000000002,
+          70.88
+        ],
+        "bbox_max": [
+          -24.36814882361633,
+          -6.499999999999992,
+          122.64419825719003
+        ],
+        "size": [
+          89.56600340646318,
+          1.5000000000000098,
+          51.76419825719003
+        ],
+        "tags": {
+          "bottom": 5,
+          "side": 14,
+          "top": 5
+        }
+      },
+      "comp_pill_gloss1": {
+        "verts": 16,
+        "edges": 42,
+        "faces": 28,
+        "tris": 28,
+        "euler": 2,
+        "genus": 0,
+        "watertight": true,
+        "consistent_winding": true,
+        "non_manifold_edges": 0,
+        "non_manifold_verts": 0,
+        "boundary_edges": 0,
+        "degenerate_faces": 0,
+        "nan_verts": 0,
+        "components": 1,
+        "signed_volume": 1946.8748847591535,
+        "volume": 1946.8748847591535,
+        "surface_area": 2921.7179612697305,
+        "bbox_min": [
+          -100.86593991725132,
+          -8.000000000000002,
+          74.44464954365655
+        ],
+        "bbox_max": [
+          -8.416440795855642,
+          -6.499999999999991,
+          129.12
+        ],
+        "size": [
+          92.44949912139569,
+          1.5000000000000107,
+          54.67535045634345
+        ],
+        "tags": {
+          "bottom": 6,
+          "side": 16,
+          "top": 6
+        }
+      },
+      "comp_pill_screw1": {
+        "verts": 252,
+        "edges": 585,
+        "faces": 335,
+        "tris": 500,
+        "euler": 2,
+        "genus": 0,
+        "watertight": true,
+        "consistent_winding": true,
+        "non_manifold_edges": 0,
+        "non_manifold_verts": 0,
+        "boundary_edges": 0,
+        "degenerate_faces": 0,
+        "nan_verts": 0,
+        "components": 1,
+        "signed_volume": 2391.057783836051,
+        "volume": 2391.057783836051,
+        "surface_area": 1467.516488625933,
+        "bbox_min": [
+          -92,
+          -14,
+          94.88
+        ],
+        "bbox_max": [
+          -68,
+          -7.999999999999999,
+          118.88
+        ],
+        "size": [
+          24,
+          6.000000000000001,
+          24
+        ],
+        "tags": {
+          "back": 6,
+          "bevel": 168,
+          "bottom": 19,
+          "front": 6,
+          "left": 6,
+          "right": 6,
+          "side": 56,
+          "top": 68
+        }
+      },
+      "comp_pill_screw2": {
+        "verts": 252,
+        "edges": 585,
+        "faces": 335,
+        "tris": 500,
+        "euler": 2,
+        "genus": 0,
+        "watertight": true,
+        "consistent_winding": true,
+        "non_manifold_edges": 0,
+        "non_manifold_verts": 0,
+        "boundary_edges": 0,
+        "degenerate_faces": 0,
+        "nan_verts": 0,
+        "components": 1,
+        "signed_volume": 2391.0577838360473,
+        "volume": 2391.0577838360473,
+        "surface_area": 1467.5164886259333,
+        "bbox_min": [
+          -26,
+          -14,
+          85.88
+        ],
+        "bbox_max": [
+          -2,
+          -7.999999999999999,
+          109.88
+        ],
+        "size": [
+          24,
+          6.000000000000001,
+          24
+        ],
+        "tags": {
+          "back": 6,
+          "bevel": 168,
+          "bottom": 19,
+          "front": 6,
+          "left": 6,
+          "right": 6,
+          "side": 56,
+          "top": 68
+        }
+      },
+      "comp_pill_screw3": {
+        "verts": 252,
+        "edges": 585,
+        "faces": 335,
+        "tris": 500,
+        "euler": 2,
+        "genus": 0,
+        "watertight": true,
+        "consistent_winding": true,
+        "non_manifold_edges": 0,
+        "non_manifold_verts": 0,
+        "boundary_edges": 0,
+        "degenerate_faces": 0,
+        "nan_verts": 0,
+        "components": 1,
+        "signed_volume": 2391.05778383605,
+        "volume": 2391.05778383605,
+        "surface_area": 1467.516488625933,
+        "bbox_min": [
+          -62,
+          -14,
+          70.88
+        ],
+        "bbox_max": [
+          -38,
+          -7.999999999999999,
+          94.88
+        ],
+        "size": [
+          24,
+          6.000000000000001,
+          24
+        ],
+        "tags": {
+          "back": 6,
+          "bevel": 168,
+          "bottom": 19,
+          "front": 6,
+          "left": 6,
+          "right": 6,
+          "side": 56,
+          "top": 68
+        }
+      },
+      "comp_rounded_rect_base": {
+        "verts": 96,
+        "edges": 168,
+        "faces": 74,
+        "tris": 188,
+        "euler": 2,
+        "genus": 0,
+        "watertight": true,
+        "consistent_winding": true,
+        "non_manifold_edges": 0,
+        "non_manifold_verts": 0,
+        "boundary_edges": 0,
+        "degenerate_faces": 0,
+        "nan_verts": 0,
+        "components": 1,
+        "signed_volume": 40283.560778363164,
+        "volume": 40283.560778363164,
+        "surface_area": 21540.35759679483,
+        "bbox_min": [
+          -240.2,
+          -4.000000000000003,
+          56.66
+        ],
+        "bbox_max": [
+          -119.8,
+          2.6538096137523144e-15,
+          143.34
+        ],
+        "size": [
+          120.39999999999999,
+          4.000000000000005,
+          86.68
+        ],
+        "tags": {
+          "bevel": 48,
+          "bottom": 1,
+          "side": 24,
+          "top": 1
+        }
+      },
+      "comp_rounded_rect_face": {
+        "verts": 96,
+        "edges": 168,
+        "faces": 74,
+        "tris": 188,
+        "euler": 2,
+        "genus": 0,
+        "watertight": true,
+        "consistent_winding": true,
+        "non_manifold_edges": 0,
+        "non_manifold_verts": 0,
+        "boundary_edges": 0,
+        "degenerate_faces": 0,
+        "nan_verts": 0,
+        "components": 1,
+        "signed_volume": 60943.569313340326,
+        "volume": 60943.569313340326,
+        "surface_area": 19706.198011791166,
+        "bbox_min": [
+          -236,
+          -8.000000000000004,
+          59.68
+        ],
+        "bbox_max": [
+          -124,
+          -0.9999999999999976,
+          140.32
+        ],
+        "size": [
+          112,
+          7.000000000000006,
+          80.63999999999999
+        ],
+        "tags": {
+          "bevel": 48,
+          "bottom": 1,
+          "side": 24,
+          "top": 1
+        }
+      },
+      "comp_rounded_rect_gloss0": {
+        "verts": 18,
+        "edges": 48,
+        "faces": 32,
+        "tris": 32,
+        "euler": 2,
+        "genus": 0,
+        "watertight": true,
+        "consistent_winding": true,
+        "non_manifold_edges": 0,
+        "non_manifold_verts": 0,
+        "boundary_edges": 0,
+        "degenerate_faces": 0,
+        "nan_verts": 0,
+        "components": 1,
+        "signed_volume": 2384.277782560743,
+        "volume": 2384.277782560743,
+        "surface_area": 3568.502088746937,
+        "bbox_min": [
+          -236,
+          -8.000000000000004,
+          59.68
+        ],
+        "bbox_max": [
+          -130.9083769850285,
+          -6.499999999999991,
+          128.518501832
+        ],
+        "size": [
+          105.0916230149715,
+          1.5000000000000124,
+          68.83850183199999
+        ],
+        "tags": {
+          "bottom": 7,
+          "side": 18,
+          "top": 7
+        }
+      },
+      "comp_rounded_rect_gloss1": {
+        "verts": 18,
+        "edges": 48,
+        "faces": 32,
+        "tris": 32,
+        "euler": 2,
+        "genus": 0,
+        "watertight": true,
+        "consistent_winding": true,
+        "non_manifold_edges": 0,
+        "non_manifold_verts": 0,
+        "boundary_edges": 0,
+        "degenerate_faces": 0,
+        "nan_verts": 0,
+        "components": 1,
+        "signed_volume": 2511.587331567878,
+        "volume": 2511.587331567878,
+        "surface_area": 3748.9572340588484,
+        "bbox_min": [
+          -232.53195561500468,
+          -8.000000000000002,
+          67.23979301809985
+        ],
+        "bbox_max": [
+          -124,
+          -6.499999999999991,
+          140.32
+        ],
+        "size": [
+          108.53195561500468,
+          1.5000000000000107,
+          73.08020698190015
+        ],
+        "tags": {
+          "bottom": 7,
+          "side": 18,
+          "top": 7
+        }
+      },
+      "comp_rounded_rect_screw1": {
+        "verts": 252,
+        "edges": 585,
+        "faces": 335,
+        "tris": 500,
+        "euler": 2,
+        "genus": 0,
+        "watertight": true,
+        "consistent_winding": true,
+        "non_manifold_edges": 0,
+        "non_manifold_verts": 0,
+        "boundary_edges": 0,
+        "degenerate_faces": 0,
+        "nan_verts": 0,
+        "components": 1,
+        "signed_volume": 2391.0577838360437,
+        "volume": 2391.0577838360437,
+        "surface_area": 1467.5164886259315,
+        "bbox_min": [
+          -218,
+          -14,
+          104.68
+        ],
+        "bbox_max": [
+          -194,
+          -7.999999999999999,
+          128.68
+        ],
+        "size": [
+          24,
+          6.000000000000001,
+          24
+        ],
+        "tags": {
+          "back": 6,
+          "bevel": 168,
+          "bottom": 19,
+          "front": 6,
+          "left": 6,
+          "right": 6,
+          "side": 56,
+          "top": 68
+        }
+      },
+      "comp_rounded_rect_screw2": {
+        "verts": 252,
+        "edges": 585,
+        "faces": 335,
+        "tris": 500,
+        "euler": 2,
+        "genus": 0,
+        "watertight": true,
+        "consistent_winding": true,
+        "non_manifold_edges": 0,
+        "non_manifold_verts": 0,
+        "boundary_edges": 0,
+        "degenerate_faces": 0,
+        "nan_verts": 0,
+        "components": 1,
+        "signed_volume": 2391.0577838360437,
+        "volume": 2391.0577838360437,
+        "surface_area": 1467.5164886259315,
+        "bbox_min": [
+          -149,
+          -14,
+          59.68000000000001
+        ],
+        "bbox_max": [
+          -125,
+          -7.999999999999999,
+          83.68
+        ],
+        "size": [
+          24,
+          6.000000000000001,
+          24
+        ],
+        "tags": {
+          "back": 6,
+          "bevel": 168,
+          "bottom": 19,
+          "front": 6,
+          "left": 6,
+          "right": 6,
+          "side": 56,
+          "top": 68
+        }
+      },
+      "comp_rounded_rect_screw3": {
+        "verts": 252,
+        "edges": 585,
+        "faces": 335,
+        "tris": 500,
+        "euler": 2,
+        "genus": 0,
+        "watertight": true,
+        "consistent_winding": true,
+        "non_manifold_edges": 0,
+        "non_manifold_verts": 0,
+        "boundary_edges": 0,
+        "degenerate_faces": 0,
+        "nan_verts": 0,
+        "components": 1,
+        "signed_volume": 2391.057783836042,
+        "volume": 2391.057783836042,
+        "surface_area": 1467.516488625932,
+        "bbox_min": [
+          -161,
+          -14,
+          116.68
+        ],
+        "bbox_max": [
+          -137,
+          -7.999999999999999,
+          140.68
+        ],
+        "size": [
+          24,
+          6.000000000000001,
+          24
+        ],
+        "tags": {
+          "back": 6,
+          "bevel": 168,
+          "bottom": 19,
+          "front": 6,
+          "left": 6,
+          "right": 6,
+          "side": 56,
+          "top": 68
+        }
+      },
+      "comp_teardrop_base": {
+        "verts": 104,
+        "edges": 182,
+        "faces": 80,
+        "tris": 204,
+        "euler": 2,
+        "genus": 0,
+        "watertight": true,
+        "consistent_winding": true,
+        "non_manifold_edges": 0,
+        "non_manifold_verts": 0,
+        "boundary_edges": 0,
+        "degenerate_faces": 0,
+        "nan_verts": 0,
+        "components": 1,
+        "signed_volume": 39882.14088539648,
+        "volume": 39882.14088539648,
+        "surface_area": 21311.00068895086,
+        "bbox_min": [
+          119.69,
+          -4.0000000000000036,
+          198.62
+        ],
+        "bbox_max": [
+          240.09,
+          3.982551390827193e-15,
+          325.04
+        ],
+        "size": [
+          120.4,
+          4.000000000000007,
+          126.42000000000002
+        ],
+        "tags": {
+          "bevel": 52,
+          "bottom": 1,
+          "side": 26,
+          "top": 1
+        }
+      },
+      "comp_teardrop_face": {
+        "verts": 104,
+        "edges": 182,
+        "faces": 80,
+        "tris": 204,
+        "euler": 2,
+        "genus": 0,
+        "watertight": true,
+        "consistent_winding": true,
+        "non_manifold_edges": 0,
+        "non_manifold_verts": 0,
+        "boundary_edges": 0,
+        "degenerate_faces": 0,
+        "nan_verts": 0,
+        "components": 1,
+        "signed_volume": 60331.07380260228,
+        "volume": 60331.07380260228,
+        "surface_area": 19484.100494358718,
+        "bbox_min": [
+          124,
+          -8.000000000000004,
+          201.2
+        ],
+        "bbox_max": [
+          236,
+          -0.9999999999999964,
+          318.8
+        ],
+        "size": [
+          112,
+          7.000000000000007,
+          117.60000000000002
+        ],
+        "tags": {
+          "bevel": 52,
+          "bottom": 1,
+          "side": 26,
+          "top": 1
+        }
+      },
+      "comp_teardrop_gloss0": {
+        "verts": 14,
+        "edges": 36,
+        "faces": 24,
+        "tris": 24,
+        "euler": 2,
+        "genus": 0,
+        "watertight": true,
+        "consistent_winding": true,
+        "non_manifold_edges": 0,
+        "non_manifold_verts": 0,
+        "boundary_edges": 0,
+        "degenerate_faces": 0,
+        "nan_verts": 0,
+        "components": 1,
+        "signed_volume": 2154.8008733455895,
+        "volume": 2154.8008733455895,
+        "surface_area": 3222.446519316627,
+        "bbox_min": [
+          132.75877704248347,
+          -8.000000000000004,
+          213.4041442373802
+        ],
+        "bbox_max": [
+          229.1931682875223,
+          -6.499999999999982,
+          277.88829508239206
+        ],
+        "size": [
+          96.43439124503882,
+          1.5000000000000213,
+          64.48415084501187
+        ],
+        "tags": {
+          "bottom": 5,
+          "side": 14,
+          "top": 5
+        }
+      },
+      "comp_teardrop_gloss1": {
+        "verts": 12,
+        "edges": 30,
+        "faces": 20,
+        "tris": 20,
+        "euler": 2,
+        "genus": 0,
+        "watertight": true,
+        "consistent_winding": true,
+        "non_manifold_edges": 0,
+        "non_manifold_verts": 0,
+        "boundary_edges": 0,
+        "degenerate_faces": 0,
+        "nan_verts": 0,
+        "components": 1,
+        "signed_volume": 2074.8502851010408,
+        "volume": 2074.8502851010408,
+        "surface_area": 3104.4524368160787,
+        "bbox_min": [
+          145.63147901580757,
+          -8.000000000000004,
+          227.8595392506314
+        ],
+        "bbox_max": [
+          235.79964444372735,
+          -6.499999999999982,
+          292.084021200008
+        ],
+        "size": [
+          90.16816542791977,
+          1.5000000000000213,
+          64.22448194937661
+        ],
+        "tags": {
+          "bottom": 4,
+          "side": 12,
+          "top": 4
+        }
+      },
+      "comp_teardrop_screw1": {
+        "verts": 252,
+        "edges": 585,
+        "faces": 335,
+        "tris": 500,
+        "euler": 2,
+        "genus": 0,
+        "watertight": true,
+        "consistent_winding": true,
+        "non_manifold_edges": 0,
+        "non_manifold_verts": 0,
+        "boundary_edges": 0,
+        "degenerate_faces": 0,
+        "nan_verts": 0,
+        "components": 1,
+        "signed_volume": 2391.057783836042,
+        "volume": 2391.057783836042,
+        "surface_area": 1467.516488625932,
+        "bbox_min": [
+          148,
+          -14,
+          213.2
+        ],
+        "bbox_max": [
+          172,
+          -7.999999999999999,
+          237.2
+        ],
+        "size": [
+          24,
+          6.000000000000001,
+          24
+        ],
+        "tags": {
+          "back": 6,
+          "bevel": 168,
+          "bottom": 19,
+          "front": 6,
+          "left": 6,
+          "right": 6,
+          "side": 56,
+          "top": 68
+        }
+      },
+      "comp_teardrop_screw2": {
+        "verts": 252,
+        "edges": 585,
+        "faces": 335,
+        "tris": 500,
+        "euler": 2,
+        "genus": 0,
+        "watertight": true,
+        "consistent_winding": true,
+        "non_manifold_edges": 0,
+        "non_manifold_verts": 0,
+        "boundary_edges": 0,
+        "degenerate_faces": 0,
+        "nan_verts": 0,
+        "components": 1,
+        "signed_volume": 2391.0577838360414,
+        "volume": 2391.0577838360414,
+        "surface_area": 1467.516488625933,
+        "bbox_min": [
+          169,
+          -14,
+          288.2
+        ],
+        "bbox_max": [
+          193,
+          -7.999999999999999,
+          312.2
+        ],
+        "size": [
+          24,
+          6.000000000000001,
+          24
+        ],
+        "tags": {
+          "back": 6,
+          "bevel": 168,
+          "bottom": 19,
+          "front": 6,
+          "left": 6,
+          "right": 6,
+          "side": 56,
+          "top": 68
+        }
+      },
+      "comp_teardrop_screw3": {
+        "verts": 252,
+        "edges": 585,
+        "faces": 335,
+        "tris": 500,
+        "euler": 2,
+        "genus": 0,
+        "watertight": true,
+        "consistent_winding": true,
+        "non_manifold_edges": 0,
+        "non_manifold_verts": 0,
+        "boundary_edges": 0,
+        "degenerate_faces": 0,
+        "nan_verts": 0,
+        "components": 1,
+        "signed_volume": 2391.057783836041,
+        "volume": 2391.057783836041,
+        "surface_area": 1467.5164886259322,
+        "bbox_min": [
+          211,
+          -14,
+          234.2
+        ],
+        "bbox_max": [
+          235,
+          -7.999999999999999,
+          258.2
+        ],
+        "size": [
+          24,
+          6.000000000000001,
+          24
+        ],
+        "tags": {
+          "back": 6,
+          "bevel": 168,
+          "bottom": 19,
+          "front": 6,
+          "left": 6,
+          "right": 6,
+          "side": 56,
+          "top": 68
+        }
+      }
+    },
+    "diff": "+comp_L_base (vol=39656.982); +comp_L_face (vol=59978.265); +comp_L_gloss0 (vol=2678.954); +comp_L_gloss1 (vol=2008.111); +comp_L_screw1 (vol=2391.058); +comp_L_screw2 (vol=2391.058); +comp_L_screw3 (vol=2391.058); +comp_cloud_base (vol=25730.369); +comp_cloud_face (vol=38906.416); +comp_cloud_gloss0 (vol=1785.933); +comp_cloud_gloss1 (vol=1604.784); +comp_cloud_screw1 (vol=2391.058); +comp_cloud_screw2 (vol=2391.058); +comp_cloud_screw3 (vol=2391.058); +comp_heart_base (vol=31842.161); +comp_heart_face (vol=48245.462); +comp_heart_gloss0 (vol=1803.143); +comp_heart_gloss1 (vol=2066.755); +comp_heart_screw1 (vol=2391.058); +comp_heart_screw2 (vol=2391.058); +comp_heart_screw3 (vol=2391.058); +comp_pill_base (vol=26802.665); +comp_pill_face (vol=40537.309); +comp_pill_gloss0 (vol=1833.798); +comp_pill_gloss1 (vol=1946.875); +comp_pill_screw1 (vol=2391.058); +comp_pill_screw2 (vol=2391.058); +comp_pill_screw3 (vol=2391.058); +comp_rounded_rect_base (vol=40283.561); +comp_rounded_rect_face (vol=60943.569); +comp_rounded_rect_gloss0 (vol=2384.278); +comp_rounded_rect_gloss1 (vol=2511.587); +comp_rounded_rect_screw1 (vol=2391.058); +comp_rounded_rect_screw2 (vol=2391.058); +comp_rounded_rect_screw3 (vol=2391.058); +comp_teardrop_base (vol=39882.141); +comp_teardrop_face (vol=60331.074); +comp_teardrop_gloss0 (vol=2154.801); +comp_teardrop_gloss1 (vol=2074.850); +comp_teardrop_screw1 (vol=2391.058); +comp_teardrop_screw2 (vol=2391.058); +comp_teardrop_screw3 (vol=2391.058)",
+    "warnings": [
+      "line 29 ('comp_heart_base'): bevel: width=1 clamped to 0.5420 to fit edge geometry",
+      "line 30 ('comp_heart_face'): bevel: width=1.5 clamped to 0.5031 to fit edge geometry"
+    ],
+    "text": "OK [260.25ms] parts=42 unit=mm\n- comp_L_base: V=24 F=20 WT=ok NM=0 B=0 g=0 vol=39656.982 bbox=[-0.03,-4.00,199.97]..[120.37,0.00,320.37] size=[120.40,4.00,120.40]\n  tags: bevel(12) bottom(1) side(6) top(1)\n- comp_L_face: V=24 F=20 WT=ok NM=0 B=0 g=0 vol=59978.265 bbox=[4.00,-8.00,204.00]..[116.00,-1.00,316.00] size=[112.00,7.00,112.00]\n  tags: bevel(12) bottom(1) side(6) top(1)\n- comp_L_gloss0: V=16 F=28 WT=ok NM=0 B=0 g=0 vol=2678.954 bbox=[4.00,-8.00,206.58]..[116.00,-6.50,289.25] size=[112.00,1.50,82.67]\n  tags: bottom(6) side(16) top(6)\n- comp_L_gloss1: V=16 F=24 WT=ok NM=0 B=0 g=0 vol=2008.111 bbox=[4.00,-8.00,225.15]..[116.00,-6.50,311.65] size=[112.00,1.50,86.49]\n  tags: bottom(4) side(16) top(4)\n- comp_L_screw1: V=252 F=335 WT=ok NM=0 B=0 g=0 vol=2391.058 bbox=[64.00,-14.00,216.00]..[88.00,-8.00,240.00] size=[24.00,6.00,24.00]\n  tags: back(6) bevel(168) bottom(19) front(6) left(6) right(6) side(56) top(68)\n- comp_L_screw2: V=252 F=335 WT=ok NM=0 B=0 g=0 vol=2391.058 bbox=[4.00,-14.00,294.00]..[28.00,-8.00,318.00] size=[24.00,6.00,24.00]\n  tags: back(6) bevel(168) bottom(19) front(6) left(6) right(6) side(56) top(68)\n- comp_L_screw3: V=252 F=335 WT=ok NM=0 B=0 g=0 vol=2391.058 bbox=[4.00,-14.00,231.00]..[28.00,-8.00,255.00] size=[24.00,6.00,24.00]\n  tags: back(6) bevel(168) bottom(19) front(6) left(6) right(6) side(56) top(68)\n- comp_cloud_base: V=104 F=80 WT=ok NM=0 B=0 g=0 vol=25730.369 bbox=[-239.89,-4.00,218.12]..[-119.49,0.00,303.43] size=[120.40,4.00,85.31]\n  tags: bevel(52) bottom(1) side(26) top(1)\n- comp_cloud_face: V=104 F=80 WT=ok NM=0 B=0 g=0 vol=38906.416 bbox=[-236.00,-8.00,220.97]..[-124.00,-1.00,300.32] size=[112.00,7.00,79.35]\n  tags: bevel(52) bottom(1) side(26) top(1)\n- comp_cloud_gloss0: V=12 F=20 WT=ok NM=0 B=0 g=0 vol=1785.933 bbox=[-232.39,-8.00,226.38]..[-155.76,-6.50,284.55] size=[76.63,1.50,58.16]\n  tags: bottom(4) side(12) top(4)\n- comp_cloud_gloss1: V=14 F=24 WT=ok NM=0 B=0 g=0 vol=1604.784 bbox=[-221.63,-8.00,242.44]..[-135.71,-6.50,287.30] size=[85.92,1.50,44.86]\n  tags: bottom(5) side(14) top(5)\n- comp_cloud_screw1: V=252 F=335 WT=ok NM=0 B=0 g=0 vol=2391.058 bbox=[-197.00,-14.00,238.97]..[-173.00,-8.00,262.97] size=[24.00,6.00,24.00]\n  tags: back(6) bevel(168) bottom(19) front(6) left(6) right(6) side(56) top(68)\n- comp_cloud_screw2: V=252 F=335 WT=ok NM=0 B=0 g=0 vol=2391.058 bbox=[-149.00,-14.00,247.97]..[-125.00,-8.00,271.97] size=[24.00,6.00,24.00]\n  tags: back(6) bevel(168) bottom(19) front(6) left(6) right(6) side(56) top(68)\n- comp_cloud_screw3: V=252 F=335 WT=ok NM=0 B=0 g=0 vol=2391.058 bbox=[-233.00,-14.00,262.97]..[-209.00,-8.00,286.97] size=[24.00,6.00,24.00]\n  tags: back(6) bevel(168) bottom(19) front(6) left(6) right(6) side(56) top(68)\n- comp_heart_base: V=104 F=80 WT=ok NM=0 B=0 g=0 vol=31842.161 bbox=[-119.21,-4.00,204.59]..[-0.79,0.00,314.71] size=[118.42,4.00,110.12]\n  tags: bevel(52) bottom(1) side(26) top(1)\n- comp_heart_face: V=104 F=80 WT=ok NM=0 B=0 g=0 vol=48245.462 bbox=[-115.08,-8.00,209.08]..[-4.92,-1.00,311.52] size=[110.16,7.00,102.44]\n  tags: bevel(52) bottom(1) side(26) top(1)\n- comp_heart_gloss0: V=10 F=16 WT=ok NM=0 B=0 g=0 vol=1803.143 bbox=[-114.85,-8.00,229.06]..[-35.50,-6.50,288.53] size=[79.36,1.50,59.47]\n  tags: bottom(3) side(10) top(3)\n- comp_heart_gloss1: V=12 F=20 WT=ok NM=0 B=0 g=0 vol=2066.755 bbox=[-113.31,-8.00,242.40]..[-21.03,-6.50,304.66] size=[92.27,1.50,62.26]\n  tags: bottom(4) side(12) top(4)\n- comp_heart_screw1: V=252 F=335 WT=ok NM=0 B=0 g=0 vol=2391.058 bbox=[-100.08,-14.00,257.08]..[-76.08,-8.00,281.08] size=[24.00,6.00,24.00]\n  tags: back(6) bevel(168) bottom(19) front(6) left(6) right(6) side(56) top(68)\n- comp_heart_screw2: V=252 F=335 WT=ok NM=0 B=0 g=0 vol=2391.058 bbox=[-28.08,-14.00,272.08]..[-4.08,-8.00,296.08] size=[24.00,6.00,24.00]\n  tags: back(6) bevel(168) bottom(19) front(6) left(6) right(6) side(56) top(68)\n- comp_heart_screw3: V=252 F=335 WT=ok NM=0 B=0 g=0 vol=2391.058 bbox=[-58.08,-14.00,233.08]..[-34.08,-8.00,257.08] size=[24.00,6.00,24.00]\n  tags: back(6) bevel(168) bottom(19) front(6) left(6) right(6) side(56) top(68)\n- comp_pill_base: V=96 F=74 WT=ok NM=0 B=0 g=0 vol=26802.665 bbox=[-120.20,-4.00,68.70]..[0.20,0.00,131.30] size=[120.40,4.00,62.60]\n  tags: bevel(48) bottom(1) side(24) top(1)\n- comp_pill_face: V=96 F=74 WT=ok NM=0 B=0 g=0 vol=40537.309 bbox=[-116.00,-8.00,70.88]..[-4.00,-1.00,129.12] size=[112.00,7.00,58.24]\n  tags: bevel(48) bottom(1) side(24) top(1)\n- comp_pill_gloss0: V=14 F=24 WT=ok NM=0 B=0 g=0 vol=1833.798 bbox=[-113.93,-8.00,70.88]..[-24.37,-6.50,122.64] size=[89.57,1.50,51.76]\n  tags: bottom(5) side(14) top(5)\n- comp_pill_gloss1: V=16 F=28 WT=ok NM=0 B=0 g=0 vol=1946.875 bbox=[-100.87,-8.00,74.44]..[-8.42,-6.50,129.12] size=[92.45,1.50,54.68]\n  tags: bottom(6) side(16) top(6)\n- comp_pill_screw1: V=252 F=335 WT=ok NM=0 B=0 g=0 vol=2391.058 bbox=[-92.00,-14.00,94.88]..[-68.00,-8.00,118.88] size=[24.00,6.00,24.00]\n  tags: back(6) bevel(168) bottom(19) front(6) left(6) right(6) side(56) top(68)\n- comp_pill_screw2: V=252 F=335 WT=ok NM=0 B=0 g=0 vol=2391.058 bbox=[-26.00,-14.00,85.88]..[-2.00,-8.00,109.88] size=[24.00,6.00,24.00]\n  tags: back(6) bevel(168) bottom(19) front(6) left(6) right(6) side(56) top(68)\n- comp_pill_screw3: V=252 F=335 WT=ok NM=0 B=0 g=0 vol=2391.058 bbox=[-62.00,-14.00,70.88]..[-38.00,-8.00,94.88] size=[24.00,6.00,24.00]\n  tags: back(6) bevel(168) bottom(19) front(6) left(6) right(6) side(56) top(68)\n- comp_rounded_rect_base: V=96 F=74 WT=ok NM=0 B=0 g=0 vol=40283.561 bbox=[-240.20,-4.00,56.66]..[-119.80,0.00,143.34] size=[120.40,4.00,86.68]\n  tags: bevel(48) bottom(1) side(24) top(1)\n- comp_rounded_rect_face: V=96 F=74 WT=ok NM=0 B=0 g=0 vol=60943.569 bbox=[-236.00,-8.00,59.68]..[-124.00,-1.00,140.32] size=[112.00,7.00,80.64]\n  tags: bevel(48) bottom(1) side(24) top(1)\n- comp_rounded_rect_gloss0: V=18 F=32 WT=ok NM=0 B=0 g=0 vol=2384.278 bbox=[-236.00,-8.00,59.68]..[-130.91,-6.50,128.52] size=[105.09,1.50,68.84]\n  tags: bottom(7) side(18) top(7)\n- comp_rounded_rect_gloss1: V=18 F=32 WT=ok NM=0 B=0 g=0 vol=2511.587 bbox=[-232.53,-8.00,67.24]..[-124.00,-6.50,140.32] size=[108.53,1.50,73.08]\n  tags: bottom(7) side(18) top(7)\n- comp_rounded_rect_screw1: V=252 F=335 WT=ok NM=0 B=0 g=0 vol=2391.058 bbox=[-218.00,-14.00,104.68]..[-194.00,-8.00,128.68] size=[24.00,6.00,24.00]\n  tags: back(6) bevel(168) bottom(19) front(6) left(6) right(6) side(56) top(68)\n- comp_rounded_rect_screw2: V=252 F=335 WT=ok NM=0 B=0 g=0 vol=2391.058 bbox=[-149.00,-14.00,59.68]..[-125.00,-8.00,83.68] size=[24.00,6.00,24.00]\n  tags: back(6) bevel(168) bottom(19) front(6) left(6) right(6) side(56) top(68)\n- comp_rounded_rect_screw3: V=252 F=335 WT=ok NM=0 B=0 g=0 vol=2391.058 bbox=[-161.00,-14.00,116.68]..[-137.00,-8.00,140.68] size=[24.00,6.00,24.00]\n  tags: back(6) bevel(168) bottom(19) front(6) left(6) right(6) side(56) top(68)\n- comp_teardrop_base: V=104 F=80 WT=ok NM=0 B=0 g=0 vol=39882.141 bbox=[119.69,-4.00,198.62]..[240.09,0.00,325.04] size=[120.40,4.00,126.42]\n  tags: bevel(52) bottom(1) side(26) top(1)\n- comp_teardrop_face: V=104 F=80 WT=ok NM=0 B=0 g=0 vol=60331.074 bbox=[124.00,-8.00,201.20]..[236.00,-1.00,318.80] size=[112.00,7.00,117.60]\n  tags: bevel(52) bottom(1) side(26) top(1)\n- comp_teardrop_gloss0: V=14 F=24 WT=ok NM=0 B=0 g=0 vol=2154.801 bbox=[132.76,-8.00,213.40]..[229.19,-6.50,277.89] size=[96.43,1.50,64.48]\n  tags: bottom(5) side(14) top(5)\n- comp_teardrop_gloss1: V=12 F=20 WT=ok NM=0 B=0 g=0 vol=2074.850 bbox=[145.63,-8.00,227.86]..[235.80,-6.50,292.08] size=[90.17,1.50,64.22]\n  tags: bottom(4) side(12) top(4)\n- comp_teardrop_screw1: V=252 F=335 WT=ok NM=0 B=0 g=0 vol=2391.058 bbox=[148.00,-14.00,213.20]..[172.00,-8.00,237.20] size=[24.00,6.00,24.00]\n  tags: back(6) bevel(168) bottom(19) front(6) left(6) right(6) side(56) top(68)\n- comp_teardrop_screw2: V=252 F=335 WT=ok NM=0 B=0 g=0 vol=2391.058 bbox=[169.00,-14.00,288.20]..[193.00,-8.00,312.20] size=[24.00,6.00,24.00]\n  tags: back(6) bevel(168) bottom(19) front(6) left(6) right(6) side(56) top(68)\n- comp_teardrop_screw3: V=252 F=335 WT=ok NM=0 B=0 g=0 vol=2391.058 bbox=[211.00,-14.00,234.20]..[235.00,-8.00,258.20] size=[24.00,6.00,24.00]\n  tags: back(6) bevel(168) bottom(19) front(6) left(6) right(6) side(56) top(68)\ndiff: +comp_L_base (vol=39656.982); +comp_L_face (vol=59978.265); +comp_L_gloss0 (vol=2678.954); +comp_L_gloss1 (vol=2008.111); +comp_L_screw1 (vol=2391.058); +comp_L_screw2 (vol=2391.058); +comp_L_screw3 (vol=2391.058); +comp_cloud_base (vol=25730.369); +comp_cloud_face (vol=38906.416); +comp_cloud_gloss0 (vol=1785.933); +comp_cloud_gloss1 (vol=1604.784); +comp_cloud_screw1 (vol=2391.058); +comp_cloud_screw2 (vol=2391.058); +comp_cloud_screw3 (vol=2391.058); +comp_heart_base (vol=31842.161); +comp_heart_face (vol=48245.462); +comp_heart_gloss0 (vol=1803.143); +comp_heart_gloss1 (vol=2066.755); +comp_heart_screw1 (vol=2391.058); +comp_heart_screw2 (vol=2391.058); +comp_heart_screw3 (vol=2391.058); +comp_pill_base (vol=26802.665); +comp_pill_face (vol=40537.309); +comp_pill_gloss0 (vol=1833.798); +comp_pill_gloss1 (vol=1946.875); +comp_pill_screw1 (vol=2391.058); +comp_pill_screw2 (vol=2391.058); +comp_pill_screw3 (vol=2391.058); +comp_rounded_rect_base (vol=40283.561); +comp_rounded_rect_face (vol=60943.569); +comp_rounded_rect_gloss0 (vol=2384.278); +comp_rounded_rect_gloss1 (vol=2511.587); +comp_rounded_rect_screw1 (vol=2391.058); +comp_rounded_rect_screw2 (vol=2391.058); +comp_rounded_rect_screw3 (vol=2391.058); +comp_teardrop_base (vol=39882.141); +comp_teardrop_face (vol=60331.074); +comp_teardrop_gloss0 (vol=2154.801); +comp_teardrop_gloss1 (vol=2074.850); +comp_teardrop_screw1 (vol=2391.058); +comp_teardrop_screw2 (vol=2391.058); +comp_teardrop_screw3 (vol=2391.058)\nWARN: line 29 ('comp_heart_base'): bevel: width=1 clamped to 0.5420 to fit edge geometry | line 30 ('comp_heart_face'): bevel: width=1.5 clamped to 0.5031 to fit edge geometry"
+  },
+  "lint": {
+    "clean": false,
+    "contacts": [
+      {
+        "a": "comp_L_base",
+        "b": "comp_L_face",
+        "kind": "Intersecting",
+        "min_distance": 0
+      },
+      {
+        "a": "comp_L_base",
+        "b": "comp_teardrop_base",
+        "kind": "Intersecting",
+        "min_distance": 0
+      },
+      {
+        "a": "comp_L_face",
+        "b": "comp_L_gloss0",
+        "kind": "Intersecting",
+        "min_distance": 0
+      },
+      {
+        "a": "comp_L_face",
+        "b": "comp_L_gloss1",
+        "kind": "Intersecting",
+        "min_distance": 0
+      },
+      {
+        "a": "comp_L_face",
+        "b": "comp_L_screw1",
+        "kind": "FlushContact",
+        "min_distance": 0
+      },
+      {
+        "a": "comp_L_face",
+        "b": "comp_L_screw2",
+        "kind": "FlushContact",
+        "min_distance": 0
+      },
+      {
+        "a": "comp_L_face",
+        "b": "comp_L_screw3",
+        "kind": "FlushContact",
+        "min_distance": 0
+      },
+      {
+        "a": "comp_L_gloss0",
+        "b": "comp_L_screw1",
+        "kind": "FlushContact",
+        "min_distance": 0
+      },
+      {
+        "a": "comp_L_gloss1",
+        "b": "comp_L_screw2",
+        "kind": "FlushContact",
+        "min_distance": 0
+      },
+      {
+        "a": "comp_cloud_base",
+        "b": "comp_cloud_face",
+        "kind": "Intersecting",
+        "min_distance": 0
+      },
+      {
+        "a": "comp_cloud_face",
+        "b": "comp_cloud_gloss0",
+        "kind": "Intersecting",
+        "min_distance": 0
+      },
+      {
+        "a": "comp_cloud_face",
+        "b": "comp_cloud_gloss1",
+        "kind": "Intersecting",
+        "min_distance": 0
+      },
+      {
+        "a": "comp_cloud_face",
+        "b": "comp_cloud_screw1",
+        "kind": "FlushContact",
+        "min_distance": 0
+      },
+      {
+        "a": "comp_cloud_face",
+        "b": "comp_cloud_screw2",
+        "kind": "FlushContact",
+        "min_distance": 0
+      },
+      {
+        "a": "comp_cloud_face",
+        "b": "comp_cloud_screw3",
+        "kind": "FlushContact",
+        "min_distance": 0
+      },
+      {
+        "a": "comp_cloud_gloss0",
+        "b": "comp_cloud_screw1",
+        "kind": "FlushContact",
+        "min_distance": 0
+      },
+      {
+        "a": "comp_cloud_gloss0",
+        "b": "comp_cloud_screw3",
+        "kind": "FlushContact",
+        "min_distance": 0
+      },
+      {
+        "a": "comp_cloud_gloss1",
+        "b": "comp_cloud_screw1",
+        "kind": "FlushContact",
+        "min_distance": 0
+      },
+      {
+        "a": "comp_cloud_gloss1",
+        "b": "comp_cloud_screw2",
+        "kind": "FlushContact",
+        "min_distance": 0
+      },
+      {
+        "a": "comp_cloud_gloss1",
+        "b": "comp_cloud_screw3",
+        "kind": "FlushContact",
+        "min_distance": 0
+      },
+      {
+        "a": "comp_heart_base",
+        "b": "comp_heart_face",
+        "kind": "Intersecting",
+        "min_distance": 0
+      },
+      {
+        "a": "comp_heart_face",
+        "b": "comp_heart_gloss0",
+        "kind": "Intersecting",
+        "min_distance": 0
+      },
+      {
+        "a": "comp_heart_face",
+        "b": "comp_heart_gloss1",
+        "kind": "Intersecting",
+        "min_distance": 0
+      },
+      {
+        "a": "comp_heart_face",
+        "b": "comp_heart_screw1",
+        "kind": "FlushContact",
+        "min_distance": 0
+      },
+      {
+        "a": "comp_heart_face",
+        "b": "comp_heart_screw2",
+        "kind": "FlushContact",
+        "min_distance": 0
+      },
+      {
+        "a": "comp_heart_face",
+        "b": "comp_heart_screw3",
+        "kind": "FlushContact",
+        "min_distance": 0
+      },
+      {
+        "a": "comp_heart_gloss0",
+        "b": "comp_heart_screw1",
+        "kind": "FlushContact",
+        "min_distance": 0
+      },
+      {
+        "a": "comp_heart_gloss0",
+        "b": "comp_heart_screw3",
+        "kind": "FlushContact",
+        "min_distance": 0
+      },
+      {
+        "a": "comp_heart_gloss1",
+        "b": "comp_heart_screw1",
+        "kind": "FlushContact",
+        "min_distance": 0
+      },
+      {
+        "a": "comp_heart_gloss1",
+        "b": "comp_heart_screw3",
+        "kind": "FlushContact",
+        "min_distance": 0
+      },
+      {
+        "a": "comp_pill_base",
+        "b": "comp_pill_face",
+        "kind": "Intersecting",
+        "min_distance": 0
+      },
+      {
+        "a": "comp_pill_base",
+        "b": "comp_rounded_rect_base",
+        "kind": "Intersecting",
+        "min_distance": 0
+      },
+      {
+        "a": "comp_pill_face",
+        "b": "comp_pill_gloss0",
+        "kind": "Intersecting",
+        "min_distance": 0
+      },
+      {
+        "a": "comp_pill_face",
+        "b": "comp_pill_gloss1",
+        "kind": "Intersecting",
+        "min_distance": 0
+      },
+      {
+        "a": "comp_pill_face",
+        "b": "comp_pill_screw1",
+        "kind": "FlushContact",
+        "min_distance": 0
+      },
+      {
+        "a": "comp_pill_face",
+        "b": "comp_pill_screw2",
+        "kind": "FlushContact",
+        "min_distance": 0
+      },
+      {
+        "a": "comp_pill_face",
+        "b": "comp_pill_screw3",
+        "kind": "FlushContact",
+        "min_distance": 0
+      },
+      {
+        "a": "comp_pill_gloss0",
+        "b": "comp_pill_screw1",
+        "kind": "FlushContact",
+        "min_distance": 0
+      },
+      {
+        "a": "comp_pill_gloss0",
+        "b": "comp_pill_screw3",
+        "kind": "FlushContact",
+        "min_distance": 0
+      },
+      {
+        "a": "comp_pill_gloss1",
+        "b": "comp_pill_screw1",
+        "kind": "FlushContact",
+        "min_distance": 0
+      },
+      {
+        "a": "comp_pill_gloss1",
+        "b": "comp_pill_screw2",
+        "kind": "FlushContact",
+        "min_distance": 0
+      },
+      {
+        "a": "comp_pill_gloss1",
+        "b": "comp_pill_screw3",
+        "kind": "FlushContact",
+        "min_distance": 0
+      },
+      {
+        "a": "comp_rounded_rect_base",
+        "b": "comp_rounded_rect_face",
+        "kind": "Intersecting",
+        "min_distance": 0
+      },
+      {
+        "a": "comp_rounded_rect_face",
+        "b": "comp_rounded_rect_gloss0",
+        "kind": "Intersecting",
+        "min_distance": 0
+      },
+      {
+        "a": "comp_rounded_rect_face",
+        "b": "comp_rounded_rect_gloss1",
+        "kind": "Intersecting",
+        "min_distance": 0
+      },
+      {
+        "a": "comp_rounded_rect_face",
+        "b": "comp_rounded_rect_screw1",
+        "kind": "FlushContact",
+        "min_distance": 0
+      },
+      {
+        "a": "comp_rounded_rect_face",
+        "b": "comp_rounded_rect_screw2",
+        "kind": "FlushContact",
+        "min_distance": 0
+      },
+      {
+        "a": "comp_rounded_rect_face",
+        "b": "comp_rounded_rect_screw3",
+        "kind": "FlushContact",
+        "min_distance": 0
+      },
+      {
+        "a": "comp_rounded_rect_gloss0",
+        "b": "comp_rounded_rect_screw1",
+        "kind": "FlushContact",
+        "min_distance": 0
+      },
+      {
+        "a": "comp_rounded_rect_gloss0",
+        "b": "comp_rounded_rect_screw2",
+        "kind": "FlushContact",
+        "min_distance": 0
+      },
+      {
+        "a": "comp_rounded_rect_gloss1",
+        "b": "comp_rounded_rect_screw1",
+        "kind": "FlushContact",
+        "min_distance": 0
+      },
+      {
+        "a": "comp_rounded_rect_gloss1",
+        "b": "comp_rounded_rect_screw2",
+        "kind": "FlushContact",
+        "min_distance": 0
+      },
+      {
+        "a": "comp_teardrop_base",
+        "b": "comp_teardrop_face",
+        "kind": "Intersecting",
+        "min_distance": 0
+      },
+      {
+        "a": "comp_teardrop_face",
+        "b": "comp_teardrop_gloss0",
+        "kind": "Intersecting",
+        "min_distance": 0
+      },
+      {
+        "a": "comp_teardrop_face",
+        "b": "comp_teardrop_gloss1",
+        "kind": "Intersecting",
+        "min_distance": 0
+      },
+      {
+        "a": "comp_teardrop_face",
+        "b": "comp_teardrop_screw1",
+        "kind": "FlushContact",
+        "min_distance": 0
+      },
+      {
+        "a": "comp_teardrop_face",
+        "b": "comp_teardrop_screw2",
+        "kind": "FlushContact",
+        "min_distance": 0
+      },
+      {
+        "a": "comp_teardrop_face",
+        "b": "comp_teardrop_screw3",
+        "kind": "FlushContact",
+        "min_distance": 0
+      },
+      {
+        "a": "comp_teardrop_gloss1",
+        "b": "comp_teardrop_screw3",
+        "kind": "FlushContact",
+        "min_distance": 0
+      }
+    ],
+    "critique": "lint[WARN|FLOATING_SHELL]: comp_L_gloss1: 2 disconnected shells in one part (overlap/union or split into named parts)\nlint[WARN|PART_INTERSECTION]: comp_L_base<->comp_L_face: parts volumetrically interpenetrate (add clearance or boolean-union)\nlint[WARN|PART_INTERSECTION]: comp_L_base<->comp_teardrop_base: parts volumetrically interpenetrate (add clearance or boolean-union)\nlint[WARN|PART_INTERSECTION]: comp_L_face<->comp_L_gloss0: parts volumetrically interpenetrate (add clearance or boolean-union)\nlint[WARN|PART_INTERSECTION]: comp_L_face<->comp_L_gloss1: parts volumetrically interpenetrate (add clearance or boolean-union)\nlint[WARN|PART_INTERSECTION]: comp_cloud_base<->comp_cloud_face: parts volumetrically interpenetrate (add clearance or boolean-union)\nlint[WARN|PART_INTERSECTION]: comp_cloud_face<->comp_cloud_gloss0: parts volumetrically interpenetrate (add clearance or boolean-union)\nlint[WARN|PART_INTERSECTION]: comp_cloud_face<->comp_cloud_gloss1: parts volumetrically interpenetrate (add clearance or boolean-union)\nlint[WARN|PART_INTERSECTION]: comp_heart_base<->comp_heart_face: parts volumetrically interpenetrate (add clearance or boolean-union)\nlint[WARN|PART_INTERSECTION]: comp_heart_face<->comp_heart_gloss0: parts volumetrically interpenetrate (add clearance or boolean-union)\nlint[WARN|PART_INTERSECTION]: comp_heart_face<->comp_heart_gloss1: parts volumetrically interpenetrate (add clearance or boolean-union)\nlint[WARN|PART_INTERSECTION]: comp_pill_base<->comp_pill_face: parts volumetrically interpenetrate (add clearance or boolean-union)\nlint[WARN|PART_INTERSECTION]: comp_pill_base<->comp_rounded_rect_base: parts volumetrically interpenetrate (add clearance or boolean-union)\nlint[WARN|PART_INTERSECTION]: comp_pill_face<->comp_pill_gloss0: parts volumetrically interpenetrate (add clearance or boolean-union)\nlint[WARN|PART_INTERSECTION]: comp_pill_face<->comp_pill_gloss1: parts volumetrically interpenetrate (add clearance or boolean-union)\nlint[WARN|PART_INTERSECTION]: comp_rounded_rect_base<->comp_rounded_rect_face: parts volumetrically interpenetrate (add clearance or boolean-union)\nlint[WARN|PART_INTERSECTION]: comp_rounded_rect_face<->comp_rounded_rect_gloss0: parts volumetrically interpenetrate (add clearance or boolean-union)\nlint[WARN|PART_INTERSECTION]: comp_rounded_rect_face<->comp_rounded_rect_gloss1: parts volumetrically interpenetrate (add clearance or boolean-union)\nlint[WARN|PART_INTERSECTION]: comp_teardrop_base<->comp_teardrop_face: parts volumetrically interpenetrate (add clearance or boolean-union)\nlint[WARN|PART_INTERSECTION]: comp_teardrop_face<->comp_teardrop_gloss0: parts volumetrically interpenetrate (add clearance or boolean-union)\nlint[WARN|PART_INTERSECTION]: comp_teardrop_face<->comp_teardrop_gloss1: parts volumetrically interpenetrate (add clearance or boolean-union)",
+    "findings": [
+      {
+        "code": "FLOATING_SHELL",
+        "message": "2 disconnected shells in one part (overlap/union or split into named parts)",
+        "part": "comp_L_gloss1",
+        "severity": "warn"
+      },
+      {
+        "code": "PART_INTERSECTION",
+        "message": "parts volumetrically interpenetrate (add clearance or boolean-union)",
+        "part": "comp_L_base<->comp_L_face",
+        "severity": "warn"
+      },
+      {
+        "code": "PART_INTERSECTION",
+        "message": "parts volumetrically interpenetrate (add clearance or boolean-union)",
+        "part": "comp_L_base<->comp_teardrop_base",
+        "severity": "warn"
+      },
+      {
+        "code": "PART_INTERSECTION",
+        "message": "parts volumetrically interpenetrate (add clearance or boolean-union)",
+        "part": "comp_L_face<->comp_L_gloss0",
+        "severity": "warn"
+      },
+      {
+        "code": "PART_INTERSECTION",
+        "message": "parts volumetrically interpenetrate (add clearance or boolean-union)",
+        "part": "comp_L_face<->comp_L_gloss1",
+        "severity": "warn"
+      },
+      {
+        "code": "PART_INTERSECTION",
+        "message": "parts volumetrically interpenetrate (add clearance or boolean-union)",
+        "part": "comp_cloud_base<->comp_cloud_face",
+        "severity": "warn"
+      },
+      {
+        "code": "PART_INTERSECTION",
+        "message": "parts volumetrically interpenetrate (add clearance or boolean-union)",
+        "part": "comp_cloud_face<->comp_cloud_gloss0",
+        "severity": "warn"
+      },
+      {
+        "code": "PART_INTERSECTION",
+        "message": "parts volumetrically interpenetrate (add clearance or boolean-union)",
+        "part": "comp_cloud_face<->comp_cloud_gloss1",
+        "severity": "warn"
+      },
+      {
+        "code": "PART_INTERSECTION",
+        "message": "parts volumetrically interpenetrate (add clearance or boolean-union)",
+        "part": "comp_heart_base<->comp_heart_face",
+        "severity": "warn"
+      },
+      {
+        "code": "PART_INTERSECTION",
+        "message": "parts volumetrically interpenetrate (add clearance or boolean-union)",
+        "part": "comp_heart_face<->comp_heart_gloss0",
+        "severity": "warn"
+      },
+      {
+        "code": "PART_INTERSECTION",
+        "message": "parts volumetrically interpenetrate (add clearance or boolean-union)",
+        "part": "comp_heart_face<->comp_heart_gloss1",
+        "severity": "warn"
+      },
+      {
+        "code": "PART_INTERSECTION",
+        "message": "parts volumetrically interpenetrate (add clearance or boolean-union)",
+        "part": "comp_pill_base<->comp_pill_face",
+        "severity": "warn"
+      },
+      {
+        "code": "PART_INTERSECTION",
+        "message": "parts volumetrically interpenetrate (add clearance or boolean-union)",
+        "part": "comp_pill_base<->comp_rounded_rect_base",
+        "severity": "warn"
+      },
+      {
+        "code": "PART_INTERSECTION",
+        "message": "parts volumetrically interpenetrate (add clearance or boolean-union)",
+        "part": "comp_pill_face<->comp_pill_gloss0",
+        "severity": "warn"
+      },
+      {
+        "code": "PART_INTERSECTION",
+        "message": "parts volumetrically interpenetrate (add clearance or boolean-union)",
+        "part": "comp_pill_face<->comp_pill_gloss1",
+        "severity": "warn"
+      },
+      {
+        "code": "PART_INTERSECTION",
+        "message": "parts volumetrically interpenetrate (add clearance or boolean-union)",
+        "part": "comp_rounded_rect_base<->comp_rounded_rect_face",
+        "severity": "warn"
+      },
+      {
+        "code": "PART_INTERSECTION",
+        "message": "parts volumetrically interpenetrate (add clearance or boolean-union)",
+        "part": "comp_rounded_rect_face<->comp_rounded_rect_gloss0",
+        "severity": "warn"
+      },
+      {
+        "code": "PART_INTERSECTION",
+        "message": "parts volumetrically interpenetrate (add clearance or boolean-union)",
+        "part": "comp_rounded_rect_face<->comp_rounded_rect_gloss1",
+        "severity": "warn"
+      },
+      {
+        "code": "PART_INTERSECTION",
+        "message": "parts volumetrically interpenetrate (add clearance or boolean-union)",
+        "part": "comp_teardrop_base<->comp_teardrop_face",
+        "severity": "warn"
+      },
+      {
+        "code": "PART_INTERSECTION",
+        "message": "parts volumetrically interpenetrate (add clearance or boolean-union)",
+        "part": "comp_teardrop_face<->comp_teardrop_gloss0",
+        "severity": "warn"
+      },
+      {
+        "code": "PART_INTERSECTION",
+        "message": "parts volumetrically interpenetrate (add clearance or boolean-union)",
+        "part": "comp_teardrop_face<->comp_teardrop_gloss1",
+        "severity": "warn"
+      }
+    ],
+    "text": "LINT: 21 finding(s)\n- [WARN|FLOATING_SHELL] comp_L_gloss1: 2 disconnected shells in one part (overlap/union or split into named parts)\n- [WARN|PART_INTERSECTION] comp_L_base<->comp_L_face: parts volumetrically interpenetrate (add clearance or boolean-union)\n- [WARN|PART_INTERSECTION] comp_L_base<->comp_teardrop_base: parts volumetrically interpenetrate (add clearance or boolean-union)\n- [WARN|PART_INTERSECTION] comp_L_face<->comp_L_gloss0: parts volumetrically interpenetrate (add clearance or boolean-union)\n- [WARN|PART_INTERSECTION] comp_L_face<->comp_L_gloss1: parts volumetrically interpenetrate (add clearance or boolean-union)\n- [WARN|PART_INTERSECTION] comp_cloud_base<->comp_cloud_face: parts volumetrically interpenetrate (add clearance or boolean-union)\n- [WARN|PART_INTERSECTION] comp_cloud_face<->comp_cloud_gloss0: parts volumetrically interpenetrate (add clearance or boolean-union)\n- [WARN|PART_INTERSECTION] comp_cloud_face<->comp_cloud_gloss1: parts volumetrically interpenetrate (add clearance or boolean-union)\n- [WARN|PART_INTERSECTION] comp_heart_base<->comp_heart_face: parts volumetrically interpenetrate (add clearance or boolean-union)\n- [WARN|PART_INTERSECTION] comp_heart_face<->comp_heart_gloss0: parts volumetrically interpenetrate (add clearance or boolean-union)\n- [WARN|PART_INTERSECTION] comp_heart_face<->comp_heart_gloss1: parts volumetrically interpenetrate (add clearance or boolean-union)\n- [WARN|PART_INTERSECTION] comp_pill_base<->comp_pill_face: parts volumetrically interpenetrate (add clearance or boolean-union)\n- [WARN|PART_INTERSECTION] comp_pill_base<->comp_rounded_rect_base: parts volumetrically interpenetrate (add clearance or boolean-union)\n- [WARN|PART_INTERSECTION] comp_pill_face<->comp_pill_gloss0: parts volumetrically interpenetrate (add clearance or boolean-union)\n- [WARN|PART_INTERSECTION] comp_pill_face<->comp_pill_gloss1: parts volumetrically interpenetrate (add clearance or boolean-union)\n- [WARN|PART_INTERSECTION] comp_rounded_rect_base<->comp_rounded_rect_face: parts volumetrically interpenetrate (add clearance or boolean-union)\n- [WARN|PART_INTERSECTION] comp_rounded_rect_face<->comp_rounded_rect_gloss0: parts volumetrically interpenetrate (add clearance or boolean-union)\n- [WARN|PART_INTERSECTION] comp_rounded_rect_face<->comp_rounded_rect_gloss1: parts volumetrically interpenetrate (add clearance or boolean-union)\n- [WARN|PART_INTERSECTION] comp_teardrop_base<->comp_teardrop_face: parts volumetrically interpenetrate (add clearance or boolean-union)\n- [WARN|PART_INTERSECTION] comp_teardrop_face<->comp_teardrop_gloss0: parts volumetrically interpenetrate (add clearance or boolean-union)\n- [WARN|PART_INTERSECTION] comp_teardrop_face<->comp_teardrop_gloss1: parts volumetrically interpenetrate (add clearance or boolean-union)\ncontacts: comp_L_base<->comp_L_face=INTERSECTING, comp_L_base<->comp_teardrop_base=INTERSECTING, comp_L_face<->comp_L_gloss0=INTERSECTING, comp_L_face<->comp_L_gloss1=INTERSECTING, comp_L_face<->comp_L_screw1=CONTACT, comp_L_face<->comp_L_screw2=CONTACT, comp_L_face<->comp_L_screw3=CONTACT, comp_L_gloss0<->comp_L_screw1=CONTACT, comp_L_gloss1<->comp_L_screw2=CONTACT, comp_cloud_base<->comp_cloud_face=INTERSECTING, comp_cloud_face<->comp_cloud_gloss0=INTERSECTING, comp_cloud_face<->comp_cloud_gloss1=INTERSECTING, comp_cloud_face<->comp_cloud_screw1=CONTACT, comp_cloud_face<->comp_cloud_screw2=CONTACT, comp_cloud_face<->comp_cloud_screw3=CONTACT, comp_cloud_gloss0<->comp_cloud_screw1=CONTACT, comp_cloud_gloss0<->comp_cloud_screw3=CONTACT, comp_cloud_gloss1<->comp_cloud_screw1=CONTACT, comp_cloud_gloss1<->comp_cloud_screw2=CONTACT, comp_cloud_gloss1<->comp_cloud_screw3=CONTACT, comp_heart_base<->comp_heart_face=INTERSECTING, comp_heart_face<->comp_heart_gloss0=INTERSECTING, comp_heart_face<->comp_heart_gloss1=INTERSECTING, comp_heart_face<->comp_heart_screw1=CONTACT, comp_heart_face<->comp_heart_screw2=CONTACT, comp_heart_face<->comp_heart_screw3=CONTACT, comp_heart_gloss0<->comp_heart_screw1=CONTACT, comp_heart_gloss0<->comp_heart_screw3=CONTACT, comp_heart_gloss1<->comp_heart_screw1=CONTACT, comp_heart_gloss1<->comp_heart_screw3=CONTACT, comp_pill_base<->comp_pill_face=INTERSECTING, comp_pill_base<->comp_rounded_rect_base=INTERSECTING, comp_pill_face<->comp_pill_gloss0=INTERSECTING, comp_pill_face<->comp_pill_gloss1=INTERSECTING, comp_pill_face<->comp_pill_screw1=CONTACT, comp_pill_face<->comp_pill_screw2=CONTACT, comp_pill_face<->comp_pill_screw3=CONTACT, comp_pill_gloss0<->comp_pill_screw1=CONTACT, comp_pill_gloss0<->comp_pill_screw3=CONTACT, comp_pill_gloss1<->comp_pill_screw1=CONTACT, comp_pill_gloss1<->comp_pill_screw2=CONTACT, comp_pill_gloss1<->comp_pill_screw3=CONTACT, comp_rounded_rect_base<->comp_rounded_rect_face=INTERSECTING, comp_rounded_rect_face<->comp_rounded_rect_gloss0=INTERSECTING, comp_rounded_rect_face<->comp_rounded_rect_gloss1=INTERSECTING, comp_rounded_rect_face<->comp_rounded_rect_screw1=CONTACT, comp_rounded_rect_face<->comp_rounded_rect_screw2=CONTACT, comp_rounded_rect_face<->comp_rounded_rect_screw3=CONTACT, comp_rounded_rect_gloss0<->comp_rounded_rect_screw1=CONTACT, comp_rounded_rect_gloss0<->comp_rounded_rect_screw2=CONTACT, comp_rounded_rect_gloss1<->comp_rounded_rect_screw1=CONTACT, comp_rounded_rect_gloss1<->comp_rounded_rect_screw2=CONTACT, comp_teardrop_base<->comp_teardrop_face=INTERSECTING, comp_teardrop_face<->comp_teardrop_gloss0=INTERSECTING, comp_teardrop_face<->comp_teardrop_gloss1=INTERSECTING, comp_teardrop_face<->comp_teardrop_screw1=CONTACT, comp_teardrop_face<->comp_teardrop_screw2=CONTACT, comp_teardrop_face<->comp_teardrop_screw3=CONTACT, comp_teardrop_gloss1<->comp_teardrop_screw3=CONTACT"
+  }
+}

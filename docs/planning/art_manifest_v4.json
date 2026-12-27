@@ -1,0 +1,1887 @@
+{
+  "version": 4,
+  "design": [
+    360,
+    640
+  ],
+  "scale": 2,
+  "designPNG": [
+    1152,
+    2048
+  ],
+  "sliceOrder": [
+    "left",
+    "top",
+    "right",
+    "bottom"
+  ],
+  "totalBytes": 74071,
+  "reuseBytes": 492653,
+  "assets": [
+    {
+      "name": "action_green",
+      "path": "assets_v4/action_green.png",
+      "logicalW": 120,
+      "logicalH": 50,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "slice": [
+        23,
+        19,
+        23,
+        21
+      ],
+      "note": "空白操作键，文字另叠",
+      "bytes": 4875
+    },
+    {
+      "name": "action_pale",
+      "path": "assets_v4/action_pale.png",
+      "logicalW": 120,
+      "logicalH": 50,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "slice": [
+        23,
+        19,
+        23,
+        21
+      ],
+      "note": "空白操作键，文字另叠",
+      "bytes": 4262
+    },
+    {
+      "name": "action_danger",
+      "path": "assets_v4/action_danger.png",
+      "logicalW": 120,
+      "logicalH": 50,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "slice": [
+        23,
+        19,
+        23,
+        21
+      ],
+      "note": "空白操作键，文字另叠",
+      "bytes": 4445
+    },
+    {
+      "name": "action_muted",
+      "path": "assets_v4/action_muted.png",
+      "logicalW": 120,
+      "logicalH": 50,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "slice": [
+        23,
+        19,
+        23,
+        21
+      ],
+      "note": "空白操作键，文字另叠",
+      "bytes": 4051
+    },
+    {
+      "name": "nav_back",
+      "path": "assets_v4/nav_back.png",
+      "logicalW": 40,
+      "logicalH": 40,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "note": "圆形导航按钮",
+      "bytes": 4160
+    },
+    {
+      "name": "nav_close",
+      "path": "assets_v4/nav_close.png",
+      "logicalW": 40,
+      "logicalH": 40,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "note": "圆形导航按钮",
+      "bytes": 4470
+    },
+    {
+      "name": "case_icon",
+      "path": "assets_v4/case_icon.png",
+      "logicalW": 42,
+      "logicalH": 42,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "note": "工具箱入口",
+      "bytes": 2813
+    },
+    {
+      "name": "chapter_on",
+      "path": "assets_v4/chapter_on.png",
+      "logicalW": 60,
+      "logicalH": 39,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "note": "章节页签，无文字",
+      "bytes": 2545
+    },
+    {
+      "name": "sound_on",
+      "path": "assets_v4/sound_on.png",
+      "logicalW": 64,
+      "logicalH": 33,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "note": "音效开关，圆钮和开关文字双重区分",
+      "bytes": 3367
+    },
+    {
+      "name": "chapter_off",
+      "path": "assets_v4/chapter_off.png",
+      "logicalW": 60,
+      "logicalH": 39,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "note": "章节页签，无文字",
+      "bytes": 2167
+    },
+    {
+      "name": "sound_off",
+      "path": "assets_v4/sound_off.png",
+      "logicalW": 64,
+      "logicalH": 33,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "note": "音效开关，圆钮和开关文字双重区分",
+      "bytes": 3737
+    },
+    {
+      "name": "victory_ribbon",
+      "path": "assets_v4/victory_ribbon.png",
+      "logicalW": 310,
+      "logicalH": 90,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "note": "空白过关缎带，在横幅中央叠加标题",
+      "bytes": 14784
+    },
+    {
+      "name": "tutorial_hand",
+      "path": "assets_v4/tutorial_hand.png",
+      "logicalW": 52,
+      "logicalH": 62,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "note": "手指点击示意，指尖坐标为 (15,4)",
+      "bytes": 4446
+    },
+    {
+      "name": "tutorial_bubble",
+      "path": "assets_v4/tutorial_bubble.png",
+      "logicalW": 140,
+      "logicalH": 48,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "note": "提示气泡，尾部居中，文字独立",
+      "bytes": 3297
+    },
+    {
+      "name": "card_level",
+      "path": "assets_v4/card_level.png",
+      "logicalW": 100,
+      "logicalH": 100,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "slice": [
+        17,
+        17,
+        17,
+        20
+      ],
+      "note": "无字通用关卡卡片",
+      "bytes": 3378
+    },
+    {
+      "name": "count_badge",
+      "path": "assets_v4/count_badge.png",
+      "logicalW": 23,
+      "logicalH": 23,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "note": "蓝色库存角标，无文字",
+      "bytes": 1479
+    },
+    {
+      "name": "advice_slot",
+      "path": "assets_v4/advice_slot.png",
+      "logicalW": 36,
+      "logicalH": 36,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "note": "续命增加一格",
+      "bytes": 3096
+    },
+    {
+      "name": "party_0",
+      "path": "assets_v4/party_0.png",
+      "logicalW": 16,
+      "logicalH": 30,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "note": "礼花碎片",
+      "bytes": 707
+    },
+    {
+      "name": "party_1",
+      "path": "assets_v4/party_1.png",
+      "logicalW": 16,
+      "logicalH": 30,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "note": "礼花碎片",
+      "bytes": 1275
+    },
+    {
+      "name": "party_2",
+      "path": "assets_v4/party_2.png",
+      "logicalW": 16,
+      "logicalH": 30,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "note": "礼花碎片",
+      "bytes": 717
+    }
+  ],
+  "reuse": [
+    {
+      "name": "bg_light_v3",
+      "logicalW": 360,
+      "logicalH": 640,
+      "anchor": [
+        0,
+        0
+      ],
+      "category": "bg_light_v3",
+      "path": "assets_v3/bg_light_v3.webp",
+      "bytes": 6540,
+      "note": "背景按屏幕等比填满。"
+    },
+    {
+      "name": "box_cyan",
+      "logicalW": 80,
+      "logicalH": 90,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "category": "box",
+      "tone": "cyan",
+      "holesUV": [
+        [
+          0.5,
+          0.32
+        ],
+        [
+          0.28,
+          0.692
+        ],
+        [
+          0.72,
+          0.692
+        ]
+      ],
+      "capDrawSize": 30,
+      "path": "assets_v3/box_cyan.png",
+      "bytes": 6973,
+      "note": "盒孔按 holesUV 相对整张定位，上、左下、右下顺序。box_locked 已印字。"
+    },
+    {
+      "name": "box_green",
+      "logicalW": 80,
+      "logicalH": 90,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "category": "box",
+      "tone": "green",
+      "holesUV": [
+        [
+          0.5,
+          0.32
+        ],
+        [
+          0.28,
+          0.692
+        ],
+        [
+          0.72,
+          0.692
+        ]
+      ],
+      "capDrawSize": 30,
+      "path": "assets_v3/box_green.png",
+      "bytes": 6989,
+      "note": "盒孔按 holesUV 相对整张定位，上、左下、右下顺序。box_locked 已印字。"
+    },
+    {
+      "name": "box_locked",
+      "logicalW": 80,
+      "logicalH": 90,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "category": "box",
+      "tone": "locked",
+      "labelBaked": true,
+      "path": "assets_v3/box_locked.png",
+      "bytes": 15500,
+      "note": "盒孔按 holesUV 相对整张定位，上、左下、右下顺序。box_locked 已印字。"
+    },
+    {
+      "name": "box_purple",
+      "logicalW": 80,
+      "logicalH": 90,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "category": "box",
+      "tone": "purple",
+      "holesUV": [
+        [
+          0.5,
+          0.32
+        ],
+        [
+          0.28,
+          0.692
+        ],
+        [
+          0.72,
+          0.692
+        ]
+      ],
+      "capDrawSize": 30,
+      "path": "assets_v3/box_purple.png",
+      "bytes": 6871,
+      "note": "盒孔按 holesUV 相对整张定位，上、左下、右下顺序。box_locked 已印字。"
+    },
+    {
+      "name": "box_yellow",
+      "logicalW": 80,
+      "logicalH": 90,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "category": "box",
+      "tone": "yellow",
+      "holesUV": [
+        [
+          0.5,
+          0.32
+        ],
+        [
+          0.28,
+          0.692
+        ],
+        [
+          0.72,
+          0.692
+        ]
+      ],
+      "capDrawSize": 30,
+      "path": "assets_v3/box_yellow.png",
+      "bytes": 6895,
+      "note": "盒孔按 holesUV 相对整张定位，上、左下、右下顺序。box_locked 已印字。"
+    },
+    {
+      "name": "btn_primary",
+      "logicalW": 196,
+      "logicalH": 60,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "slice": [
+        30,
+        21,
+        30,
+        21
+      ],
+      "category": "btn",
+      "path": "assets_v3/btn_primary.png",
+      "bytes": 6991,
+      "note": "空白圆角按钮，文字随页面状态绘制。"
+    },
+    {
+      "name": "coin",
+      "logicalW": 48,
+      "logicalH": 48,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "category": "coin",
+      "path": "assets_v3/coin.png",
+      "bytes": 9414,
+      "note": "单枚星币，不含数量。"
+    },
+    {
+      "name": "comp_L_coral",
+      "logicalW": 155,
+      "logicalH": 155,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "category": "component",
+      "shape": "L",
+      "label": "L 形",
+      "tone": "coral",
+      "face": [
+        10,
+        10,
+        135,
+        135
+      ],
+      "sockets": [
+        [
+          42.25,
+          41.25
+        ],
+        [
+          42.25,
+          112.25
+        ],
+        [
+          113.25,
+          112.25
+        ]
+      ],
+      "path": "assets_v3/comp_L_coral.webp",
+      "bytes": 9426,
+      "note": "白色包边与侧面已含，螺丝分离。face 为顶面矩形，sockets 为原画示范孔心，均相对整张左上。"
+    },
+    {
+      "name": "comp_arch_lilac",
+      "logicalW": 155,
+      "logicalH": 136,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "category": "component",
+      "shape": "arch",
+      "label": "拱形",
+      "tone": "lilac",
+      "face": [
+        10,
+        10,
+        135,
+        116
+      ],
+      "sockets": [
+        [
+          31.5,
+          102.75
+        ],
+        [
+          77.5,
+          31.75
+        ],
+        [
+          123.5,
+          102.75
+        ]
+      ],
+      "path": "assets_v3/comp_arch_lilac.webp",
+      "bytes": 13138,
+      "note": "白色包边与侧面已含，螺丝分离。face 为顶面矩形，sockets 为原画示范孔心，均相对整张左上。"
+    },
+    {
+      "name": "comp_cloud_pink",
+      "logicalW": 171,
+      "logicalH": 86,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "category": "component",
+      "shape": "cloud",
+      "label": "云朵",
+      "tone": "pink",
+      "face": [
+        10,
+        10,
+        151,
+        66
+      ],
+      "sockets": [
+        [
+          30.6,
+          59.17
+        ],
+        [
+          86.1,
+          34.67
+        ],
+        [
+          141.1,
+          59.17
+        ]
+      ],
+      "path": "assets_v3/comp_cloud_pink.webp",
+      "bytes": 6860,
+      "note": "白色包边与侧面已含，螺丝分离。face 为顶面矩形，sockets 为原画示范孔心，均相对整张左上。"
+    },
+    {
+      "name": "comp_flower_cream",
+      "logicalW": 143,
+      "logicalH": 152,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "category": "component",
+      "shape": "flower",
+      "label": "花朵",
+      "tone": "cream",
+      "face": [
+        10,
+        10,
+        123,
+        132
+      ],
+      "sockets": [
+        [
+          71.5,
+          41.5
+        ],
+        [
+          37,
+          76
+        ],
+        [
+          106,
+          76
+        ],
+        [
+          71.5,
+          110.5
+        ]
+      ],
+      "path": "assets_v3/comp_flower_cream.webp",
+      "bytes": 13290,
+      "note": "白色包边与侧面已含，螺丝分离。face 为顶面矩形，sockets 为原画示范孔心，均相对整张左上。"
+    },
+    {
+      "name": "comp_flower_mint",
+      "logicalW": 143,
+      "logicalH": 152,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "category": "component",
+      "shape": "flower",
+      "label": "花朵",
+      "tone": "mint",
+      "face": [
+        10,
+        10,
+        123,
+        132
+      ],
+      "sockets": [
+        [
+          71.5,
+          41.5
+        ],
+        [
+          37,
+          76
+        ],
+        [
+          106,
+          76
+        ],
+        [
+          71.5,
+          110.5
+        ]
+      ],
+      "path": "assets_v3/comp_flower_mint.webp",
+      "bytes": 12866,
+      "note": "白色包边与侧面已含，螺丝分离。face 为顶面矩形，sockets 为原画示范孔心，均相对整张左上。"
+    },
+    {
+      "name": "comp_heart_mint",
+      "logicalW": 150,
+      "logicalH": 127,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "category": "component",
+      "shape": "heart",
+      "label": "心形",
+      "tone": "mint",
+      "face": [
+        10,
+        10,
+        130,
+        107
+      ],
+      "sockets": [
+        [
+          40.14,
+          43.94
+        ],
+        [
+          110.14,
+          43.94
+        ],
+        [
+          75.14,
+          86.44
+        ]
+      ],
+      "path": "assets_v3/comp_heart_mint.webp",
+      "bytes": 11046,
+      "note": "白色包边与侧面已含，螺丝分离。face 为顶面矩形，sockets 为原画示范孔心，均相对整张左上。"
+    },
+    {
+      "name": "comp_hex_lilac",
+      "logicalW": 150,
+      "logicalH": 130,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "category": "component",
+      "shape": "hex",
+      "label": "六边形",
+      "tone": "lilac",
+      "face": [
+        10,
+        10,
+        130,
+        110
+      ],
+      "sockets": [
+        [
+          75,
+          32.5
+        ],
+        [
+          112,
+          65
+        ],
+        [
+          38,
+          65
+        ],
+        [
+          75,
+          97.5
+        ]
+      ],
+      "path": "assets_v3/comp_hex_lilac.webp",
+      "bytes": 9716,
+      "note": "白色包边与侧面已含，螺丝分离。face 为顶面矩形，sockets 为原画示范孔心，均相对整张左上。"
+    },
+    {
+      "name": "comp_petal_mint",
+      "logicalW": 138,
+      "logicalH": 138,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "category": "component",
+      "shape": "petal",
+      "label": "花瓣",
+      "tone": "mint",
+      "face": [
+        10,
+        10,
+        118,
+        118
+      ],
+      "sockets": [
+        [
+          40.5,
+          40.5
+        ],
+        [
+          97.5,
+          40.5
+        ],
+        [
+          40.5,
+          97.5
+        ],
+        [
+          97.5,
+          97.5
+        ]
+      ],
+      "path": "assets_v3/comp_petal_mint.webp",
+      "bytes": 13550,
+      "note": "白色包边与侧面已含，螺丝分离。face 为顶面矩形，sockets 为原画示范孔心，均相对整张左上。"
+    },
+    {
+      "name": "comp_pill_cream",
+      "logicalW": 171,
+      "logicalH": 76,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "category": "component",
+      "shape": "pill",
+      "label": "药丸",
+      "tone": "cream",
+      "face": [
+        10,
+        10,
+        151,
+        56
+      ],
+      "sockets": [
+        [
+          37,
+          38
+        ],
+        [
+          85.5,
+          38
+        ],
+        [
+          134,
+          38
+        ]
+      ],
+      "path": "assets_v3/comp_pill_cream.webp",
+      "bytes": 6464,
+      "note": "白色包边与侧面已含，螺丝分离。face 为顶面矩形，sockets 为原画示范孔心，均相对整张左上。"
+    },
+    {
+      "name": "comp_pill_lilac",
+      "logicalW": 171,
+      "logicalH": 76,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "category": "component",
+      "shape": "pill",
+      "label": "药丸",
+      "tone": "lilac",
+      "face": [
+        10,
+        10,
+        151,
+        56
+      ],
+      "sockets": [
+        [
+          37,
+          38
+        ],
+        [
+          85.5,
+          38
+        ],
+        [
+          134,
+          38
+        ]
+      ],
+      "path": "assets_v3/comp_pill_lilac.webp",
+      "bytes": 6536,
+      "note": "白色包边与侧面已含，螺丝分离。face 为顶面矩形，sockets 为原画示范孔心，均相对整张左上。"
+    },
+    {
+      "name": "comp_pill_mint",
+      "logicalW": 171,
+      "logicalH": 76,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "category": "component",
+      "shape": "pill",
+      "label": "药丸",
+      "tone": "mint",
+      "face": [
+        10,
+        10,
+        151,
+        56
+      ],
+      "sockets": [
+        [
+          37,
+          38
+        ],
+        [
+          85.5,
+          38
+        ],
+        [
+          134,
+          38
+        ]
+      ],
+      "path": "assets_v3/comp_pill_mint.webp",
+      "bytes": 6368,
+      "note": "白色包边与侧面已含，螺丝分离。face 为顶面矩形，sockets 为原画示范孔心，均相对整张左上。"
+    },
+    {
+      "name": "comp_pill_sky",
+      "logicalW": 171,
+      "logicalH": 76,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "category": "component",
+      "shape": "pill",
+      "label": "药丸",
+      "tone": "sky",
+      "face": [
+        10,
+        10,
+        151,
+        56
+      ],
+      "sockets": [
+        [
+          37,
+          38
+        ],
+        [
+          85.5,
+          38
+        ],
+        [
+          134,
+          38
+        ]
+      ],
+      "path": "assets_v3/comp_pill_sky.webp",
+      "bytes": 6562,
+      "note": "白色包边与侧面已含，螺丝分离。face 为顶面矩形，sockets 为原画示范孔心，均相对整张左上。"
+    },
+    {
+      "name": "comp_rounded_rect_coral",
+      "logicalW": 160,
+      "logicalH": 108,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "category": "component",
+      "shape": "rounded_rect",
+      "label": "圆角矩形",
+      "tone": "coral",
+      "face": [
+        10,
+        10,
+        140,
+        88
+      ],
+      "sockets": [
+        [
+          34.5,
+          34
+        ],
+        [
+          125.5,
+          34
+        ],
+        [
+          34.5,
+          74
+        ],
+        [
+          125.5,
+          74
+        ]
+      ],
+      "path": "assets_v3/comp_rounded_rect_coral.webp",
+      "bytes": 6166,
+      "note": "白色包边与侧面已含，螺丝分离。face 为顶面矩形，sockets 为原画示范孔心，均相对整张左上。"
+    },
+    {
+      "name": "comp_rounded_rect_lilac",
+      "logicalW": 160,
+      "logicalH": 108,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "category": "component",
+      "shape": "rounded_rect",
+      "label": "圆角矩形",
+      "tone": "lilac",
+      "face": [
+        10,
+        10,
+        140,
+        88
+      ],
+      "sockets": [
+        [
+          34.5,
+          34
+        ],
+        [
+          125.5,
+          34
+        ],
+        [
+          34.5,
+          74
+        ],
+        [
+          125.5,
+          74
+        ]
+      ],
+      "path": "assets_v3/comp_rounded_rect_lilac.webp",
+      "bytes": 5910,
+      "note": "白色包边与侧面已含，螺丝分离。face 为顶面矩形，sockets 为原画示范孔心，均相对整张左上。"
+    },
+    {
+      "name": "comp_teardrop_sky",
+      "logicalW": 123,
+      "logicalH": 144,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "category": "component",
+      "shape": "teardrop",
+      "label": "水滴",
+      "tone": "sky",
+      "face": [
+        10,
+        10,
+        103,
+        124
+      ],
+      "sockets": [
+        [
+          61.5,
+          43.13
+        ],
+        [
+          36,
+          92.13
+        ],
+        [
+          87,
+          92.13
+        ]
+      ],
+      "path": "assets_v3/comp_teardrop_sky.webp",
+      "bytes": 9640,
+      "note": "白色包边与侧面已含，螺丝分离。face 为顶面矩形，sockets 为原画示范孔心，均相对整张左上。"
+    },
+    {
+      "name": "comp_tri_coral",
+      "logicalW": 160,
+      "logicalH": 133,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "category": "component",
+      "shape": "tri",
+      "label": "圆角三角",
+      "tone": "coral",
+      "face": [
+        10,
+        10,
+        140,
+        113
+      ],
+      "sockets": [
+        [
+          80,
+          42.13
+        ],
+        [
+          40,
+          98.63
+        ],
+        [
+          120,
+          98.63
+        ]
+      ],
+      "path": "assets_v3/comp_tri_coral.webp",
+      "bytes": 8262,
+      "note": "白色包边与侧面已含，螺丝分离。face 为顶面矩形，sockets 为原画示范孔心，均相对整张左上。"
+    },
+    {
+      "name": "icon_clear",
+      "logicalW": 44,
+      "logicalH": 44,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "category": "icon",
+      "path": "assets_v3/icon_clear.png",
+      "bytes": 6649,
+      "note": "透明独立图标。暂停与设置含蓝色圆底。"
+    },
+    {
+      "name": "icon_melt",
+      "logicalW": 44,
+      "logicalH": 44,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "category": "icon",
+      "path": "assets_v3/icon_melt.png",
+      "bytes": 4766,
+      "note": "透明独立图标。暂停与设置含蓝色圆底。"
+    },
+    {
+      "name": "icon_pause",
+      "logicalW": 44,
+      "logicalH": 44,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "category": "icon",
+      "path": "assets_v3/icon_pause.png",
+      "bytes": 6766,
+      "note": "透明独立图标。暂停与设置含蓝色圆底。"
+    },
+    {
+      "name": "icon_settings",
+      "logicalW": 44,
+      "logicalH": 44,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "category": "icon",
+      "path": "assets_v3/icon_settings.png",
+      "bytes": 7365,
+      "note": "透明独立图标。暂停与设置含蓝色圆底。"
+    },
+    {
+      "name": "icon_slot",
+      "logicalW": 44,
+      "logicalH": 44,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "category": "icon",
+      "path": "assets_v3/icon_slot.png",
+      "bytes": 5719,
+      "note": "透明独立图标。暂停与设置含蓝色圆底。"
+    },
+    {
+      "name": "logo",
+      "logicalW": 310,
+      "logicalH": 86,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "labelBaked": true,
+      "category": "logo",
+      "path": "assets_v3/logo.png",
+      "bytes": 53888,
+      "note": "标题已印字。"
+    },
+    {
+      "name": "node_clear",
+      "logicalW": 60,
+      "logicalH": 60,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "category": "node",
+      "path": "assets_v3/node_clear.png",
+      "bytes": 7654,
+      "note": "无锁关卡节点，序号与星级独立叠加。"
+    },
+    {
+      "name": "node_current",
+      "logicalW": 60,
+      "logicalH": 60,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "category": "node",
+      "path": "assets_v3/node_current.png",
+      "bytes": 6839,
+      "note": "无锁关卡节点，序号与星级独立叠加。"
+    },
+    {
+      "name": "node_open",
+      "logicalW": 60,
+      "logicalH": 60,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "category": "node",
+      "path": "assets_v3/node_open.png",
+      "bytes": 7615,
+      "note": "无锁关卡节点，序号与星级独立叠加。"
+    },
+    {
+      "name": "panel",
+      "logicalW": 84,
+      "logicalH": 84,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "slice": [
+        17,
+        17,
+        17,
+        17
+      ],
+      "category": "panel",
+      "path": "assets_v3/panel.png",
+      "bytes": 3870,
+      "note": "白底蓝边九宫格。"
+    },
+    {
+      "name": "progress_box",
+      "logicalW": 52,
+      "logicalH": 40,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "category": "progress_box",
+      "path": "assets_v3/progress_box.png",
+      "bytes": 5233,
+      "note": "浅灰金属箱，不含进度文字。"
+    },
+    {
+      "name": "screw_blue",
+      "logicalW": 40,
+      "logicalH": 40,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "category": "screw",
+      "tone": "blue",
+      "visibleRatio": 0.8,
+      "path": "assets_v3/screw_blue.png",
+      "bytes": 6794,
+      "note": "带金属边的圆头十字螺丝。按半径 × 2.5 绘制，gray 为遮挡态。"
+    },
+    {
+      "name": "screw_cyan",
+      "logicalW": 40,
+      "logicalH": 40,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "category": "screw",
+      "tone": "cyan",
+      "visibleRatio": 0.8,
+      "path": "assets_v3/screw_cyan.png",
+      "bytes": 6771,
+      "note": "带金属边的圆头十字螺丝。按半径 × 2.5 绘制，gray 为遮挡态。"
+    },
+    {
+      "name": "screw_gray",
+      "logicalW": 40,
+      "logicalH": 40,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "category": "screw",
+      "tone": "gray",
+      "visibleRatio": 0.8,
+      "path": "assets_v3/screw_gray.png",
+      "bytes": 6607,
+      "note": "带金属边的圆头十字螺丝。按半径 × 2.5 绘制，gray 为遮挡态。"
+    },
+    {
+      "name": "screw_green",
+      "logicalW": 40,
+      "logicalH": 40,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "category": "screw",
+      "tone": "green",
+      "visibleRatio": 0.8,
+      "path": "assets_v3/screw_green.png",
+      "bytes": 6998,
+      "note": "带金属边的圆头十字螺丝。按半径 × 2.5 绘制，gray 为遮挡态。"
+    },
+    {
+      "name": "screw_orange",
+      "logicalW": 40,
+      "logicalH": 40,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "category": "screw",
+      "tone": "orange",
+      "visibleRatio": 0.8,
+      "path": "assets_v3/screw_orange.png",
+      "bytes": 6912,
+      "note": "带金属边的圆头十字螺丝。按半径 × 2.5 绘制，gray 为遮挡态。"
+    },
+    {
+      "name": "screw_purple",
+      "logicalW": 40,
+      "logicalH": 40,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "category": "screw",
+      "tone": "purple",
+      "visibleRatio": 0.8,
+      "path": "assets_v3/screw_purple.png",
+      "bytes": 6785,
+      "note": "带金属边的圆头十字螺丝。按半径 × 2.5 绘制，gray 为遮挡态。"
+    },
+    {
+      "name": "screw_yellow",
+      "logicalW": 40,
+      "logicalH": 40,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "category": "screw",
+      "tone": "yellow",
+      "visibleRatio": 0.8,
+      "path": "assets_v3/screw_yellow.png",
+      "bytes": 6869,
+      "note": "带金属边的圆头十字螺丝。按半径 × 2.5 绘制，gray 为遮挡态。"
+    },
+    {
+      "name": "slot_empty",
+      "logicalW": 42,
+      "logicalH": 42,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "category": "slot_empty",
+      "path": "assets_v3/slot_empty.png",
+      "bytes": 6314,
+      "note": "空槽居中叠放螺丝帽。"
+    },
+    {
+      "name": "star_empty",
+      "logicalW": 80,
+      "logicalH": 80,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "category": "star",
+      "path": "assets_v3/star_empty.png",
+      "bytes": 10494,
+      "note": "亮星、空星和发光版。发光版自带星体并按原尺寸绘制。"
+    },
+    {
+      "name": "star_full",
+      "logicalW": 80,
+      "logicalH": 80,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "category": "star",
+      "path": "assets_v3/star_full.png",
+      "bytes": 10277,
+      "note": "亮星、空星和发光版。发光版自带星体并按原尺寸绘制。"
+    },
+    {
+      "name": "star_glow",
+      "logicalW": 104,
+      "logicalH": 104,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "category": "star",
+      "path": "assets_v3/star_glow.png",
+      "bytes": 40778,
+      "note": "亮星、空星和发光版。发光版自带星体并按原尺寸绘制。"
+    },
+    {
+      "name": "tool_clear",
+      "logicalW": 90,
+      "logicalH": 68,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "labelBaked": true,
+      "category": "tool",
+      "path": "assets_v3/tool_clear.png",
+      "bytes": 17869,
+      "note": "含图标、标签、右上加号的完整道具键，按整张显示。"
+    },
+    {
+      "name": "tool_melt",
+      "logicalW": 90,
+      "logicalH": 68,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "labelBaked": true,
+      "category": "tool",
+      "path": "assets_v3/tool_melt.png",
+      "bytes": 15518,
+      "note": "含图标、标签、右上加号的完整道具键，按整张显示。"
+    },
+    {
+      "name": "tool_slot",
+      "logicalW": 90,
+      "logicalH": 68,
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "labelBaked": true,
+      "category": "tool",
+      "path": "assets_v3/tool_slot.png",
+      "bytes": 15330,
+      "note": "含图标、标签、右上加号的完整道具键，按整张显示。"
+    }
+  ],
+  "pages": [
+    {
+      "name": "title",
+      "path": "docs/planning/pages_v4/page_title.png",
+      "assets": [
+        "bg_light_v3",
+        "icon_settings",
+        "logo",
+        "comp_L_coral",
+        "screw_orange",
+        "screw_green",
+        "screw_cyan",
+        "comp_arch_lilac",
+        "screw_purple",
+        "comp_cloud_pink",
+        "screw_blue",
+        "screw_yellow",
+        "comp_heart_mint",
+        "star_full",
+        "action_green"
+      ]
+    },
+    {
+      "name": "map",
+      "path": "docs/planning/pages_v4/page_map.png",
+      "assets": [
+        "bg_light_v3",
+        "nav_back",
+        "case_icon",
+        "chapter_on",
+        "chapter_off",
+        "card_level",
+        "node_clear",
+        "star_full",
+        "star_empty",
+        "node_current",
+        "node_open"
+      ]
+    },
+    {
+      "name": "map_ch2",
+      "path": "docs/planning/pages_v4/page_map_ch2.png",
+      "assets": [
+        "bg_light_v3",
+        "nav_back",
+        "case_icon",
+        "chapter_off",
+        "chapter_on",
+        "card_level",
+        "node_open",
+        "star_empty"
+      ]
+    },
+    {
+      "name": "map_ch3",
+      "path": "docs/planning/pages_v4/page_map_ch3.png",
+      "assets": [
+        "bg_light_v3",
+        "nav_back",
+        "case_icon",
+        "chapter_off",
+        "chapter_on",
+        "card_level",
+        "node_open",
+        "star_empty"
+      ]
+    },
+    {
+      "name": "map_ch4",
+      "path": "docs/planning/pages_v4/page_map_ch4.png",
+      "assets": [
+        "bg_light_v3",
+        "nav_back",
+        "case_icon",
+        "chapter_off",
+        "chapter_on",
+        "card_level",
+        "node_open",
+        "star_empty"
+      ]
+    },
+    {
+      "name": "map_ch5",
+      "path": "docs/planning/pages_v4/page_map_ch5.png",
+      "assets": [
+        "bg_light_v3",
+        "nav_back",
+        "case_icon",
+        "chapter_off",
+        "chapter_on",
+        "card_level",
+        "node_open",
+        "star_empty"
+      ]
+    },
+    {
+      "name": "play_easy",
+      "path": "docs/planning/pages_v4/page_play_easy.png",
+      "assets": [
+        "bg_light_v3",
+        "icon_pause",
+        "coin",
+        "box_cyan",
+        "box_yellow",
+        "box_locked",
+        "slot_empty",
+        "progress_box",
+        "comp_pill_sky",
+        "screw_gray",
+        "comp_pill_lilac",
+        "comp_arch_lilac",
+        "comp_heart_mint",
+        "comp_L_coral",
+        "screw_yellow",
+        "screw_orange",
+        "screw_cyan",
+        "screw_purple",
+        "comp_rounded_rect_coral",
+        "comp_cloud_pink",
+        "screw_blue",
+        "screw_green",
+        "tool_slot",
+        "count_badge",
+        "tool_clear",
+        "tool_melt"
+      ]
+    },
+    {
+      "name": "play_hard",
+      "path": "docs/planning/pages_v4/page_play_hard.png",
+      "assets": [
+        "bg_light_v3",
+        "icon_pause",
+        "coin",
+        "box_purple",
+        "box_green",
+        "box_locked",
+        "slot_empty",
+        "progress_box",
+        "comp_pill_sky",
+        "screw_gray",
+        "comp_flower_cream",
+        "comp_tri_coral",
+        "comp_hex_lilac",
+        "comp_heart_mint",
+        "comp_pill_cream",
+        "comp_rounded_rect_lilac",
+        "comp_L_coral",
+        "comp_petal_mint",
+        "comp_flower_mint",
+        "comp_teardrop_sky",
+        "screw_cyan",
+        "screw_purple",
+        "screw_orange",
+        "screw_green",
+        "screw_blue",
+        "comp_arch_lilac",
+        "screw_yellow",
+        "comp_cloud_pink",
+        "comp_pill_mint",
+        "tool_slot",
+        "count_badge",
+        "tool_clear",
+        "tool_melt"
+      ]
+    },
+    {
+      "name": "win",
+      "path": "docs/planning/pages_v4/page_win.png",
+      "assets": [
+        "bg_light_v3",
+        "panel",
+        "victory_ribbon",
+        "star_glow",
+        "party_0",
+        "party_1",
+        "party_2",
+        "coin",
+        "action_green",
+        "action_pale"
+      ]
+    },
+    {
+      "name": "fail",
+      "path": "docs/planning/pages_v4/page_fail.png",
+      "assets": [
+        "bg_light_v3",
+        "icon_pause",
+        "coin",
+        "box_purple",
+        "box_green",
+        "box_locked",
+        "slot_empty",
+        "screw_orange",
+        "screw_blue",
+        "screw_cyan",
+        "screw_yellow",
+        "progress_box",
+        "comp_pill_sky",
+        "screw_gray",
+        "comp_flower_cream",
+        "comp_tri_coral",
+        "comp_hex_lilac",
+        "comp_heart_mint",
+        "comp_pill_cream",
+        "comp_rounded_rect_lilac",
+        "comp_L_coral",
+        "comp_petal_mint",
+        "comp_flower_mint",
+        "comp_teardrop_sky",
+        "screw_purple",
+        "screw_green",
+        "comp_arch_lilac",
+        "comp_cloud_pink",
+        "comp_pill_mint",
+        "tool_slot",
+        "count_badge",
+        "tool_clear",
+        "tool_melt",
+        "panel",
+        "action_green",
+        "advice_slot",
+        "btn_primary",
+        "action_pale"
+      ]
+    },
+    {
+      "name": "toolbox",
+      "path": "docs/planning/pages_v4/page_toolbox.png",
+      "assets": [
+        "bg_light_v3",
+        "nav_back",
+        "case_icon",
+        "chapter_on",
+        "chapter_off",
+        "card_level",
+        "node_clear",
+        "star_full",
+        "star_empty",
+        "node_current",
+        "node_open",
+        "panel",
+        "nav_close",
+        "coin",
+        "icon_slot",
+        "action_green",
+        "icon_clear",
+        "icon_melt"
+      ]
+    },
+    {
+      "name": "toolbox_limited",
+      "path": "docs/planning/pages_v4/page_toolbox_limited.png",
+      "assets": [
+        "bg_light_v3",
+        "nav_back",
+        "case_icon",
+        "chapter_on",
+        "chapter_off",
+        "card_level",
+        "node_clear",
+        "star_full",
+        "star_empty",
+        "node_current",
+        "node_open",
+        "panel",
+        "nav_close",
+        "coin",
+        "icon_slot",
+        "action_muted",
+        "icon_clear",
+        "icon_melt"
+      ]
+    },
+    {
+      "name": "settings",
+      "path": "docs/planning/pages_v4/page_settings.png",
+      "assets": [
+        "bg_light_v3",
+        "icon_settings",
+        "logo",
+        "comp_L_coral",
+        "screw_orange",
+        "screw_green",
+        "screw_cyan",
+        "comp_arch_lilac",
+        "screw_purple",
+        "comp_cloud_pink",
+        "screw_blue",
+        "screw_yellow",
+        "comp_heart_mint",
+        "star_full",
+        "action_green",
+        "panel",
+        "nav_close",
+        "sound_off",
+        "action_pale",
+        "case_icon",
+        "action_danger",
+        "btn_primary"
+      ]
+    },
+    {
+      "name": "pause",
+      "path": "docs/planning/pages_v4/page_pause.png",
+      "assets": [
+        "bg_light_v3",
+        "icon_pause",
+        "coin",
+        "box_cyan",
+        "box_yellow",
+        "box_locked",
+        "slot_empty",
+        "progress_box",
+        "comp_pill_sky",
+        "screw_gray",
+        "comp_pill_lilac",
+        "comp_arch_lilac",
+        "comp_heart_mint",
+        "comp_L_coral",
+        "screw_yellow",
+        "screw_orange",
+        "screw_cyan",
+        "screw_purple",
+        "comp_rounded_rect_coral",
+        "comp_cloud_pink",
+        "screw_blue",
+        "screw_green",
+        "tool_slot",
+        "count_badge",
+        "tool_clear",
+        "tool_melt",
+        "panel",
+        "nav_close",
+        "sound_on",
+        "action_pale",
+        "case_icon",
+        "action_green"
+      ]
+    },
+    {
+      "name": "reset",
+      "path": "docs/planning/pages_v4/page_reset.png",
+      "assets": [
+        "bg_light_v3",
+        "icon_settings",
+        "logo",
+        "comp_L_coral",
+        "screw_orange",
+        "screw_green",
+        "screw_cyan",
+        "comp_arch_lilac",
+        "screw_purple",
+        "comp_cloud_pink",
+        "screw_blue",
+        "screw_yellow",
+        "comp_heart_mint",
+        "star_full",
+        "action_green",
+        "panel",
+        "btn_primary",
+        "action_danger"
+      ]
+    },
+    {
+      "name": "tutorial",
+      "path": "docs/planning/pages_v4/page_tutorial.png",
+      "assets": [
+        "bg_light_v3",
+        "icon_pause",
+        "coin",
+        "box_cyan",
+        "box_yellow",
+        "box_locked",
+        "slot_empty",
+        "progress_box",
+        "comp_L_coral",
+        "screw_yellow",
+        "screw_cyan",
+        "screw_green",
+        "comp_heart_mint",
+        "comp_cloud_pink",
+        "tool_slot",
+        "count_badge",
+        "tool_clear",
+        "tool_melt",
+        "tutorial_bubble",
+        "tutorial_hand"
+      ]
+    },
+    {
+      "name": "tutorial_2",
+      "path": "docs/planning/pages_v4/page_tutorial_2.png",
+      "assets": [
+        "bg_light_v3",
+        "icon_pause",
+        "coin",
+        "box_cyan",
+        "box_yellow",
+        "box_locked",
+        "slot_empty",
+        "progress_box",
+        "comp_L_coral",
+        "screw_yellow",
+        "screw_cyan",
+        "screw_green",
+        "comp_heart_mint",
+        "comp_cloud_pink",
+        "tool_slot",
+        "count_badge",
+        "tool_clear",
+        "tool_melt",
+        "tutorial_bubble",
+        "tutorial_hand"
+      ]
+    },
+    {
+      "name": "tutorial_3",
+      "path": "docs/planning/pages_v4/page_tutorial_3.png",
+      "assets": [
+        "bg_light_v3",
+        "icon_pause",
+        "coin",
+        "box_cyan",
+        "box_yellow",
+        "box_locked",
+        "slot_empty",
+        "progress_box",
+        "comp_L_coral",
+        "screw_yellow",
+        "screw_green",
+        "comp_heart_mint",
+        "comp_cloud_pink",
+        "tool_slot",
+        "count_badge",
+        "tool_clear",
+        "tool_melt",
+        "screw_cyan",
+        "tutorial_bubble",
+        "tutorial_hand"
+      ]
+    },
+    {
+      "name": "tutorial_4",
+      "path": "docs/planning/pages_v4/page_tutorial_4.png",
+      "assets": [
+        "bg_light_v3",
+        "icon_pause",
+        "coin",
+        "box_green",
+        "box_yellow",
+        "box_locked",
+        "slot_empty",
+        "progress_box",
+        "comp_L_coral",
+        "screw_yellow",
+        "screw_green",
+        "comp_heart_mint",
+        "comp_cloud_pink",
+        "tool_slot",
+        "count_badge",
+        "tool_clear",
+        "tool_melt",
+        "tutorial_bubble",
+        "tutorial_hand"
+      ]
+    }
+  ]
+}
