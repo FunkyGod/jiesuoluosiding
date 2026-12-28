@@ -27,7 +27,7 @@
 - 主版本 `dist/index.html`：2,407,006 B，sha256 `808fa227a59c239aa0de84588e645529fb48e0d726aada56403cc3976ce47074`；游戏内版本标识已更新为 `v5.0.1`。
 - 测试复核：`node tests/smoke.mjs` 14/14、`node tests/e2e.mjs` 21/21、`node tests/responsive.mjs` 16/16、`node tests/interaction_audit.mjs` 29/29 全部通过；随机 fuzz 0 异常沿用来源任务（`2becdd8`）基线。
 - TapTap 开发者平台：`V-20261227-1`（`1610826`）已审核通过并上线（2026-12-27 22:36:47）。
-- 小红书等待审核：`1.0.1` 审核中，线上当前仍为 `1.0.0`。
+- 小红书 `1.0.1` 已审核通过并发布（2026-12-28 18:00 回查确认）。
 - 抖音小站等待平台审核：新任务 `7723964626492246784` 已投稿，审核结果需在创作者中心「内容管理」查看；旧任务 `7723898747419659008` 保留。
 - 本次无扫码/登录/刷脸阻塞；所有平台均使用现有登录态直接完成。
 
@@ -162,3 +162,10 @@ node tools/build-douyin.mjs                      # 抖音小站 Canvas 2D 适配
 - 小红书小工具：`redapp status` 回查 appId `6b30f8d78eb4360015123ab3` 版本 `1.0.1`，`status=2`「已发布」，`rejectReason` 为空；v5.0.1 全量修复版已上线。
 - 抖音小站：task `7723964626492246784`（app `tt5e7528c8c15d550c21`）仍处理成功/已投稿（0.0.1），无新增驳回或异常，等待平台审核结果。
 - TapTap 开发平台 `V-20261227-1`、TapTap Play、Cloudflare Pages（`jiesuoluosiding.funkygod.vip`）、GitHub 均在线；B站 Toy 按约定不发布。
+
+
+### 2026-12-28 18:00（北京时间）回查：小红书 1.0.1 已发布
+
+- 小红书小工具：appId `6b30f8d78eb4360015123ab3` 新版本 `1.0.1` 已发布（status=2，rejectReason 为空）。
+- 抖音小站：task `7723964626492246784` 仍处理成功/已投稿（0.0.1），无新增驳回或异常。
+- TapTap 开发者平台 app `1220569` `V-20261227-1` 仍在线；TapTap Play、Cloudflare Pages、GitHub 均 HTTP 200。
