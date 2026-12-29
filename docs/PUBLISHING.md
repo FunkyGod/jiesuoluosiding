@@ -193,3 +193,8 @@ node tools/build-douyin.mjs                      # 抖音小站 Canvas 2D 适配
 - 小红书小工具：appId `6b30f8d78eb4360015123ab3` 新版本 `1.0.1` 已发布（status=2，rejectReason 为空）。
 - 抖音小站：task `7723964626492246784` 仍处理成功/已投稿（0.0.1），无新增驳回或异常。
 - TapTap 开发者平台 app `1220569` `V-20261227-1` 仍在线；TapTap Play、Cloudflare Pages、GitHub 均 HTTP 200。
+
+
+### 2026-12-30 07:35（北京时间）回查
+
+- 《结束螺丝钉》TapTap 开发者平台 V-20261229（audit 1639194，含激励视频广告）已上线（线上从 V-20261227-1 更新）；TapTap Play 已上线；小红书已发布；抖音仍已投稿；站点正常。
