@@ -4,6 +4,30 @@
 > 按用户明确要求（2026-12-27）：**B站 Toy 本次不发布、不适配、不登录、不授权、不提审，也不为白名单打扰用户**。
 > 记录时间：2026-12-27（北京时间）。
 
+## TapTap 开发者平台 H5 可选激励视频接入（2026-12-29 22:10 北京时间）
+
+> 范围：仅 TapTap 开发者平台 H5 包（app `1220569`）加入玩家主动点击的可选激励视频入口；TapTap Play 社区版、小红书、抖音及其它平台包保持原样（小红书 zip sha256 与抖音 zip sha256 未变，TapTap Play 包体大小未变）。主版本 `dist/index.html` 未改动（2,407,006 B，sha256 `808fa227a59c239aa0de84588e645529fb48e0d726aada56403cc3976ce47074`）。用户已全权授权签署 TapTap 激励计划（现金 100% · 激励点数 0%）并在 H5 接入自愿激励广告，游戏始终免费、无强制广告、不阻断游玩。
+
+### 接入与验证
+
+- 官方依据：`taptap-cli development docs --sources ads`、`taptap-cli development docs ads`、`taptap-cli development integrate ads --check --app-id 1220569 --dev-id 588792`、`taptap-cli development template ad-manager --app-id 1220569 --dev-id 588792`。
+- 广告配置回读：`game-service ad-config get` → `status=active`、`selected_space_id=1065044`、`ad_spaces=[1065044(横), 1065042(竖)]`；`integrate ads --check` 通过，`can_generate_code=true`。
+- 入包实现（`tools/build-adapters.mjs` 的 `TAPTAP_AD_SCRIPT`，仅构建 TapTap 开发者平台 H5 zip 时注入）：按官方模板调用 `tap.createRewardedVideoAd({ adUnitId: '1065044', orientation: 'portrait' })`，先 `load()` 再 `show()`；仅在 `onClose` 回调 `result.isEnded === true` 时发放奖励；每日 1 次，奖励 30 金币（写入现有 `jsls_save_v2` 存档并记录 `jsls_taptap_ad_reward_date`）；入口只出现在标题页底部，由玩家主动点击，进入关卡/地图自动隐藏；无 `tap` SDK 时入口隐藏且不影响主线；加载失败、展示失败、提前退出均只显示非阻断提示、不发奖；不自动弹广告。
+- 真实广告代码确认进包：`publish/taptap-platform/jiesuoluosiding-h5.zip` 内 `jiesuoluosiding/index.html` 含 `tap.createRewardedVideoAd`、`adUnitId:'1065044'`、`onClose`、`isEnded`、`__JSL_TAPTAP_AD__`（同时更新设置页文案为「可选激励视频 · 无内购」，并同步更新商店简介/开发者的话如实披露可选激励视频）。
+- 本地无头验证（mock `tap`，`publish/taptap-platform/index.html`）：无 SDK（入口隐藏、主线进入地图正常）、完整观看（+30 金币落盘且当日再次点击不发奖）、提前退出（不发奖并提示）、load 失败/ show 失败（不发奖、非阻断提示、无异常）全部 PASS。
+- 产物：`publish/taptap-platform/jiesuoluosiding-h5.zip` 1,373,075 B，sha256 `c2af1145952e6ab44adc80f53470763a349507f961a55b6ea992ebcc147a4e40`；包内 HTML 2,413,604 B，sha256 `495b2c5ee15faa3b3948b1e92919219b256c19286156bbaca50c4871d06e2153`；预检 archive_preflight violations=[] / warnings=[]。
+
+### 平台提交与回执
+
+- 草稿：基于 `1610826` 创建 `V-20261229`（draft `version_id=1639194`）。
+- H5 上传：`h5VersionId=1055603`、`h5PackageId=418622`、`artifactId=473991`、`packageSize=1373075`；`select-package` 绑定 main（`package_id=1055603`，expected 原值 `1016232` → 更新；回读 `current_bindings.main.package_id=1055603`）。
+- 广告开关：`get-module package` 读得 `miniapp_ad_enabled=false` → `save-changes`（dry-run → `--yes`）改为 `true` → 回读 `current_value="true"`，同批更新 `description` / `developer_message`，`stale=[]`，`updated_fields` 三项。
+- 预检：`prepare-review-snapshot` ready；`precheck-review`（immediate）→ `blockers=[]`、`preaudit_status=passed`、`preaudit_passed=true`；warnings 仅 `QUALIFICATION_FACTS_UNCONFIRMED`（历史沿用）。
+- 提审：`submit-review --yes`（immediate）→ `status=reviewing`、`version_id=1639194`、`audit_id=1639194`；`list-versions` 回读 `V-20261229`「审核中」。
+- 线上现状：截至记录时新版本仍在审核中，线上仍为 `V-20261227-1`（`1610826`，已上线），**尚未产生广告收益，不得对外宣称已生效或已有收益**；审核通过并自动上线后再回查确认。
+
+---
+
 ## v5.0.1 热修全平台更新（2026-12-27 22:30 北京时间）
 
 > 基线提交：`2becdd8`（merge 6526c5f / b50ff9e / 3d19ef9），本轮新增发布提交 `a95672f`（版本标识改为 v5.0.1、新增 `docs/RELEASE_NOTES_v5.0.1.md`、刷新测试截图），已 push 到 GitHub `main`。

@@ -119,16 +119,186 @@ function zipDir(dir, prefix = '') {
   return makeZip(entries);
 }
 
+// TapTap 开发者平台 H5 可选激励视频（仅此包启用；无 SDK/失败/取消均不阻断主线）
+const TAPTAP_AD_HTML = `<div id="tt-ad-root" aria-live="polite">
+  <button id="tt-ad-btn" type="button">看视频 · 今日领 30 金币</button>
+</div>
+<div id="tt-ad-toast" role="status"></div>`;
+
+const TAPTAP_AD_SCRIPT = `/* TapTap 开发者平台 H5 可选激励视频（App 1220569 / 广告位 1065044） */
+(function () {
+  'use strict';
+  var AD_CONFIG = Object.freeze({ appId: '1220569', spaceId: '1065044', orientation: 0 });
+  var REWARD_COINS = 30;
+  var REWARD_KEY = 'jsls_taptap_ad_reward_date';
+  var SAVE_KEY = 'jsls_save_v2';
+  var rewarded = null;
+  var closeHandlerInstalled = false;
+  var pending = null;
+  var showing = false;
+  var busy = false;
+  var toastTimer = 0;
+
+  function todayKey() {
+    var d = new Date();
+    return d.getFullYear() + '-' + (d.getMonth() + 1) + '-' + d.getDate();
+  }
+  function claimedToday() {
+    try { return localStorage.getItem(REWARD_KEY) === todayKey(); } catch (e) { return false; }
+  }
+  function hasTapSdk() {
+    try { return !!(window.tap && typeof window.tap.createRewardedVideoAd === 'function'); } catch (e) { return false; }
+  }
+  function ensureAd() {
+    if (rewarded) return rewarded;
+    if (!hasTapSdk()) return null;
+    rewarded = window.tap.createRewardedVideoAd({ adUnitId: AD_CONFIG.spaceId, orientation: 'portrait' });
+    return rewarded;
+  }
+  function settle(result) {
+    var current = pending;
+    pending = null;
+    if (current) current.resolve(Boolean(result && result.isEnded));
+  }
+  function failPending(error) {
+    var current = pending;
+    pending = null;
+    if (current) current.reject(error);
+  }
+  function installHandlers(ad) {
+    if (closeHandlerInstalled) return;
+    closeHandlerInstalled = true;
+    if (typeof ad.onClose === 'function') ad.onClose(function (result) { settle(result); });
+    if (typeof ad.onError === 'function') ad.onError(function (err) { failPending(err); });
+  }
+  function showRewarded() {
+    return Promise.resolve().then(function () {
+      if (showing) throw new Error('rewarded ad is already showing');
+      var ad = ensureAd();
+      if (!ad) throw new Error('tap rewarded video SDK unavailable');
+      showing = true;
+      return Promise.resolve().then(function () { return ad.load(); }).then(function () {
+        installHandlers(ad);
+        return new Promise(function (resolve, reject) {
+          pending = { resolve: resolve, reject: reject };
+          Promise.resolve().then(function () { return ad.show(); }).catch(function (error) {
+            if (pending && pending.reject === reject) pending = null;
+            reject(error);
+          });
+        });
+      }).then(function (ended) {
+        showing = false;
+        return ended;
+      }, function (error) {
+        showing = false;
+        throw error;
+      });
+    });
+  }
+  function showToast(text) {
+    var el = document.getElementById('tt-ad-toast');
+    if (!el) return;
+    el.textContent = text;
+    el.style.display = 'block';
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function () { el.style.display = 'none'; }, 2200);
+  }
+  function grantReward() {
+    var jsl = window.__JSL;
+    if (!jsl || !jsl.save) return false;
+    jsl.save.coins = (jsl.save.coins | 0) + REWARD_COINS;
+    try {
+      localStorage.setItem(SAVE_KEY, JSON.stringify(jsl.save));
+      localStorage.setItem(REWARD_KEY, todayKey());
+    } catch (e) {}
+    return true;
+  }
+  function refreshButton() {
+    var root = document.getElementById('tt-ad-root');
+    var btn = document.getElementById('tt-ad-btn');
+    if (!root || !btn) return;
+    var jsl = window.__JSL;
+    var onTitle = !!(jsl && jsl.screen === 'title' && !jsl.overlay && !jsl.paused);
+    var sdk = hasTapSdk();
+    if (!onTitle || !sdk) {
+      root.style.display = 'none';
+      root.setAttribute('data-ad-state', sdk ? 'hidden' : 'no-sdk');
+      return;
+    }
+    root.style.display = 'block';
+    var claimed = claimedToday();
+    btn.disabled = busy;
+    btn.textContent = busy ? '广告加载中…' : (claimed ? '今日奖励已领取 · 明天再来' : '看视频 · 今日领 ' + REWARD_COINS + ' 金币');
+    root.setAttribute('data-ad-state', busy ? 'loading' : (claimed ? 'claimed' : (pending ? 'showing' : 'ready')));
+  }
+  function onAdClick() {
+    if (busy) return;
+    if (claimedToday()) { showToast('今日奖励已领取，明天再来吧'); return; }
+    if (!hasTapSdk()) { showToast('当前环境暂不支持视频广告，不影响正常游玩'); return; }
+    busy = true;
+    refreshButton();
+    showRewarded().then(function (ended) {
+      if (ended) {
+        if (grantReward()) showToast('完整观看，奖励已发放：+ ' + REWARD_COINS + ' 金币');
+        else showToast('奖励发放失败，请稍后再试');
+      } else {
+        showToast('未完整观看，未发放奖励');
+      }
+    }).catch(function () {
+      showToast('广告暂时不可用，不影响正常游玩');
+    }).then(function () {
+      busy = false;
+      refreshButton();
+    });
+  }
+  function initAdUi() {
+    var btn = document.getElementById('tt-ad-btn');
+    if (btn) btn.addEventListener('click', onAdClick);
+    setInterval(refreshButton, 250);
+    refreshButton();
+  }
+  window.__JSL_TAPTAP_AD__ = {
+    config: AD_CONFIG,
+    rewardCoins: REWARD_COINS,
+    hasSdk: hasTapSdk,
+    claimedToday: claimedToday,
+    showRewarded: showRewarded,
+    click: onAdClick
+  };
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', initAdUi);
+  else initAdUi();
+})();`;
+
+// 注入样式（仅 TapTap 开发者平台 H5 包）
+{
+  const css = `
+/* TapTap H5 可选激励视频入口 */
+#tt-ad-root { position: fixed; left: 0; right: 0; bottom: calc(env(safe-area-inset-bottom, 0px) + 16px); z-index: 30; display: none; text-align: center; pointer-events: none; padding: 0 16px; }
+#tt-ad-btn { pointer-events: auto; border: 0; border-radius: 999px; padding: 11px 22px; font: 800 14px/1.2 "PingFang SC","Hiragino Sans GB","Microsoft YaHei","Noto Sans SC",sans-serif; color: #fff; background: linear-gradient(180deg, #FFB84D, #F28A1B); box-shadow: 0 4px 0 #C86A08, 0 8px 18px rgba(20,50,90,0.25); touch-action: manipulation; cursor: pointer; }
+#tt-ad-btn[disabled], #tt-ad-root[data-ad-state="claimed"] #tt-ad-btn { background: #B8CBE0; box-shadow: 0 4px 0 #96AEC8; cursor: default; }
+#tt-ad-toast { position: fixed; left: 50%; bottom: calc(env(safe-area-inset-bottom, 0px) + 78px); transform: translateX(-50%); z-index: 31; display: none; max-width: 86vw; padding: 9px 16px; border-radius: 999px; background: rgba(20,40,70,0.88); color: #fff; font: 700 13px/1.35 "PingFang SC","Hiragino Sans GB","Microsoft YaHei","Noto Sans SC",sans-serif; text-align: center; pointer-events: none; }
+`;
+  // 利用 TAPTAP_AD_STYLE 在构建 TapTap 包时插入 head
+  globalThis.__TAPTAP_AD_STYLE__ = css;
+}
+
 // ============================================================
 // 1) TapTap 开发者平台 H5 包：根目录唯一文件夹 jiesuoluosiding/index.html
 // ============================================================
 {
   const dir = path.join(PUB, 'taptap-platform');
   fs.mkdirSync(dir, { recursive: true });
-  const html = fs.readFileSync(path.join(ROOT, 'dist', 'index.html'));
+  let html = fs.readFileSync(path.join(ROOT, 'dist', 'index.html'), 'utf8');
+  // 仅 TapTap 开发者平台 H5 包：注入玩家主动点击的可选激励视频入口（官方 H5 RewardedVideoAd 接口）
+  html = html.replace('v5.0.1 · 离线单文件 · 无广告无内购', 'v5.0.1 · 可选激励视频 · 无内购');
+  html = html.replace('</head>', '<style>' + globalThis.__TAPTAP_AD_STYLE__ + '</style>\n</head>');
+  html = html.replace('</body>', TAPTAP_AD_HTML + '\n</body>');
+  html = html.replace('</body>', '<script>\n' + TAPTAP_AD_SCRIPT + '\n</script>\n</body>');
   const zip = makeZip([{ name: 'jiesuoluosiding/index.html', data: html }]);
   const out = path.join(dir, 'jiesuoluosiding-h5.zip');
   write(out, zip);
+  const htmlOut = path.join(dir, 'index.html');
+  write(htmlOut, html);
   console.log('[taptap-platform] zip', zip.length, 'B ->', out);
 }
 
